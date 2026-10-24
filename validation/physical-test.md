@@ -1,6 +1,8 @@
 # Physical trial record — wide tabs v20
 
-Status: NOT PERFORMED. Digital checks establish geometry and slicer behavior, not assembly force, elastic recovery or printed strength.
+Status: FULL ASSEMBLY PRINT REPORTED on 2026-10-24. The user approved the footprint and envelope, but reported that clips do not stay seated, divider tips lift out of the grooves, and the spout is not reliably retained. Glue is currently needed to hold the assembly together.
+
+See [the first-print findings](../docs/first-print-feedback.md). The checklist below remains a template for measured follow-up tests. Actual filament, print settings, dimensions, insertion force, elastic recovery and holding strength were not supplied. Historical JSON reports were generated before this physical feedback.
 
 ## Corner latch trial
 

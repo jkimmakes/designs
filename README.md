@@ -1,5 +1,9 @@
 # Pill sorting and bagging tray — wide tabs v20
 
+**Printed baseline — fastening redesign needed.** The full assembly has been printed. On 2026-10-24, the user approved its overall footprint and envelope but reported that the assembly requires glue: bag clips do not stay seated, divider tips lift out of the grooves, and the spout is not reliably retained. The existing retention features below describe design intent; the first full print did not establish that they work.
+
+The unchanged CAD and STL baseline is preserved in the Git tag `printed-v20-baseline`. See [first-print findings and next steps](docs/first-print-feedback.md). Fastening improvements will be developed separately while preserving the accepted footprint and envelope. Historical JSON reports describe digital checks performed before this physical feedback.
+
 The spout's attachment tabs now have a **12 mm broad-face envelope and 4 mm main thickness**, increased from 7 mm and 3.35 mm on v19. The spout base is deeper so the wider tabs still start on solid material in the supplied print orientation. The attachment remains inset and flush, with integral catches and no separate fasteners.
 
 ![Spout in its supplied print orientation](renders/spout_print.png)
@@ -24,11 +28,11 @@ The tab face is approximately **71% wider**, and its main section approximately 
 | Minimum collar backing at upper opening | Approximately 2.92 mm behind the rebate; at least 2.42 mm behind the upper tab seat |
 | Outer finish | Matching wall planes, rounded ends and 0.5 mm edge breaks; small assembly seams |
 
-The broad PETG side sections flex slightly as the spout is pushed diagonally into the wall rebates. Their short catches enter enclosed holes in the backing walls. The rebates support the spout; the catches obstruct outward movement, and the enclosed openings also obstruct lift. This is intended for **one-time installation**.
+The intended mechanism is for the broad PETG side sections to flex slightly as the spout is pushed diagonally into the wall rebates, with short catches entering enclosed holes in the backing walls. The rebates and catches were designed to support the spout and obstruct outward movement and lift during **one-time installation**. The first full print did not provide reliable retention; this interface needs redesign.
 
 ![Section through the inset tab and wall opening](renders/latch_section.png)
 
-Printability and geometric fit are checked digitally. **Installation force, elastic recovery and holding strength have not been tested physically.** The insertion model assumes 0.8 mm outward deflection of each broad tab; it does not predict stress or force. Use the small corner trial before committing to the full stand.
+Printability and geometric fit were checked digitally. **The full-print feedback reports inadequate physical retention.** Installation force, elastic recovery and holding strength have not been measured. The insertion model assumes 0.8 mm outward deflection of each broad tab; it does not predict stress or force. Use small joint trials for the next iteration before another full stand print.
 
 ## Print these three files
 
@@ -64,7 +68,9 @@ Plan to leave the trial spout in the sample and use a fresh spout for the statio
 
 For bag grip, the [PLA funnel sample](optional-fit-test/narrow_funnel_fit_sample.stl) and [single PETG clip](optional-fit-test/single_petg_clip.stl) remain available. Both print without supports; use a 2 mm brim on the clip. Test actual bag insertion, grip and repeated removal.
 
-## Assembly and use
+## Original assembly and use intent
+
+These steps document the baseline workflow. The current clips, dividers and spout do not reliably stay assembled as printed; see the physical findings above.
 
 1. Place the PLA stand on the table and lower the tray into its bevelled rim seat.
 2. Align the spout's tabs with the wall rebates and push diagonally inward until seated. Check both catches and flush outside faces.
@@ -145,4 +151,4 @@ Reports: [meshes](validation/meshes.json), [fit](validation/fit.json), [retentio
 
 [Roy's Pill Sort Tray](https://www.printables.com/model/1013906-pill-sort-tray) inspired the broad working surface and sweeping workflow; this model uses fresh geometry. The dispenser references were excluded as requested. Nominal bag dimensions came from the [EZY DOSE manufacturer page](https://shop.apothecaryproducts.com/products/ezy-dose-pill-pouches); usable opening and loaded dimensions remain assumptions.
 
-Revised 2026-10-21. Physical testing remains pending.
+Design notes originally revised 2026-10-21. First full-print feedback recorded 2026-10-24; measured retention tests remain pending.
