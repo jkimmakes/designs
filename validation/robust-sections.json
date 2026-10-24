@@ -1,0 +1,356 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "mesh_sha256": {
+    "stl/01_sorting_tray_7_days_PLA.stl": "fe069fe5b68a4ea2b8a2d8caad2770041c3972ce2969a816e5507b42a85f7bf1",
+    "stl/02_retaining_stand_PLA.stl": "05cd7190c34d3c003f3eb82509cef5b92cf2e0617cd629f75599c60d26884934",
+    "individual-parts/divider_insert_PETG.stl": "f3242907f0aad4441bbad0164cc92f80de6af2f088a5413e3b07f6d230cc69da",
+    "individual-parts/wide_latch_spout_PETG.stl": "f6d31571777723e3b807c7a85a4b05783029b0fa8291969167b9563570b3fe5a",
+    "optional-fit-test/single_petg_clip.stl": "89ed6ebd119ac75a0f0a544f0844cbc59bb37df66c3cfe0086f6f68f2f715f49"
+  },
+  "pass": true,
+  "method": "Axis-parallel or rotated line intersections on exported binary STL triangles. Measurements sample known load-bearing sections and exclude deliberate edge bevel tips, engraved labels and rounded free ends. This is a geometric audit, not a universal minimum-thickness search or FEA.",
+  "measured_sections": {
+    "floor_below_divider_locator_grooves": {
+      "sampled_values_mm": [
+        2.2,
+        2.2,
+        2.2,
+        2.2,
+        2.2,
+        2.2
+      ],
+      "minimum_sampled_mm": 2.2,
+      "required_minimum_mm": 2.19,
+      "measurement": "Vertical rays through the six actual groove floors, away from funnel openings.",
+      "pass": true
+    },
+    "funnel_outlet_lips": {
+      "sampled_values_mm": [
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015,
+        2.015
+      ],
+      "minimum_sampled_mm": 2.015,
+      "required_minimum_mm": 2.0,
+      "measurement": "Horizontal rays through both sides of all seven chamfered outlet lips, 0.01 mm above the ends.",
+      "pass": true
+    },
+    "clip_head_bridge": {
+      "sampled_values_mm": [
+        3.0
+      ],
+      "minimum_sampled_mm": 3.0,
+      "required_minimum_mm": 2.99,
+      "measurement": "Vertical section through the recessed upper bridge at its broad middle.",
+      "pass": true
+    },
+    "clip_key": {
+      "sampled_values_mm": [
+        3.0
+      ],
+      "minimum_sampled_mm": 3.0,
+      "required_minimum_mm": 2.99,
+      "measurement": "Horizontal section through the short solid socket key at midwidth.",
+      "pass": true
+    },
+    "clip_arm_horizontal_sections": {
+      "sampled_values_mm": [
+        3.02566,
+        3.05004,
+        3.07786,
+        3.10707,
+        3.13738,
+        3.16771,
+        3.19796,
+        3.24746,
+        4.18756,
+        5.15574,
+        5.8361,
+        6.13814,
+        6.09058,
+        5.74588,
+        5.17639,
+        4.47869,
+        3.75879,
+        3.19173,
+        2.99038,
+        3.00013,
+        3.00012,
+        3.00012,
+        3.00011,
+        3.0001,
+        3.0001,
+        3.00009,
+        3.00008,
+        3.00008,
+        3.00007,
+        3.00007,
+        3.00006,
+        3.00005,
+        3.00005,
+        3.00004,
+        3.00003,
+        3.00003
+      ],
+      "minimum_sampled_mm": 2.99038,
+      "required_minimum_mm": 2.99,
+      "measurement": "Horizontal profile widths at 36 heights; excludes intentionally rounded free end and bevel faces. Curved portions widen to preserve the nominal 3 mm normal section.",
+      "pass": true
+    },
+    "fixed_rim_behind_divider_pocket": {
+      "sampled_values_mm": [
+        2.4,
+        2.39999
+      ],
+      "minimum_sampled_mm": 2.39999,
+      "required_minimum_mm": 2.39,
+      "measurement": "Both stand side skins at the divider pocket.",
+      "pass": true
+    },
+    "divider_border_low_band": {
+      "sampled_values_mm": [
+        1.81,
+        1.81
+      ],
+      "minimum_sampled_mm": 1.81,
+      "required_minimum_mm": 1.8,
+      "measurement": "Both short side borders at the bottom of the ramp into their seats.",
+      "pass": true
+    },
+    "divider_border_main": {
+      "sampled_values_mm": [
+        2.52,
+        2.52
+      ],
+      "minimum_sampled_mm": 2.52,
+      "required_minimum_mm": 2.51,
+      "measurement": "Both side borders above the lower seating ramp.",
+      "pass": true
+    },
+    "divider_blades": {
+      "sampled_values_mm": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "minimum_sampled_mm": 4.0,
+      "required_minimum_mm": 3.99,
+      "measurement": "All six divider walls at midheight.",
+      "pass": true
+    },
+    "short_divider_locator_feet": {
+      "sampled_values_mm": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "minimum_sampled_mm": 3.0,
+      "required_minimum_mm": 2.99,
+      "measurement": "All six short locator feet. Their projection below the tray surface is only 0.8 mm.",
+      "pass": true
+    },
+    "pour_spout_outlet_lips": {
+      "sampled_values_mm": [
+        2.01001,
+        2.01001
+      ],
+      "minimum_sampled_mm": 2.01001,
+      "required_minimum_mm": 2.0,
+      "measurement": "Both chamfered pour-spout walls 0.005 mm from the outlet.",
+      "pass": true
+    },
+    "inset_spout_cheek_0": {
+      "sampled_values_mm": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "minimum_sampled_mm": 4.0,
+      "required_minimum_mm": 3.99,
+      "measurement": "Actual full cheek thickness at three heights above the complete lower bevel; deliberate edge bevels excluded. No narrow flexible finger is present.",
+      "pass": true
+    },
+    "inset_spout_cheek_1": {
+      "sampled_values_mm": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "minimum_sampled_mm": 4.0,
+      "required_minimum_mm": 3.99,
+      "measurement": "Actual full cheek thickness at three heights above the complete lower bevel; deliberate edge bevels excluded. No narrow flexible finger is present.",
+      "pass": true
+    },
+    "stand_wall_panels": {
+      "sampled_values_mm": [
+        5.6,
+        5.60001
+      ],
+      "minimum_sampled_mm": 5.6,
+      "required_minimum_mm": 5.59,
+      "measurement": "Both side panels below the collar and outside the arches.",
+      "pass": true
+    },
+    "stand_feet": {
+      "sampled_values_mm": [
+        8.0,
+        8.0
+      ],
+      "minimum_sampled_mm": 8.0,
+      "required_minimum_mm": 7.99,
+      "measurement": "Both broad lower wall roots.",
+      "pass": true
+    }
+  },
+  "enclosed_latch_holes": [
+    {
+      "side": 0,
+      "sampled_opening_widths_mm": [
+        8.3,
+        8.3,
+        8.3
+      ],
+      "catch_projection_mm": 1.0,
+      "catch_engagement_into_backing_mm": 0.8,
+      "solid_above_and_below_mm": [
+        44.93174,
+        12.55
+      ],
+      "enclosed_straight_through_opening": true
+    },
+    {
+      "side": 1,
+      "sampled_opening_widths_mm": [
+        8.3,
+        8.3,
+        8.3
+      ],
+      "catch_projection_mm": 1.0,
+      "catch_engagement_into_backing_mm": 0.8,
+      "solid_above_and_below_mm": [
+        113.2,
+        12.55
+      ],
+      "enclosed_straight_through_opening": true
+    }
+  ],
+  "flush_outer_face_samples": [
+    {
+      "side": 0,
+      "height_above_floor_mm": -4.5,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 0,
+      "height_above_floor_mm": -3.5,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 0,
+      "height_above_floor_mm": -2.5,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 0,
+      "height_above_floor_mm": -12.2,
+      "outside_offset_mm": 1e-06
+    },
+    {
+      "side": 0,
+      "height_above_floor_mm": -11.8,
+      "outside_offset_mm": 2e-06
+    },
+    {
+      "side": 0,
+      "height_above_floor_mm": -11.5,
+      "outside_offset_mm": 1e-06
+    },
+    {
+      "side": 0,
+      "height_above_floor_mm": -11.0,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -4.5,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -3.5,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -2.5,
+      "outside_offset_mm": -0.0
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -12.2,
+      "outside_offset_mm": 0.0
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -11.8,
+      "outside_offset_mm": 1e-06
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -11.5,
+      "outside_offset_mm": 0.0
+    },
+    {
+      "side": 1,
+      "height_above_floor_mm": -11.0,
+      "outside_offset_mm": -0.0
+    }
+  ],
+  "wide_tab_face_samples": [
+    {
+      "side": 0,
+      "measured_face_span_mm": 11.65,
+      "nominal_envelope_mm": 12.0,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "measured_face_span_mm": 11.65,
+      "nominal_envelope_mm": 12.0,
+      "pass": true
+    }
+  ],
+  "latch_nominal_dimensions_mm": {
+    "tab_height_envelope": 12.0,
+    "tab_main_body_thickness": 4.0,
+    "supported_boss_width": 8,
+    "supported_boss_height": 3,
+    "boss_projection": 1.0,
+    "minimum_backing_above_opening": 2.92
+  },
+  "removed_features": [
+    "External mounting pads and braces",
+    "Separate push pins",
+    "Printed threads and nuts",
+    "Narrow split snap fingers"
+  ],
+  "physical_testing": "NOT PERFORMED",
+  "limitations": "Broad-cheek insertion force, elastic recovery, latch holding force, divider flex life and bag grip require physical trials. Small tip chamfers and relief seams are intentional finishing geometry, not freestanding structural tabs."
+}

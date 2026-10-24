@@ -1,0 +1,246 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "mesh_sha256": {
+    "stl/01_sorting_tray_7_days_PLA.stl": "fe069fe5b68a4ea2b8a2d8caad2770041c3972ce2969a816e5507b42a85f7bf1",
+    "stl/02_retaining_stand_PLA.stl": "05cd7190c34d3c003f3eb82509cef5b92cf2e0617cd629f75599c60d26884934",
+    "individual-parts/divider_insert_PETG.stl": "f3242907f0aad4441bbad0164cc92f80de6af2f088a5413e3b07f6d230cc69da",
+    "individual-parts/wide_latch_spout_PETG.stl": "f6d31571777723e3b807c7a85a4b05783029b0fa8291969167b9563570b3fe5a",
+    "optional-fit-test/spout_receiver_trial_PLA.stl": "e45441c6d81fada2825014d8ce628d39d51ff20e727515f04ac49a4715dea883"
+  },
+  "physical_testing": "NOT PERFORMED",
+  "method": "Seated fit and obstructed lift/outward motion use exported STL triangles. Only insertion/recovery of the broad PETG spout cheeks and divider release use idealized deflected CAD against exported rigid parts. Latch overlap is measured in the actual wall-hole regions, excluding support from the rest of the rebate. This is geometric capture, not a force, fracture or elastic-recovery prediction.",
+  "clearance_checks": {
+    "exported_divider_seats": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "exported_spout_seats": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "trial_receiver_fits_spout": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_pinch_0": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_pinch_0.5": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_pinch_1": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_pinch_1.5": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_pinch_2": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_pinch_2.7": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_tilt_0": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_tilt_2": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_4": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_6": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_8": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_10": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_12": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_14": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_16": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_18": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_tilt_20": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_clear_front_ledge_0.5": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_clear_front_ledge_1": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_clear_front_ledge_1.5": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_clear_front_ledge_2": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_lift_after_release_0": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_lift_after_release_2": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_lift_after_release_6": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_lift_after_release_12": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.1": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.2": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.3": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.4": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.5": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.6": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.7": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_0.8": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_1": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_1.5": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_2": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_3": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_4": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_6": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_8": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "broad_cheeks_deflected_insertion_12": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "cheeks_recover_in_seats_0": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "cheeks_recover_in_seats_0.2": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "cheeks_recover_in_seats_0.4": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "cheeks_recover_in_seats_0.6": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "cheeks_recover_in_seats_0.8": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "trial_receiver_deflected_insertion": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    }
+  },
+  "blocked_motion_checks": {
+    "front_ledge_blocks_divider_lift": {
+      "pass": true,
+      "intersection_volume_mm3": 114.486178
+    },
+    "side_ledges_block_divider_lift": {
+      "pass": true,
+      "intersection_volume_mm3": 9.477356
+    },
+    "enclosed_holes_capture_latches_on_lift": {
+      "pass": true,
+      "intersection_volume_mm3": 5.2097319
+    },
+    "latches_obstruct_outward_path_at_0_6mm": {
+      "pass": true,
+      "intersection_volume_mm3": 0.4833672
+    }
+  },
+  "motion_assumptions": {
+    "divider_tip_inward_motion_each_side_mm": 2.7,
+    "divider_tilt_deg": 20,
+    "divider_rearward_motion_mm": 2,
+    "maximum_idealized_spout_cheek_outward_deflection_mm": 0.8,
+    "spout_installation": "Stand, tray, then push spout diagonally into the wall rebates. Broad PETG cheeks deflect to pass the receiver edges and recover with integral catches in enclosed holes. One-time installation is intended."
+  },
+  "all_checks_passed": true,
+  "idealized_deflected_spout_connected_components": 1,
+  "idealized_diagnostic_exact_zero_area_facets_removed": 4
+}

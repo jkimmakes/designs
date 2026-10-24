@@ -1,0 +1,532 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "tray_mesh_sha256": "fe069fe5b68a4ea2b8a2d8caad2770041c3972ce2969a816e5507b42a85f7bf1",
+  "method": "Axis-parallel triangle intersections through each of the seven exported receivers. Recesses must leave continuous thick inner/outer webs, four-sided socket sections, a solid base and no separate front strip.",
+  "minimum_sampled_inlet_web_mm": 2.88,
+  "minimum_sampled_outer_socket_wall_mm": 2.44997,
+  "minimum_sampled_socket_side_wall_mm": 7.32222,
+  "obsolete_spout_reliefs_removed": true,
+  "receivers": [
+    {
+      "day": 1,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    },
+    {
+      "day": 2,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    },
+    {
+      "day": 3,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    },
+    {
+      "day": 4,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    },
+    {
+      "day": 5,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    },
+    {
+      "day": 6,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    },
+    {
+      "day": 7,
+      "top_web_samples": [
+        {
+          "depth_mm": 0.1,
+          "web_between_inlet_and_clip_recess_mm": 2.88
+        },
+        {
+          "depth_mm": 0.5,
+          "web_between_inlet_and_clip_recess_mm": 3.28
+        },
+        {
+          "depth_mm": 1,
+          "web_between_inlet_and_clip_recess_mm": 3.71349
+        },
+        {
+          "depth_mm": 2.9,
+          "web_between_inlet_and_clip_recess_mm": 4.89081
+        }
+      ],
+      "enclosed_socket_sections": [
+        {
+          "depth_mm": 3.1,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.00877
+        },
+        {
+          "depth_mm": 4,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 5.53835
+        },
+        {
+          "depth_mm": 5,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.08746
+        },
+        {
+          "depth_mm": 6,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 6.61806
+        },
+        {
+          "depth_mm": 7,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.12649
+        },
+        {
+          "depth_mm": 8,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 7.59913
+        },
+        {
+          "depth_mm": 9,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.05448
+        },
+        {
+          "depth_mm": 10,
+          "outer_wall_mm": 2.45001,
+          "inner_wall_mm": 8.48157
+        },
+        {
+          "depth_mm": 11.3,
+          "outer_wall_mm": 2.44997,
+          "inner_wall_mm": 8.99488
+        }
+      ],
+      "side_wall_widths_at_5mm_depth_mm": [
+        7.32222,
+        7.32222
+      ],
+      "no_separate_front_strip": true,
+      "blind_socket_has_solid_base": true
+    }
+  ],
+  "pass": true,
+  "physical_testing": "NOT PERFORMED",
+  "limitations": "These geometric checks do not measure printed strength or clip holding force."
+}

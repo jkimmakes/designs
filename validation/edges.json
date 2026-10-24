@@ -1,0 +1,24 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "method": "Triangle line intersections on the exported clip and packed spout, independent of the CAD bevel operations.",
+  "clip_mesh_sha256": "89ed6ebd119ac75a0f0a544f0844cbc59bb37df66c3cfe0086f6f68f2f715f49",
+  "packed_mesh_sha256": "638415206024bf4e8c10920a8c22a2d8445cd159336f1d4d22a40516d51d2252",
+  "clip_broad_face_width_reductions_mm": [
+    0.83986,
+    0.83986
+  ],
+  "clip_tip_width_at_0_08mm_above_end_mm": 1.43917,
+  "clip_width_at_1_3mm_above_end_mm": 3.00502,
+  "spout_outlet_bottom_bevel_mm": 0.59501,
+  "spout_outlet_floor_bevel_mm": 0.59658,
+  "spout_outlet_side_bevels_mm": [
+    0.60128,
+    0.60127
+  ],
+  "spout_outlet_wall_widths_at_mid_height_mm": [
+    2.01001,
+    2.01001
+  ],
+  "pass": true,
+  "physical_testing": "NOT PERFORMED"
+}

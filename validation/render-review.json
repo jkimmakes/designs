@@ -1,0 +1,219 @@
+{
+  "date": "2026-10-21",
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "rendered_views": {
+    "assembly": {
+      "path": "renders/assembly.png",
+      "sha256": "81ecb196d4e960ddb9b14c183c1730d57c5c0c17d290bc978e7ea5561478b96f"
+    },
+    "assembly_step_1_walls": {
+      "path": "renders/assembly_step_1_walls.png",
+      "sha256": "f98dd041a40d2dad2c18275007b2fa60e014c64a2a791bc267bd864a6b38fd72"
+    },
+    "assembly_step_2_tray": {
+      "path": "renders/assembly_step_2_tray.png",
+      "sha256": "0abdeec2e59990cf620a42700ba4089a1dbfb42798ba52652300b20fca30a6c6"
+    },
+    "assembly_step_3_spout": {
+      "path": "renders/assembly_step_3_spout.png",
+      "sha256": "f903fb30254da1110d81413f7d6ec831840a020206e478b768b10143d2ac37b9"
+    },
+    "bag_orientation": {
+      "path": "renders/bag_orientation.png",
+      "sha256": "c1fa9e7e07e6aae0cd2fe41f45c2e7323a9671f5f7c649a474a7ecd9611d6365"
+    },
+    "bare_neck": {
+      "path": "renders/bare_neck.png",
+      "sha256": "2121091ceab2985403c92597cf1c2822559177d348ce1fc4c4c9d966179aa929"
+    },
+    "border_end": {
+      "path": "renders/border_end.png",
+      "sha256": "396391c4dfbdc91282450f498ceaac367f2743ece3e82ada3f9299f1e3cf6aa2"
+    },
+    "clip_attachment": {
+      "path": "renders/clip_attachment.png",
+      "sha256": "628dfbbe21dd05aba7c1a36294d016afc8ba42894ffae99eaffa431a4a1a764f"
+    },
+    "clip_seated": {
+      "path": "renders/clip_seated.png",
+      "sha256": "3217f90bb90f8bc0d65cd009d0c70ff0f4af264b254776be8a961513dac9045a"
+    },
+    "clip_side": {
+      "path": "renders/clip_side.png",
+      "sha256": "c218c55fa1e014ea8ef68cbdc5d6242e28f89c9aad8e53c51927d72c4dda5f7d"
+    },
+    "divider_insert": {
+      "path": "renders/divider_insert.png",
+      "sha256": "61b3d98c3a27e17239058aafb936219de5bb4d4805249a92a2b7699ef544e07c"
+    },
+    "divider_release": {
+      "path": "renders/divider_release.png",
+      "sha256": "953e3774a17df6ac663050933b378a8236a6e90fe35118e5a0396af6ec6113d9"
+    },
+    "divider_seating": {
+      "path": "renders/divider_seating.png",
+      "sha256": "cb2a142cd51d761722543eac932b5b6c97b32732230bd4fab7d48fab88970d33"
+    },
+    "front_retainer": {
+      "path": "renders/front_retainer.png",
+      "sha256": "c3b8fcfdf5c0461b0b95acc30dc16f2b954f1bcc091a62445fbcd3b690f6116a"
+    },
+    "inset_cheeks": {
+      "path": "renders/inset_cheeks.png",
+      "sha256": "eaa183b039b78600ba68309790c2d9c6396dc5cf1313b5a0b4302a10af8bf1a9"
+    },
+    "latch_inside": {
+      "path": "renders/latch_inside.png",
+      "sha256": "f9a946a5939ea56078ed120f73038334134cc0169d2dece58d382d966463d03e"
+    },
+    "latch_section": {
+      "path": "renders/latch_section.png",
+      "sha256": "17605230cc3acf06f45dbf1b6065f0b4ea43d09e0b04fbe4d2a85e7556d09b68"
+    },
+    "lip_section": {
+      "path": "renders/lip_section.png",
+      "sha256": "bffa1dacc1d823e6267c249c17bbf214d5251830823ac5bcfad595cef24478a1"
+    },
+    "loose_clip": {
+      "path": "renders/loose_clip.png",
+      "sha256": "2ea3d71f502a3afb105f7b253612eee5bc88d20fb614fd4e80259f93e35f004b"
+    },
+    "receiver_print": {
+      "path": "renders/receiver_print.png",
+      "sha256": "71e505ca3892f5f4d7b5ccaa98b090195072cef8559d5d837c788589dcbaba7d"
+    },
+    "receiver_section": {
+      "path": "renders/receiver_section.png",
+      "sha256": "466e7dababa88dd00c2945dceabf38d940c64e2b70de537d1680b5ce74160d33"
+    },
+    "receiver_top": {
+      "path": "renders/receiver_top.png",
+      "sha256": "1fa88b20a0687dc4d18fb9eb1a7231683e0bf22e3ebc6dfbcdf55f63d0de951e"
+    },
+    "return_corner_underside": {
+      "path": "renders/return_corner_underside.png",
+      "sha256": "0773c44ad3941b92e812254bad0dd651a5d48cc238c89edc910e992a09af6489"
+    },
+    "return_lip": {
+      "path": "renders/return_lip.png",
+      "sha256": "dc1f9fa0c705eb2b34e0cf3cb122149b9d538a01e11edf843a8aea1982f3b34c"
+    },
+    "rim_section": {
+      "path": "renders/rim_section.png",
+      "sha256": "8ad22fedc4318da3497fc60cae379076822f4125ef015c7b287b1dfde12dd2c2"
+    },
+    "second_print": {
+      "path": "renders/second_print.png",
+      "sha256": "714b06a166bd89ad805bdb8e47649357c2e9ff2b12a4aa8e800138446886aabe"
+    },
+    "side_retainer": {
+      "path": "renders/side_retainer.png",
+      "sha256": "8e33ef1fe095d2700d5d9f834972d26c101bade084794ab923118b223fe53773"
+    },
+    "spout_detail": {
+      "path": "renders/spout_detail.png",
+      "sha256": "52f31a38922cde693e183c2ba0a4ed7d4a5960e26d3978f63904920c35ff0697"
+    },
+    "spout_fit_sample": {
+      "path": "renders/spout_fit_sample.png",
+      "sha256": "eb9975dce387ab4ba6da889ffbb49ccee0a1eec98ded2e3dd5a0e5de7f06b85d"
+    },
+    "spout_install": {
+      "path": "renders/spout_install.png",
+      "sha256": "c27e53759f3058b22b65d5a4cb161a579ae6f6e4a6c9f0b6d567443f460479c0"
+    },
+    "spout_left": {
+      "path": "renders/spout_left.png",
+      "sha256": "31295df6c0181011a74f854c9fbf7df5e961d18ab8788c5b8084427dfb629d03"
+    },
+    "spout_outlet": {
+      "path": "renders/spout_outlet.png",
+      "sha256": "ee9e9346d0413afaa582a8e944a72430ee8a64fa147bc1bda7b3f6d12b7ad1dc"
+    },
+    "spout_print": {
+      "path": "renders/spout_print.png",
+      "sha256": "0e06c9bc68024c44e8eafa0f6251b06278a73481012c8f850f9dd37e89ffbf63"
+    },
+    "spout_right": {
+      "path": "renders/spout_right.png",
+      "sha256": "bd93d4d0bed5550c55c65e5a4fe6f9d0b9c600bc81923010a7d7b8ab7bed9954"
+    },
+    "spout_top": {
+      "path": "renders/spout_top.png",
+      "sha256": "8a78c6e0845561df7ec47675b52681332d277d3d522a29b65f3606c9dc6859be"
+    },
+    "spout_underside": {
+      "path": "renders/spout_underside.png",
+      "sha256": "b59a8f8f8dbad889b2862eb09a979e5910c24f9238dc1df171351b919af9bc82"
+    },
+    "third_print": {
+      "path": "renders/third_print.png",
+      "sha256": "9f491d8fbfeaca91b41d78cb4679f865fe9b1cec10d83562c4d962f08de25597"
+    },
+    "tray_only_top": {
+      "path": "renders/tray_only_top.png",
+      "sha256": "09acdc49df98a38cadb48807e1f2097df432b5309da7eb179271af325ae67b28"
+    },
+    "tray_only_underside": {
+      "path": "renders/tray_only_underside.png",
+      "sha256": "5888aa2cbbaca460960f2be39a726ab877a205311c74f81d1f5bf8e6474099e1"
+    },
+    "wall_rebate": {
+      "path": "renders/wall_rebate.png",
+      "sha256": "8fa718bd8153855683dc4727c1842b7a02de2a15a3e2036ef85b582559d0b975"
+    },
+    "working_surface": {
+      "path": "renders/working_surface.png",
+      "sha256": "32d15288d76dc6c4ae83b3c3f1c640aa0c1b4fde067fd7d3b4d7f02f83206332"
+    }
+  },
+  "review_method": "Native CAD PNGs of the spout corner, both side angles, outside wall recess, inset cheeks, catch section, inside opening and PETG bed were visually inspected. Actual exported triangles independently establish flush outer faces, seated clearance, enclosed catch holes and obstructed lift/outward motion. Insertion uses an explicitly idealized cheek-flex pose, not a mechanics simulation.",
+  "reviewed_views": [
+    "spout_print",
+    "receiver_print",
+    "spout_fit_sample",
+    "spout_detail",
+    "spout_left",
+    "spout_right",
+    "wall_rebate",
+    "inset_cheeks",
+    "latch_section",
+    "latch_inside",
+    "third_print"
+  ],
+  "observations": [
+    {
+      "views": [
+        "spout_detail",
+        "spout_left",
+        "spout_right"
+      ],
+      "result": "Broad spout side sections occupy recesses within the stand wall planes. Exterior pads, braces, pin heads and fasteners are gone. Edge bevels and narrow assembly seams remain intentional."
+    },
+    {
+      "views": [
+        "wall_rebate",
+        "latch_section",
+        "latch_inside"
+      ],
+      "result": "The catch is an embossed feature fully supported by the spout side wall. Its tip sits inside an enclosed backing-wall opening. Material remains above and below the hole; the outer face stays flush. The corner view is cropped for inspection."
+    },
+    {
+      "views": [
+        "inset_cheeks"
+      ],
+      "result": "Broad tabs have a 12 mm face envelope and 4 mm main sections, enlarged from 7 mm and 3.35 mm. A 14 mm deep spout base carries their roots in the supplied print orientation. Their rounded ends and eased edges continue the surrounding lower-wall transition. The deeper spout base follows the same lower shoulder as the stand; the exported root is checked at seven heights below the working floor."
+    },
+    {
+      "views": [
+        "third_print"
+      ],
+      "result": "One divider, one spout and seven clips share the PETG bed. There are no separate attachment pieces; three jobs produce eleven assembled pieces. The raised spout tabs start on the body in the supplied outlet-down orientation. The automatic-support audit generates zero support extrusion for the spout."
+    }
+  ],
+  "numeric_printability_report": "printability.json",
+  "numeric_section_report": "robust-sections.json",
+  "numeric_retention_report": "retention.json",
+  "numeric_surface_report": "surfaces.json",
+  "physical_testing": "NOT PERFORMED"
+}

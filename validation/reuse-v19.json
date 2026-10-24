@@ -1,0 +1,26 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "previous_version": "raised-latch-v19",
+  "method": "Compare complete exported vertex sets at 0.00001 mm precision; the CAD modules and dimensions for these parts are unchanged. The stand and spout require the matching v20 design.",
+  "parts": {
+    "stl/01_sorting_tray_7_days_PLA.stl": {
+      "mesh_sha256": "fe069fe5b68a4ea2b8a2d8caad2770041c3972ce2969a816e5507b42a85f7bf1",
+      "previous_mesh_sha256": "fe069fe5b68a4ea2b8a2d8caad2770041c3972ce2969a816e5507b42a85f7bf1",
+      "vertex_sets_match_at_mm": 1e-05,
+      "pass": true
+    },
+    "individual-parts/divider_insert_PETG.stl": {
+      "mesh_sha256": "f3242907f0aad4441bbad0164cc92f80de6af2f088a5413e3b07f6d230cc69da",
+      "previous_mesh_sha256": "f3242907f0aad4441bbad0164cc92f80de6af2f088a5413e3b07f6d230cc69da",
+      "vertex_sets_match_at_mm": 1e-05,
+      "pass": true
+    },
+    "individual-parts/seven_clips_PETG.stl": {
+      "mesh_sha256": "540bdc63505395912925cbd4a03f3874ca45882e7c4d99df95d96d2693a1b362",
+      "previous_mesh_sha256": "ef3e3d4668e22a8ab7209268ad27c34782cff0eea72e5d86a9f4ad67a8e32ef8",
+      "vertex_sets_match_at_mm": 1e-05,
+      "pass": true
+    }
+  },
+  "pass": true
+}

@@ -1,0 +1,369 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "packed_mesh_sha256": "05cd7190c34d3c003f3eb82509cef5b92cf2e0617cd629f75599c60d26884934",
+  "insert_mesh_sha256": "638415206024bf4e8c10920a8c22a2d8445cd159336f1d4d22a40516d51d2252",
+  "method": "Axis-parallel triangle intersections on actual exported triangles. The full-height spout root is compared against the thickened fixed rim; the inset cheek latches sit below the floor without interrupting these contours.",
+  "tolerance_mm": 0.035,
+  "wall_samples": [
+    {
+      "height_above_floor_mm": 0.1,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.9e-05,
+        "back_inner": 3.2e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 0.3,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.4e-05,
+        "back_inner": 2.8e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 0.81,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.3e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 1.5,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.3e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 1.99,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.4e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 2.01,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.4e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 3,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.4e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 7,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.7e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 7.9,
+      "normal_offset_mm": {
+        "left_outer": -1.5e-05,
+        "left_inner": -2.8e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 8.1,
+      "normal_offset_mm": {
+        "left_outer": -5e-05,
+        "left_inner": -2.8e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 4.8e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 8.5,
+      "normal_offset_mm": {
+        "left_outer": -6e-06,
+        "left_inner": -2.8e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1.1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 9.1,
+      "normal_offset_mm": {
+        "left_outer": -6e-06,
+        "left_inner": -2.8e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1.1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 10.5,
+      "normal_offset_mm": {
+        "left_outer": -6e-06,
+        "left_inner": -2.9e-05,
+        "back_inner": 2.3e-05,
+        "back_outer": 1.1e-05
+      }
+    },
+    {
+      "height_above_floor_mm": 10.9,
+      "normal_offset_mm": {
+        "left_outer": 2.5e-05,
+        "left_inner": 0.000114,
+        "back_inner": -0.000113,
+        "back_outer": -2.8e-05
+      }
+    }
+  ],
+  "physical_testing": "NOT PERFORMED",
+  "short_border": {
+    "nominal_border_and_divider_end_y_mm": 70.3,
+    "exported_left_right_border_end_y_mm": [
+      70.299999,
+      70.299999
+    ],
+    "exported_divider_end_y_mm": 70.299999,
+    "side_faces": [
+      {
+        "native_y_mm": 50,
+        "height_above_floor_mm": 1.5,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 50,
+        "height_above_floor_mm": 2.01,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 50,
+        "height_above_floor_mm": 3,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 50,
+        "height_above_floor_mm": 7,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 50,
+        "height_above_floor_mm": 7.9,
+        "left_right_inner_offset_mm": [
+          -1e-06,
+          3e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.29,
+        "height_above_floor_mm": 1.5,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.29,
+        "height_above_floor_mm": 2.01,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.29,
+        "height_above_floor_mm": 3,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.29,
+        "height_above_floor_mm": 7,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.29,
+        "height_above_floor_mm": 7.9,
+        "left_right_inner_offset_mm": [
+          -1e-06,
+          3e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.56,
+        "height_above_floor_mm": 1.5,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.56,
+        "height_above_floor_mm": 2.01,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.56,
+        "height_above_floor_mm": 3,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.56,
+        "height_above_floor_mm": 7,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 70.56,
+        "height_above_floor_mm": 7.9,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 100,
+        "height_above_floor_mm": 1.5,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 100,
+        "height_above_floor_mm": 2.01,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 100,
+        "height_above_floor_mm": 3,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 100,
+        "height_above_floor_mm": 7,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      },
+      {
+        "native_y_mm": 100,
+        "height_above_floor_mm": 7.9,
+        "left_right_inner_offset_mm": [
+          -0.0,
+          -4e-06
+        ]
+      }
+    ]
+  },
+  "raised_lip": {
+    "height_above_insert_mm": 3.0,
+    "outside_ramp_slope": 1.0,
+    "front_side_crest_width_mm": 1.952,
+    "insert_top_above_floor_mm": 8.0
+  },
+  "lower_spout_shoulder_samples": [
+    {
+      "height_above_floor_mm": -13.4,
+      "left_back_outer_offset_mm": [
+        -1e-05,
+        1.5e-05
+      ]
+    },
+    {
+      "height_above_floor_mm": -12.7,
+      "left_back_outer_offset_mm": [
+        -1e-05,
+        1.5e-05
+      ]
+    },
+    {
+      "height_above_floor_mm": -12.2,
+      "left_back_outer_offset_mm": [
+        -1e-05,
+        1.5e-05
+      ]
+    },
+    {
+      "height_above_floor_mm": -11.7,
+      "left_back_outer_offset_mm": [
+        0.002279,
+        -0.002275
+      ]
+    },
+    {
+      "height_above_floor_mm": -11.4,
+      "left_back_outer_offset_mm": [
+        0.004565,
+        -0.004566
+      ]
+    },
+    {
+      "height_above_floor_mm": -11.0,
+      "left_back_outer_offset_mm": [
+        -1.5e-05,
+        1e-05
+      ]
+    },
+    {
+      "height_above_floor_mm": -9.0,
+      "left_back_outer_offset_mm": [
+        -1.5e-05,
+        1e-05
+      ]
+    }
+  ],
+  "crest_height_offsets_mm": [
+    -3.9e-05,
+    -3.9e-05
+  ],
+  "maximum_wall_or_crest_offset_mm": 0.004566,
+  "pass": true
+}

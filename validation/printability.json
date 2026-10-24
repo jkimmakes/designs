@@ -1,0 +1,106 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "physical_testing": "NOT PERFORMED",
+  "mesh_sha256": {
+    "individual-parts/wide_latch_spout_PETG.stl": "f6d31571777723e3b807c7a85a4b05783029b0fa8291969167b9563570b3fe5a",
+    "stl/02_retaining_stand_PLA.stl": "05cd7190c34d3c003f3eb82509cef5b92cf2e0617cd629f75599c60d26884934",
+    "optional-fit-test/spout_receiver_trial_PLA.stl": "e45441c6d81fada2825014d8ce628d39d51ff20e727515f04ac49a4715dea883"
+  },
+  "method": "Actual binary STL sections at 0.2 mm layer spacing compare outline vertices and edge midpoints to the preceding layer footprint in the tab region. Separate forced-on automatic-support slices inspect real extrusion paths; full production slicing is recorded separately. These are geometric print checks, not a force or print-success guarantee.",
+  "layer_height_mm": 0.2,
+  "maximum_allowed_sampled_layer_reach_mm": 0.23,
+  "automatic_support_checks": {
+    "spout": {
+      "pass": true,
+      "automatic_supports_enabled": true,
+      "support_threshold_degrees": 40,
+      "bridges_left_unsupported": false,
+      "support_extrusion": {
+        "extrusion_moves": 0,
+        "filament_length_mm": 0.0,
+        "extrusion_volume_cm3": 0.0,
+        "bounds_min_mm": null,
+        "bounds_max_mm": null
+      }
+    },
+    "stand": {
+      "pass": true,
+      "automatic_supports_enabled": true,
+      "support_threshold_degrees": 40,
+      "bridges_left_unsupported": true,
+      "support_extrusion": {
+        "extrusion_moves": 10294,
+        "filament_length_mm": 1352.82,
+        "extrusion_volume_cm3": 3.254,
+        "bounds_min_mm": [
+          1.2,
+          19.199,
+          1.1
+        ],
+        "bounds_max_mm": [
+          242.603,
+          184.454,
+          8.6
+        ]
+      },
+      "support_points_in_expanded_receiver_regions": [
+        {
+          "rebate": 0,
+          "catch_opening": 0
+        },
+        {
+          "rebate": 0,
+          "catch_opening": 0
+        }
+      ],
+      "note": "Support may remain on unrelated stand/corner contours; none enters the inspected tab seats or latch openings."
+    },
+    "trial": {
+      "pass": true,
+      "automatic_supports_enabled": true,
+      "support_threshold_degrees": 40,
+      "bridges_left_unsupported": true,
+      "support_extrusion": {
+        "extrusion_moves": 204,
+        "filament_length_mm": 15.13,
+        "extrusion_volume_cm3": 0.036,
+        "bounds_min_mm": [
+          91.7,
+          71.7,
+          5.0
+        ],
+        "bounds_max_mm": [
+          125.3,
+          105.299,
+          5.0
+        ]
+      },
+      "support_points_in_expanded_receiver_regions": [
+        {
+          "rebate": 0,
+          "catch_opening": 0
+        },
+        {
+          "rebate": 0,
+          "catch_opening": 0
+        }
+      ],
+      "note": "Support may remain on unrelated stand/corner contours; none enters the inspected tab seats or latch openings."
+    }
+  },
+  "pass": true,
+  "raised_tab_layer_growth": {
+    "planes_sampled": 146,
+    "range_print_z_mm": [
+      25.9,
+      54.9
+    ],
+    "maximum_outline_reach_from_previous_layer_mm": 0.2,
+    "pass": true
+  },
+  "previous_v18_comparison": {
+    "previous_mesh_sha256": "86b66cfb624e69338f5795b19ff1a383fc68bc864efbae995c84ea9481c0c1ca",
+    "maximum_outline_reach_mm": 3.722976,
+    "note": "Diagnostic baseline only; no previous file is needed to validate the current design."
+  }
+}
