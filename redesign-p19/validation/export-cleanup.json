@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "discarded_numerical_sheets": [
+    {
+      "faces": 128,
+      "minimum_extent_mm": 4.76837158203125e-07,
+      "absolute_volume_mm3": 6.956415745662525e-07
+    }
+  ],
+  "maximum_allowed_sheet_extent_mm": 0.0001,
+  "maximum_allowed_sheet_volume_mm3": 0.0001,
+  "body_components": 1,
+  "watertight_binary_STL": true
+}

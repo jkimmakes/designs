@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-02",
+  "status": "reviewed",
+  "geometry_checks": "pass",
+  "views_inspected": [
+    {
+      "file": "assembly.png",
+      "sha256": "be116706edb87164cba00adcae836191881b68d09fab57471f1c217f4e2b1142"
+    },
+    {
+      "file": "entry.png",
+      "sha256": "2ca12b0b766e366520e9120a431155c7de441af35e0c9f780fe3bdfdc4550e5b"
+    },
+    {
+      "file": "entry_reverse.png",
+      "sha256": "e020a9e9f1527dee872e060977a7a6c9da10db3c3d13719cd88d8ebd40e00812"
+    },
+    {
+      "file": "overflow.png",
+      "sha256": "8567da792861cedff4b741d9efef0d3faa9fe1de58b89b4160f1a438550e8088"
+    },
+    {
+      "file": "removable.png",
+      "sha256": "776ed4e1f7384133abf6ee7006e4f292c9f8190d6c2d57741fbe32aac452f692"
+    }
+  ],
+  "observations": [
+    "Both sides of the daily entry were inspected; the side crowns follow the existing scoop taper.",
+    "The full-height overflow facade, rebate and inner cove meet their surrounding wall datums.",
+    "The withdrawn view preserves independently removable daily scoops and overflow drawer.",
+    "Small running seams and the original rounded rim valleys remain visible."
+  ],
+  "exports_sha256": {
+    "overflow_surround_FULL_HEIGHT_REVIEW.stl": "065ca7376b59b58d753b17598f2f7da39d5f9cb170b87d231cd0c249af8f59a9",
+    "daily_entry_scoop_REVIEW.stl": "9d9fbf20cf2dc1d434d9f37b95f2b822135f3a25c302effe6386213bd66647bc",
+    "daily_seated_REVIEW.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "daily_entry_surround_REVIEW.stl": "12010ba44c6ab185353ff3b762497a1fc87f0ad6df85738a8448a2024fffc308",
+    "overflow_seated_REVIEW.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b",
+    "daily_scoop_PETG_REVIEW.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "overflow_drawer_PETG_REVIEW.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "body_PLA_REVIEW.stl": "5a605f0a0871628962f0a7d6d2ffbda20f33071407c58b24058111d4cc14554e"
+  },
+  "inspection_source_sha256": "9b046741aee6f60aebf4fb785989b0db4181ddfcfbd068b8bccca216d8ff56af",
+  "physical_fit_tested": false,
+  "new_print_started": false
+}

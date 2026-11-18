@@ -1,0 +1,180 @@
+{
+  "status": "conditional_static_witness",
+  "assortment_count": 7,
+  "measured_by_user": {
+    "large_count": 2,
+    "largest_length_diameter_mm": [
+      25,
+      10
+    ]
+  },
+  "assumed_proxies": {
+    "medium_count": 3,
+    "medium_mm": [
+      18,
+      8
+    ],
+    "small_count": 2,
+    "small_mm": [
+      10,
+      5
+    ]
+  },
+  "placements": [
+    {
+      "kind": "large",
+      "length_diameter_mm": [
+        25,
+        10
+      ],
+      "center_mm": [
+        -5.5,
+        34,
+        8.35
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        -10.5,
+        21.5,
+        3.349999999999831,
+        -0.5,
+        46.5,
+        13.349999999999831
+      ]
+    },
+    {
+      "kind": "large",
+      "length_diameter_mm": [
+        25,
+        10
+      ],
+      "center_mm": [
+        5.5,
+        34,
+        8.35
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        0.5,
+        21.5,
+        3.349999999999831,
+        10.5,
+        46.5,
+        13.349999999999831
+      ]
+    },
+    {
+      "kind": "medium",
+      "length_diameter_mm": [
+        18,
+        8
+      ],
+      "center_mm": [
+        -8.2,
+        57,
+        10.95
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        -12.2,
+        48.0,
+        6.949999999999822,
+        -4.199999999999999,
+        66.0,
+        14.949999999999822
+      ]
+    },
+    {
+      "kind": "medium",
+      "length_diameter_mm": [
+        18,
+        8
+      ],
+      "center_mm": [
+        0,
+        57,
+        8.95
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        -4.0,
+        48.0,
+        4.949999999999829,
+        4.0,
+        66.0,
+        12.949999999999829
+      ]
+    },
+    {
+      "kind": "medium",
+      "length_diameter_mm": [
+        18,
+        8
+      ],
+      "center_mm": [
+        8.2,
+        57,
+        10.95
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        4.199999999999999,
+        48.0,
+        6.949999999999822,
+        12.2,
+        66.0,
+        14.949999999999822
+      ]
+    },
+    {
+      "kind": "small",
+      "length_diameter_mm": [
+        10,
+        5
+      ],
+      "center_mm": [
+        0,
+        29,
+        13.55
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        -2.5,
+        24.0,
+        11.049999999999812,
+        2.5,
+        34.0,
+        16.049999999999812
+      ]
+    },
+    {
+      "kind": "small",
+      "length_diameter_mm": [
+        10,
+        5
+      ],
+      "center_mm": [
+        0,
+        39,
+        13.55
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": [
+        -2.5,
+        34.0,
+        11.049999999999812,
+        2.5,
+        44.0,
+        16.049999999999812
+      ]
+    }
+  ],
+  "closed_lid_vertical_clearance_mm": 13.450000000000184,
+  "limitations": "Medium/small dimensions and thickness are unmeasured. Capsule proxies are manually arranged, partly stacked. This proves only an interference-free static arrangement; it does not prove spontaneous settling, stability, retention, real capacity or dispensing.",
+  "source_sha256": {
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "exports/scoop_unlabelled.stl": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+    "exports/body.stl": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+    "exports/lid.stl": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b"
+  }
+}

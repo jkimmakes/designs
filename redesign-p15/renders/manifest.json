@@ -1,0 +1,14 @@
+[
+  {
+    "file": "spring_side_a.png",
+    "sha256": "dd822de8d945599948ebbf998c3aabd57c9e6cf09f17cf86f06f4408f48e6244"
+  },
+  {
+    "file": "spring_side_b.png",
+    "sha256": "0fdc1e15637e5db37dd67f1f728301299a39c49a8c4dab030f1ee4ddc9844967"
+  },
+  {
+    "file": "matching_receiver.png",
+    "sha256": "5af02200ae1f138882fbb8a8a943dee805db85e1dc2d3e1f02037ec61caa16ec"
+  }
+]

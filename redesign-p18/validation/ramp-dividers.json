@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "divider_count": 6,
+  "removed_material_mm3": 4.380642493435997e-06,
+  "addition_outside_ramp_dividers_mm3": 5.23400992143673e-12,
+  "root_volume_outside_existing_solid_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "measured_rises_above_P17_ramp_mm": [
+    [
+      4.969297000000001,
+      4.970007000000001,
+      4.970103000000002,
+      4.9699719999999985
+    ],
+    [
+      4.969297000000001,
+      4.970007000000001,
+      4.970103000000002,
+      4.9699719999999985
+    ],
+    [
+      4.969297000000001,
+      4.970007000000001,
+      4.970103000000002,
+      4.9699719999999985
+    ],
+    [
+      4.969297000000001,
+      4.970007000000001,
+      4.970103000000002,
+      4.9699719999999985
+    ],
+    [
+      4.969297000000001,
+      4.970007000000001,
+      4.970103000000002,
+      4.9699719999999985
+    ],
+    [
+      4.969297000000001,
+      4.970007000000001,
+      4.970103000000002,
+      4.9699719999999985
+    ]
+  ],
+  "base_width_mm": 6.0,
+  "flat_top_width_mm": 2.4,
+  "clear_width_between_bases_mm": 27.5,
+  "added_material_in_front_of_handoff_mm3": 1.7423557369341199e-15,
+  "notes": [
+    "Only six integrated dividers were added.",
+    "Rounded shoulders and longitudinal blends grow from the solid ramp.",
+    "The existing full-body support strategy is unchanged; the new ribs have buried roots.",
+    "Physical sweeping remains untested. No print job was created."
+  ],
+  "source_sha256": {
+    "check_ramps.py": "09bc4239641647438bb1736fd90f5b456fd00f9752a28aa6409b622cb7dfbaae"
+  }
+}

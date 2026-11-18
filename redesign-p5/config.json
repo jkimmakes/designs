@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "prototype": "scoop-organizer-p5-overflow-drawer-piano-hinge",
+  "days": 7,
+  "day_pitch": 33.5,
+  "side_margin": 4.75,
+  "depth": 188,
+  "deck_z": 25,
+  "wall_top": 35,
+  "base_t": 6,
+  "bay_web_top": 22.2,
+  "scoop": {
+    "width": 29.6,
+    "length": 88,
+    "grip_length": 12,
+    "floor_t": 2.4,
+    "depth": 13,
+    "wall_t": 2.4,
+    "nose_rise": 3,
+    "nose_fraction": 0.25,
+    "mouth_ratio": 0.8,
+    "plan_corner": 1,
+    "running_clearance": 0.3,
+    "z": 6.3
+  },
+  "guide": {
+    "start_gap": 0.3,
+    "end_y": 114,
+    "handoff_downstep": 0.2
+  },
+  "lid": {
+    "panel_t": 1.2,
+    "rim_t": 6.65,
+    "seat_clearance": 0.6,
+    "z": 35.9,
+    "open_angle": 110
+  },
+  "enclosure": {
+    "skirt_t": 2.4,
+    "body_side_t": 6.1,
+    "side_overlap": 3,
+    "front_bottom_z": 0.35,
+    "roof_clearance": 1.4,
+    "rear_backing_t": 3,
+    "edge_chamfer": 0.6,
+    "rear_backing_setback": 5,
+    "cove_r": 6
+  },
+  "hinge": {
+    "bore_d": 2.3,
+    "shaft_d": 1.75,
+    "shaft_range": [
+      1.7,
+      1.8
+    ],
+    "outer_r": 5.5,
+    "root_r": 2.5,
+    "gap": 0.6,
+    "axis_y_offset": 7,
+    "axis_z": 37,
+    "retention": "filament ends formed into heads after assembly; physical trial required",
+    "head_d": 2.8,
+    "head_t": 0.8,
+    "coupon_bores": [
+      2.1,
+      2.2,
+      2.3,
+      2.4
+    ],
+    "web_depth": 9,
+    "max_segments": 15,
+    "target_segment_l": 14,
+    "edge_margin": 8,
+    "min_segment_l": 8
+  },
+  "assumptions": {
+    "bag_gauge_opening_mm": [
+      32,
+      12
+    ],
+    "bag_insertion_mm": 10,
+    "largest_capsule_mm": [
+      25,
+      10
+    ],
+    "smallest_tablet_mm": [
+      5,
+      3
+    ],
+    "daily_assortment": {
+      "large": 2,
+      "medium": 3,
+      "small": 2,
+      "largest_mm": [
+        25,
+        10
+      ],
+      "source": "user-reported approximate dimensions; medium and small dimensions unmeasured"
+    },
+    "packing_probe_mm": {
+      "large": [
+        25,
+        10
+      ],
+      "medium": [
+        18,
+        8
+      ],
+      "small": [
+        10,
+        5
+      ]
+    },
+    "return_spout": "P5: one pull-out left overflow drawer with wall face, rounded bowl and tapered pour nose; stows beneath the working deck.",
+    "working_area": "prototype parameter, not measured user minimum",
+    "status": "P5 responds to P4 review; revised printed fit, overflow flow and capacity remain unmeasured."
+  },
+  "working_basin": {
+    "recess": 1.6,
+    "front_offset": 1,
+    "cove_r": 6
+  },
+  "side_grips": {
+    "y_start": 18,
+    "y_end": 38,
+    "radius": 5.5,
+    "center_x": -2.2
+  },
+  "overflow": {
+    "side": "left",
+    "start_y": 134,
+    "opening_length": 40,
+    "cap_inner_x": 13.1,
+    "cap_cut_floor_z": 23.0,
+    "cap_bottom_z": 23.35,
+    "fit_clearance": 0.35,
+    "drawer_length": 62,
+    "drawer_width": 39.2,
+    "drawer_floor_t": 2.4,
+    "drawer_depth": 6.4,
+    "drawer_wall_t": 2.4,
+    "drawer_nose_rise": 1.5,
+    "drawer_nose_length": 30,
+    "drawer_mouth_ratio": 0.65,
+    "pocket_roof_z": 18.3,
+    "pocket_bridge_width": 32,
+    "pocket_end_x": 63.2,
+    "pocket_side_clearance": 0.4,
+    "rail_projection": 2.4,
+    "rail_start_x": 3.5,
+    "rail_end_x": 42.2,
+    "rail_lower_z": 6.8,
+    "rail_outer_lower_z": 9.2,
+    "rail_outer_upper_z": 11.6,
+    "rail_upper_z": 14.0,
+    "rail_clearance": 0.35,
+    "stop_length": 3,
+    "stop_inner_y": 21,
+    "stop_top_z": 7.8,
+    "entry_length": 6.5,
+    "entry_top_z": 16.4,
+    "open_travel": 39,
+    "release_lift": 1.3,
+    "dog_start_x": 42,
+    "dog_length": 4,
+    "dog_lower_z": 5.6,
+    "dog_outer_lower_z": 8.0,
+    "dog_outer_upper_z": 10.4,
+    "dog_upper_z": 12.8,
+    "stop_outer_y": 24,
+    "drawer_z": 3.4,
+    "rear_cove_r": 6,
+    "wall_thickness": 6.1,
+    "pocket_floor_z": 3.0,
+    "exit_width": 32,
+    "exit_floor_t": 2.4,
+    "exit_tip_r": 1.2,
+    "exit_slot_clearance": 0.35
+  }
+}

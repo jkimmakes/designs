@@ -1,0 +1,21 @@
+{
+  "point": {
+    "watertight": true,
+    "connected_components": 1,
+    "extents_mm": [
+      61.5,
+      39.197398691249134,
+      16.257583727909953
+    ]
+  },
+  "corner": {
+    "watertight": true,
+    "connected_components": 1,
+    "extents_mm": [
+      62.0,
+      39.2,
+      16.375160642471787
+    ]
+  },
+  "scope": "Standalone form studies. Docking wall, retention, case fit, capsule flow and print settings are not part of this study."
+}

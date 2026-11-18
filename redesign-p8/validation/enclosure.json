@@ -1,0 +1,231 @@
+{
+  "prototype": "scoop-organizer-p8-solid-wall-deep-overflow",
+  "status": "pass",
+  "scope": "Sampled exterior occupancy with named exterior bands; no airtight or fine-fragment seal claim. Narrow lap running seams are explicitly reported.",
+  "face_coverage": {
+    "front": {
+      "samples": 3160,
+      "covered": 3160,
+      "intentional_lap_or_open_cradle_port_samples": [],
+      "open_cradle_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -10,
+        -0.01
+      ]
+    },
+    "left": {
+      "samples": 2257,
+      "covered": 2257,
+      "intentional_lap_or_open_cradle_port_samples": [],
+      "open_cradle_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        13.3
+      ]
+    },
+    "right": {
+      "samples": 2257,
+      "covered": 2257,
+      "intentional_lap_or_open_cradle_port_samples": [],
+      "open_cradle_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        230.7,
+        244.1
+      ]
+    },
+    "rear": {
+      "samples": 2923,
+      "covered": 2923,
+      "intentional_lap_or_open_cradle_port_samples": [],
+      "open_cradle_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        180,
+        188.1
+      ]
+    },
+    "roof": {
+      "samples": 2880,
+      "covered": 2880,
+      "intentional_lap_or_open_cradle_port_samples": [],
+      "open_cradle_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        41.24999999999999,
+        42.65
+      ]
+    },
+    "base": {
+      "samples": 2880,
+      "covered": 2862,
+      "intentional_lap_or_open_cradle_port_samples": [
+        [
+          41.389830508474574,
+          134.86382978723404
+        ],
+        [
+          41.389830508474574,
+          173.31063829787234
+        ],
+        [
+          45.32203389830509,
+          134.86382978723404
+        ],
+        [
+          45.32203389830509,
+          173.31063829787234
+        ],
+        [
+          49.2542372881356,
+          134.86382978723404
+        ],
+        [
+          49.2542372881356,
+          173.31063829787234
+        ],
+        [
+          53.186440677966104,
+          134.86382978723404
+        ],
+        [
+          53.186440677966104,
+          138.70851063829787
+        ],
+        [
+          53.186440677966104,
+          169.46595744680852
+        ],
+        [
+          53.186440677966104,
+          173.31063829787234
+        ],
+        [
+          57.11864406779661,
+          134.86382978723404
+        ],
+        [
+          57.11864406779661,
+          138.70851063829787
+        ],
+        [
+          57.11864406779661,
+          169.46595744680852
+        ],
+        [
+          57.11864406779661,
+          173.31063829787234
+        ],
+        [
+          61.05084745762712,
+          134.86382978723404
+        ],
+        [
+          61.05084745762712,
+          138.70851063829787
+        ],
+        [
+          61.05084745762712,
+          169.46595744680852
+        ],
+        [
+          61.05084745762712,
+          173.31063829787234
+        ]
+      ],
+      "open_cradle_ports": [
+        [
+          41.389830508474574,
+          134.86382978723404
+        ],
+        [
+          41.389830508474574,
+          173.31063829787234
+        ],
+        [
+          45.32203389830509,
+          134.86382978723404
+        ],
+        [
+          45.32203389830509,
+          173.31063829787234
+        ],
+        [
+          49.2542372881356,
+          134.86382978723404
+        ],
+        [
+          49.2542372881356,
+          173.31063829787234
+        ],
+        [
+          53.186440677966104,
+          134.86382978723404
+        ],
+        [
+          53.186440677966104,
+          138.70851063829787
+        ],
+        [
+          53.186440677966104,
+          169.46595744680852
+        ],
+        [
+          53.186440677966104,
+          173.31063829787234
+        ],
+        [
+          57.11864406779661,
+          134.86382978723404
+        ],
+        [
+          57.11864406779661,
+          138.70851063829787
+        ],
+        [
+          57.11864406779661,
+          169.46595744680852
+        ],
+        [
+          57.11864406779661,
+          173.31063829787234
+        ],
+        [
+          61.05084745762712,
+          134.86382978723404
+        ],
+        [
+          61.05084745762712,
+          138.70851063829787
+        ],
+        [
+          61.05084745762712,
+          169.46595744680852
+        ],
+        [
+          61.05084745762712,
+          173.31063829787234
+        ]
+      ],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        6.1
+      ]
+    }
+  },
+  "negative_without_lid_front_misses": 3160,
+  "rear_internal_roof_gap_mm": 1.399996999999999,
+  "drawer_wall_to_neighbor_max_residual_mm": 1.000000000139778e-06,
+  "drawer_wall_side_clearance_mm": 0.35,
+  "source_sha256": {
+    "config.json": "37c9e03e35db38eff438f73b9fe878cb2c56a5c0859f8a625c90e6c657bf6344",
+    "check_enclosure.py": "ef381987d1305a653679b0786e0aa4de3d7a34d28dec4cb54a7a79778145de33",
+    "axis_rays.py": "122ee5557390ba9cc15613a1d7aa5821fc2f592ab8951de9a57e2a79290d9f07",
+    "exports/body.stl": "64403e94f6e9193d3c9209a4110f60457d0a69cc87457d3f9ae0771961e7854e",
+    "exports/lid.stl": "eaec13b555910412e0e17474995a044b839e0a7813cd36bc6459867ba76a2284",
+    "exports/overflow_drawer.stl": "c633ff0da3841245237fa1580ea16e69a14a857a9f9a93c49deebe9076159359"
+  }
+}

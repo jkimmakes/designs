@@ -1,0 +1,45 @@
+{
+  "prototype": "P14 take up seated front-to-back play in P12 receivers",
+  "printed": false,
+  "receiver_geometry_changed": false,
+  "rigid_parts_changed": false,
+  "states": {
+    "daily": {
+      "centered_closed_contact_deflection_mm": 0.32298578321933746,
+      "sliding_prescribed_deflection_mm": 1.408843350133597
+    },
+    "overflow": {
+      "centered_closed_contact_deflection_mm": 0.45966749638319016,
+      "sliding_prescribed_deflection_mm": 1.4092376175752537
+    }
+  },
+  "source_sha256": {
+    "config.json": "3498b86383371592fb365fbde41d5dd28488abd408894facbd20f67703f9d296",
+    "build.py": "b92b958f344d45ae832954cf773ceb895a4301a796b207e95a6fb9e3cd0dcb8b"
+  },
+  "input_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/config.json": "2b8b877608e2358cc74a5577e5ad892d5b8a89ab976b617add6f9ad5b3122eb3",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/build.py": "3d1aba5f276ae415ea3321c0b692a5c2e33d737ecd2ccf757ea43b4a101e548b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/manifest.json": "d63686a22d674bb8727963f9fff1b9a3c34c59b01d1b746bafa66b534197c298",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/daily_rigid_INSPECTION.stl": "83a5b4820248ac051333bdd1977674aa41b04c96e79147058d85f34d11f10ab2",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/daily_slider_PETG.stl": "88761aa6c253d6ac61d545aed36c08e073fe81fdb838ac5eee9bde48a7add3a8",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/daily_spring_INSPECTION.stl": "acc49c3633fd735ef8f3af3f66061f9f4a925ed43e0e42ac6c90649ab5ad74b3",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/daily_receiver_PLA.stl": "61515f8913d1554f7efb1f18cf58a81fca847db14cc5d125e6273f1b8c1cf024",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/overflow_rigid_INSPECTION.stl": "598aec339b3a1ac056fcd07efa8eb63b6339489fa3dc28664eeca8240dec9736",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/overflow_slider_PETG.stl": "590e5ed9686878424b28258f8a1911234ac210362492237ac9d6fe645be88f30",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/overflow_spring_INSPECTION.stl": "9e1f24a235b7d7818bdc00d72608e696673942be285660425a11e19a0e782585",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/overflow_receiver_PLA.stl": "4efd6bd9ba1e21a9372e5d01d4180d8332c1dd1cfd0aa30cefefe758265896d8",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p12/exports/body_REFERENCE_NOT_FOR_CURRENT_PRINT.stl": "c30547a41cc1ecf5fc87211e7e3c5467e9b7a0fd25fc353185a02f87edf33e68",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/lid.stl": "eaec13b555910412e0e17474995a044b839e0a7813cd36bc6459867ba76a2284"
+  },
+  "exports_sha256": {
+    "daily_spring_INSPECTION.stl": "cfaebf0ef77f506103feceb2b5666277753537b92cb3ce5a499dfea2204015b9",
+    "overflow_full_PETG_INSPECTION.stl": "926c688087ccd11c39f766a3c17855fb572a73e031e02230bdc79bd40d472c7f",
+    "overflow_spring_INSPECTION.stl": "ed6f7f850ec13b5f2c5c17e386588c9e74d93cc89126dd6c5fafafe851bbf29e",
+    "overflow_closed_FULL_INSPECTION.stl": "3d7496080ac8dfed633b40b6b5e6f8efcfe723a976a95bf462b6ac51c524e1d4",
+    "daily_closed_FULL_INSPECTION.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "overflow_slider_PETG.stl": "0b96e88e6d1ca027d211a42ecef3279462314b3a71fe72b971d5d742d6f9a0c4",
+    "daily_slider_PETG.stl": "6b57744ac4d779f038d2b19cfe8ad1662bbaa5762b4aad81b2b9b856ed7b0f7f",
+    "daily_full_PETG_INSPECTION.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "prototype": "scoop-organizer-p7-tip-catch-open-rail-cradle",
+  "days": 7,
+  "day_pitch": 33.5,
+  "side_margin": 4.75,
+  "depth": 188,
+  "deck_z": 25,
+  "wall_top": 35,
+  "base_t": 6,
+  "bay_web_top": 22.2,
+  "scoop": {
+    "width": 29.6,
+    "length": 88,
+    "grip_length": 12,
+    "floor_t": 2.4,
+    "depth": 13,
+    "wall_t": 2.4,
+    "nose_rise": 3,
+    "nose_fraction": 0.25,
+    "mouth_ratio": 0.8,
+    "plan_corner": 1,
+    "running_clearance": 0.3,
+    "z": 6.3
+  },
+  "guide": {
+    "start_gap": 0.3,
+    "end_y": 114,
+    "handoff_downstep": 0.2
+  },
+  "lid": {
+    "panel_t": 1.2,
+    "rim_t": 6.65,
+    "seat_clearance": 0.6,
+    "z": 35.9,
+    "open_angle": 110
+  },
+  "enclosure": {
+    "skirt_t": 2.4,
+    "body_side_t": 6.1,
+    "side_overlap": 3,
+    "front_bottom_z": 0.35,
+    "roof_clearance": 1.4,
+    "rear_backing_t": 3,
+    "edge_chamfer": 0.6,
+    "rear_backing_setback": 5,
+    "cove_r": 6
+  },
+  "hinge": {
+    "bore_d": 2.3,
+    "shaft_d": 1.75,
+    "shaft_range": [
+      1.7,
+      1.8
+    ],
+    "outer_r": 5.5,
+    "root_r": 2.5,
+    "gap": 0.6,
+    "axis_y_offset": 7,
+    "axis_z": 37,
+    "retention": "filament ends formed into heads after assembly; physical trial required",
+    "head_d": 2.8,
+    "head_t": 0.8,
+    "coupon_bores": [
+      2.1,
+      2.2,
+      2.3,
+      2.4
+    ],
+    "web_depth": 9,
+    "max_segments": 15,
+    "target_segment_l": 14,
+    "edge_margin": 8,
+    "min_segment_l": 8
+  },
+  "assumptions": {
+    "bag_gauge_opening_mm": [
+      32,
+      12
+    ],
+    "bag_insertion_mm": 10,
+    "largest_capsule_mm": [
+      25,
+      10
+    ],
+    "smallest_tablet_mm": [
+      5,
+      3
+    ],
+    "daily_assortment": {
+      "large": 2,
+      "medium": 3,
+      "small": 2,
+      "largest_mm": [
+        25,
+        10
+      ],
+      "source": "user-reported approximate dimensions; medium and small dimensions unmeasured"
+    },
+    "packing_probe_mm": {
+      "large": [
+        25,
+        10
+      ],
+      "medium": [
+        18,
+        8
+      ],
+      "small": [
+        10,
+        5
+      ]
+    },
+    "return_spout": "P7: raised pouring-tip lip seats behind a solid underside catch. The ordinary side walls are not proud. Open-bottom rails expose support trees.",
+    "working_area": "prototype parameter, not measured user minimum",
+    "status": "P7 is unprinted. Retention forces, orientation behavior and physical support removal require a fit print."
+  },
+  "working_basin": {
+    "recess": 1.6,
+    "front_offset": 1,
+    "cove_r": 6
+  },
+  "side_grips": {
+    "y_start": 18,
+    "y_end": 38,
+    "radius": 5.5,
+    "center_x": -2.2
+  },
+  "overflow": {
+    "side": "left",
+    "start_y": 134,
+    "opening_length": 40,
+    "cap_inner_x": 13.1,
+    "cap_cut_floor_z": 23.0,
+    "fit_clearance": 0.35,
+    "drawer_length": 62,
+    "drawer_width": 39.2,
+    "drawer_floor_t": 2.4,
+    "drawer_depth": 6.4,
+    "drawer_wall_t": 2.4,
+    "drawer_nose_rise": 1.5,
+    "drawer_nose_length": 30,
+    "drawer_mouth_ratio": 0.65,
+    "pocket_roof_z": 18.3,
+    "pocket_end_x": 63.2,
+    "pocket_side_clearance": 0.4,
+    "entry_length": 8.2,
+    "open_travel": 35,
+    "drawer_z": 3.4,
+    "rear_cove_r": 6,
+    "wall_thickness": 6.1,
+    "exit_width": 32,
+    "exit_floor_t": 2.4,
+    "exit_tip_r": 1.2,
+    "exit_slot_clearance": 0.35,
+    "rail_end_x": 42,
+    "rail_inner_y": 14,
+    "rail_top_z": 3,
+    "rail_root_overlap": 1,
+    "tip_rise": 1.2,
+    "tip_start_x": 59.6,
+    "tip_crest_start_x": 60.0,
+    "tip_crest_end_x": 61.0,
+    "catch_front_x": 55.5,
+    "catch_step_x": 59.5,
+    "catch_width": 20,
+    "catch_bottom_z": 7.95,
+    "catch_recess_z": 9.1,
+    "release_angle": 4,
+    "release_travel": 7.5,
+    "release_pivot_x": 42,
+    "exit_slot_lower_z": 16.4
+  }
+}

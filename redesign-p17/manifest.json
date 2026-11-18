@@ -1,0 +1,32 @@
+{
+  "prototype": "P17 restore slim divider appearance",
+  "status": "CAD review only; no slicing or printing requested",
+  "printed": false,
+  "gcode_created": false,
+  "daily_and_overflow_moving_geometry_unchanged": true,
+  "inputs_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p17/build.py": "eaddda34313bfa66258d9236527a5ee70504b8471d8fd29347c92f88bc09091c",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p17/config.json": "50598855e210a40fbfb7ef19413dd187adf6ce986219aba31306b8c2c6201a02",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/raw/scoop.stl": "7b209f573b52f29a4f2bf222674758880a4b18dff713c5acf314d3a79df311ac",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/surfaces.py": "5e65f6a42c909f55ee18286de6fbc5fe8cdf945f461277fbde04465dcca8f23d",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/config.json": "37c9e03e35db38eff438f73b9fe878cb2c56a5c0859f8a625c90e6c657bf6344",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/exports/body_REFERENCE_NOT_FOR_CURRENT_PRINT.stl": "c5dbe1d00f8b9254218b1d5c98d18584dafcd11d738d545ca413717c7c7333c9",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p14/exports/daily_full_PETG_INSPECTION.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p14/exports/daily_closed_FULL_INSPECTION.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/exports/overflow_full_PETG_INSPECTION.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/exports/overflow_closed_FULL_INSPECTION.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p16/build.py": "f8697cff286021661eacb710f1268dda8bc73694b4a9ef73e286ea743873bdfb",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p17/stl_conformity.py": "5b7aa9051d83bc8e9be5bba04a32c3258e9c1d8002ef77d694e8bdfcef1fad61"
+  },
+  "exports_sha256": {
+    "overflow_surround_FULL_HEIGHT_REVIEW.stl": "065ca7376b59b58d753b17598f2f7da39d5f9cb170b87d231cd0c249af8f59a9",
+    "daily_entry_scoop_REVIEW.stl": "9d9fbf20cf2dc1d434d9f37b95f2b822135f3a25c302effe6386213bd66647bc",
+    "daily_seated_REVIEW.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "daily_entry_surround_REVIEW.stl": "17c751a8b72681129a540e09d42b3a8456401fd6b4c444d083ee4610132a4ff4",
+    "overflow_seated_REVIEW.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b",
+    "daily_scoop_PETG_REVIEW.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "overflow_drawer_PETG_REVIEW.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "body_PLA_REVIEW.stl": "9731484da063174ba06f6fdb3789773569087af5b23200dc7dc97603609a5b9c"
+  },
+  "visual_correction": "Broad flat divider tops; narrow edge blend instead of a duplicate rounded rim"
+}

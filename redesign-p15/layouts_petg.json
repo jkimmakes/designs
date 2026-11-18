@@ -1,0 +1,36 @@
+[
+  {
+    "file": "fit-prints/01_P15_OVERFLOW_TWO_SPRINGS_ONLY_PETG_NO_BRIM.stl",
+    "model_3mf": "fit-prints/01_P15_OVERFLOW_TWO_SPRINGS_ONLY_PETG_NO_BRIM.3mf",
+    "model_3mf_sha256": "02f0893bf9f3bba05a4790a62dc94163b33dec744094d4bae158e4f11d93cb45",
+    "components": 1,
+    "part_bounds": [
+      [
+        [
+          100.0,
+          80.0,
+          0.0
+        ],
+        [
+          139.0,
+          122.0,
+          12.0
+        ]
+      ]
+    ],
+    "sha256": "2c492d182bf4a2637bfad64d2c147908a22a86c541897ba94007ad1bfd922bf7",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PETG",
+    "labels": [
+      "overflow_bilateral_slider_PETG"
+    ],
+    "source_sha256": {
+      "exports/overflow_bilateral_slider_PETG.stl": "759f2eaa11b8de69b7f10a17fb8671f914e41514e68b85a27690088af8883d25"
+    },
+    "scope": "One PETG object. PETG sample now; matching PLA receiver is a separate later print."
+  }
+]

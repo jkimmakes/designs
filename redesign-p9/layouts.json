@@ -1,0 +1,152 @@
+{
+  "file": "fit-prints/01_P9_daily_overflow_PLA_FIT_NO_BRIM.stl",
+  "model_3mf": "fit-prints/01_P9_daily_overflow_PLA_FIT_NO_BRIM.3mf",
+  "model_3mf_sha256": "7043980f734eb7fa04d211a74ab8b10c89884cf48950365c1d74e717de76c07b",
+  "components": 4,
+  "part_bounds": [
+    [
+      [
+        8.0,
+        8.0,
+        0.0
+      ],
+      [
+        44.79999542236328,
+        128.0,
+        25.0
+      ]
+    ],
+    [
+      [
+        55.0,
+        8.0,
+        0.0
+      ],
+      [
+        85.79999923706055,
+        96.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        96.0,
+        8.0,
+        0.0
+      ],
+      [
+        158.0,
+        48.400001525878906,
+        31.600000381469727
+      ]
+    ],
+    [
+      [
+        170.0,
+        62.0,
+        0.0
+      ],
+      [
+        208.0,
+        114.0,
+        35.0099983215332
+      ]
+    ]
+  ],
+  "sha256": "a85b9e9ae189d068841ef0de253195d9cba220ff2f7cfda25bfddfb10ca7a684",
+  "brim_mm": 0,
+  "support_enforcers": 1,
+  "support_enforcer_objects": [
+    4
+  ],
+  "support_enforcer_bounds": [
+    [
+      [
+        170.0,
+        68.4,
+        0.09999999999999964
+      ],
+      [
+        208.0,
+        107.6,
+        21.1
+      ]
+    ]
+  ],
+  "object_settings": {
+    "3": {
+      "bridge_angle": 90
+    }
+  },
+  "parts": [
+    {
+      "name": "daily_receiver",
+      "bounds_mm": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          44.79999542236328,
+          128.0,
+          25.0
+        ]
+      ],
+      "orientation": "flat base down",
+      "supports": false
+    },
+    {
+      "name": "daily_scoop",
+      "bounds_mm": [
+        [
+          55.0,
+          8.0,
+          0.0
+        ],
+        [
+          85.79999923706055,
+          96.0,
+          16.331850051879883
+        ]
+      ],
+      "orientation": "flat base down",
+      "supports": false
+    },
+    {
+      "name": "overflow_drawer",
+      "bounds_mm": [
+        [
+          96.0,
+          8.0,
+          0.0
+        ],
+        [
+          158.0,
+          48.400001525878906,
+          31.600000381469727
+        ]
+      ],
+      "orientation": "flat base down",
+      "supports": false
+    },
+    {
+      "name": "overflow_receiver",
+      "bounds_mm": [
+        [
+          170.0,
+          62.0,
+          0.0
+        ],
+        [
+          208.0,
+          114.0,
+          35.0099983215332
+        ]
+      ],
+      "orientation": "flat base down",
+      "supports": true
+    }
+  ],
+  "scope": "Four PLA dimensional/handling samples. Reprint moving parts in PETG for final retention assessment."
+}

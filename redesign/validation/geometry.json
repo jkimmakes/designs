@@ -1,0 +1,248 @@
+{
+  "prototype": "scoop-organizer-p3-reinforced-hinge",
+  "scope": "Geometric engineering checks against P1 defaults and explicitly stated assumptions; not acceptance of real pill/bag/retention behavior.",
+  "source_hashes": {
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "design.py": "ebc703826a6eb3a4ad7cfb12e49ce10ce5191ed788412971981323df6e9da4c3",
+    "prepare.py": "510a290b9e1c66e65c226b11408a6527beb1f2dabdd9f8ae10d665f18025b063",
+    "organizer.scad": "66f1989558843c5d5845172671a5b7ecaaed7c0baf2571212be776cc85d2c22c",
+    "inspection.scad": "6598bbfa4c1d5863203646cfc9365be453d6a2bb8e065e17e539ca016563ce63",
+    "requirements.txt": "292fb2193f5825d066be3917c201c01584f2d17a66f27369421aa060e3e92bd8",
+    "raw/scoop.stl": "f0b9dcbef405ddda93373c2033e193fa3816b1da67ec032058329c10d886e4c2",
+    "raw/guides.stl": "2c602d6923d22917e64b3968e695e15d5b0b633b9f2802cab09178379406ac0b"
+  },
+  "export_hashes": {
+    "scoop.stl": "03b9d0a70fad040fa8aed6400fbc73e4c15301fcec726496ba396c93000dd30e",
+    "hinge_body.stl": "992dc1a7ce83c12ddc8dcdaf2ee7703dc7c727bdcdc79ed8408826f8447d8db5",
+    "scoop_unlabelled.stl": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+    "axles.stl": "55575ce8262fe4c94dd06e869b7805fdbd4d19086efd18c73cdafa037a35bd8f",
+    "body.stl": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+    "lid.stl": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b",
+    "trial_body.stl": "477e55c667337db4e52f1a81a04d24a13a46e4db5b129be1fe8029605cdf81bb",
+    "trial_seated.stl": "991cb2bec2e5f7e64566f4ce441d2925e284b74c9d034073eaa3b2c93bcfdc3d",
+    "day_05.stl": "accd5e1a39c47f116ba22ae3d04aa77c807c86422638a418b264e0afd61ef5b1",
+    "day_04.stl": "944eb81148a01645a78108310b6848c0b621379d37be344757c0c5484050baca",
+    "day_06.stl": "80c0ea21360b9e773f9ab49cbe95ba1f8c3b3849bd1dbc69e6b2237ccf58d697",
+    "day_07.stl": "0e97d65db1327e92d929ef083dc65d195abdef547b1cd8fdddc8c33beebaeb47",
+    "hinge_lid.stl": "242030380baa7bfcc7c8835bd1e795134dfdbc423219c7299886004b19007fef",
+    "day_03.stl": "03b9d0a70fad040fa8aed6400fbc73e4c15301fcec726496ba396c93000dd30e",
+    "hinge_lid_bores.stl": "461323ea9e4977d31af36922016cf32dd158089d4fa9d5ba75e38b08b865c24b",
+    "day_02.stl": "c054b9040fde26b47c9841f85438749c5ad5b371a7238a45b8efb30b1c5aae7f",
+    "hinge_bores.stl": "6788cdccf526b98c195a251b9c7e3cf3259d5c805a34351b4b9218667ada1de2",
+    "day_01.stl": "41e0763a0bf9e64f0e2d33022df6c669226ac8645e3a158908763c2d8029ea5e"
+  },
+  "checks": {
+    "artifact_hashes": {
+      "status": "pass",
+      "manifest_sha256": "3a1c284c34e3a87c57c435b1073e0de29495e3c7fd782aeecece79131ab1b838"
+    },
+    "closed_oriented_part_inventory": {
+      "status": "pass",
+      "exports_checked": 18,
+      "day_scoops": 7
+    },
+    "same_exported_scoop_in_all_views": {
+      "status": "pass",
+      "label_exception": "dry grip only, y < 12 mm",
+      "assembly_instances": [
+        {
+          "id": 1,
+          "file": "exports/day_01.stl",
+          "seated_translation": [
+            21.5,
+            0,
+            3.3
+          ]
+        },
+        {
+          "id": 2,
+          "file": "exports/day_02.stl",
+          "seated_translation": [
+            55.0,
+            0,
+            3.3
+          ]
+        },
+        {
+          "id": 3,
+          "file": "exports/day_03.stl",
+          "seated_translation": [
+            88.5,
+            0,
+            3.3
+          ]
+        },
+        {
+          "id": 4,
+          "file": "exports/day_04.stl",
+          "seated_translation": [
+            122.0,
+            0,
+            3.3
+          ]
+        },
+        {
+          "id": 5,
+          "file": "exports/day_05.stl",
+          "seated_translation": [
+            155.5,
+            0,
+            3.3
+          ]
+        },
+        {
+          "id": 6,
+          "file": "exports/day_06.stl",
+          "seated_translation": [
+            189.0,
+            0,
+            3.3
+          ]
+        },
+        {
+          "id": 7,
+          "file": "exports/day_07.stl",
+          "seated_translation": [
+            222.5,
+            0,
+            3.3
+          ]
+        }
+      ]
+    },
+    "scoop_shape_measurements": {
+      "status": "pass",
+      "mirror_symmetric_difference_mm3": 0.7936993860868122,
+      "mouth_width_ratio": 0.8,
+      "max_depth_to_rim_crest_mm": 8.793124771118164,
+      "centerline_nose_rise_mm": 2.1999999999999997,
+      "length_width_height_mm": [
+        29.600000381469727,
+        68.0,
+        11.193124771118164
+      ],
+      "criterion_status": "P1 candidate limits; physical capacity unknown"
+    },
+    "continuous_rear_floor": {
+      "status": "pass",
+      "sampled_rectangle_mm": [
+        220.0,
+        58
+      ],
+      "sample_count": 45,
+      "max_plane_error_mm": 0.0,
+      "body_connected": true
+    },
+    "lowered_entrances_and_shoulders": {
+      "status": "pass",
+      "entrance_drop_mm": [
+        8.9,
+        8.9,
+        8.9,
+        8.9,
+        8.9,
+        8.9,
+        8.9
+      ],
+      "interday_shoulder_rise_mm": 8.100001,
+      "horizontal_handoff_gap_mm": 0.3,
+      "downward_handoff_step_mm": 0.2
+    },
+    "continuous_scoop_withdrawal": {
+      "status": "pass",
+      "days_checked": 7,
+      "travel_mm": 78,
+      "method": "Convex hull of actual mesh endpoint vertices bounds the entire straight translation; padded 0.02 mm in all axes; intersect fixed body and every neighbor. Conservative hollow-filling may false-alarm but cannot falsely clear an actual collision.",
+      "elapsed_s": 0.039
+    },
+    "negative_midpath_obstruction_detected": {
+      "status": "pass",
+      "seated_and_end_clear": true,
+      "continuous_sweep_collision_mm3": 6.0
+    },
+    "continuous_lid_opening": {
+      "status": "pass",
+      "range_degrees": [
+        0,
+        110
+      ],
+      "method": "Adaptive minimum-distance intervals with rigid-motion Lipschitz bound.",
+      "numerical_safety_margin_mm": 0.01,
+      "evaluations": 1023,
+      "certified_intervals": 512,
+      "minimum_sampled_gap_mm": 0.34999942779541016,
+      "max_rotation_radius_mm": 174.8215161243032,
+      "elapsed_s": 7.542
+    },
+    "hinge_round_shaft_gauge": {
+      "status": "pass",
+      "assumed_actual_shaft_range_mm": [
+        1.7,
+        1.8
+      ],
+      "clearance_gauge_diameter_mm": 2.0,
+      "length_mm": 38.0,
+      "free_rotation_only": true,
+      "actual_filament_and_formed_head_retention": "UNTESTED"
+    },
+    "assumed_bag_entry_box": {
+      "status": "pass",
+      "last_10mm_nose_width_height_mm": [
+        28.005533065352562,
+        9.146978118720352
+      ],
+      "assumed_opening_mm": [
+        32,
+        12
+      ],
+      "real_bag_fit": "UNVERIFIED; opening assumption only"
+    },
+    "print_layouts_with_brims": {
+      "status": "pass",
+      "jobs": 5,
+      "production_jobs": 3,
+      "fit_jobs": 2,
+      "minimum_gap_between_brim_envelopes_mm": 3,
+      "printer_mm": [
+        250,
+        210,
+        210
+      ],
+      "model_3mf": "Distinct watertight objects, millimeter units, identity build transforms; actual triangle centers match the arranged STL within 0.00002 mm."
+    },
+    "invalid_module_counts_rejected": {
+      "status": "pass",
+      "invalid_cases": [
+        0,
+        -1,
+        1.5,
+        8,
+        30
+      ],
+      "batch_strategy": "Repeat modules of up to seven; 30 = 7+7+7+7+2. No silent oversized single part."
+    }
+  },
+  "physical_tests": "NOT RUN",
+  "acceptance_status": {
+    "C01": "pass: exact current source/export hashes checked",
+    "C02": "pass: exported mesh topology and declared part counts",
+    "C03": "pass: numbered bodies match outside label region; render scenes import exports",
+    "C04": "blocked: current floor measured, user minimum rectangle not measured",
+    "C05": "blocked: candidate recess/shoulder measurements pass; physical guidance not tested",
+    "C06": "blocked: P1 shape bounds pass; see conditional packing witness in capacity.json; real assortment trial pending",
+    "C07": "not_run: independent global tangent/radius certification not implemented",
+    "C08": "blocked: assumed gauge passes; real bag measurement absent",
+    "C09": "blocked: two large pills specified; medium/small dimensions and dynamic behavior unmeasured; conditional packing in capacity.json",
+    "C10": "pass: conservative continuous forward sweep for all seven days",
+    "C11": "blocked: continuous collision check passes; physical open-position support not tested",
+    "C12": "pass: deck and fixed body are one connected solid, no loose platform",
+    "C13": "not_run: complete global thickness/root audit not implemented; sampled floor only",
+    "C14": "pass: all arranged meshes and 2mm brims fit; actual component spacing checked",
+    "C15": "separate_report: see current slicer.json and its artifact hashes",
+    "C16": "partial: invalid cases tested; positive 1/2/7 export matrix in parameters.json; nondefault movement/layout qualification pending",
+    "C17": "not_applicable: user explicitly omitted R22 corner-return spout on 2026-10-25",
+    "C18": "partial: native scenes use actual hashed exports; remaining top/transverse/bag-gauge/end-axis views pending",
+    "C19": "blocked: gauge passes assumed shaft range; actual fit and end retention untested"
+  },
+  "release_status": "FIT PROTOTYPE ONLY; not validated for routine use"
+}

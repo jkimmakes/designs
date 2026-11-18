@@ -1,0 +1,220 @@
+{
+  "prototype": "P9 modular-fit-test",
+  "physical_testing": "NOT RUN",
+  "checks": {
+    "closed_connected_exports": {
+      "count": 8
+    },
+    "actual_webs": {
+      "minimum_mm": 2.3999939999999924,
+      "sampled_sections": 4,
+      "interior_webs_per_section": 6
+    },
+    "daily_seating": {
+      "closed_interference_mm3": 0.0,
+      "closed_spring_gap_mm": 0.20000009536743146,
+      "minimum_gap_from_designed_relief_to_cropped_inner_cavity_mm": 2.824606160115005,
+      "positive_stop_and_detent_engagement": true,
+      "closed_lid_interference_mm3": 0
+    },
+    "daily_prescribed_removal": {
+      "illustrated_max_deflection_mm": 0.30000000000000004,
+      "near_closed_states_mm_and_overlap": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0.002,
+          0.0
+        ],
+        [
+          0.005,
+          0.0
+        ],
+        [
+          0.01,
+          0.0
+        ],
+        [
+          0.02,
+          0.0
+        ]
+      ],
+      "continuous_distance_checks": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 17,
+          "certified_intervals": 9,
+          "elapsed_s": 2.29,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            33
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.04964923858642578,
+          "distance_evaluations": 737,
+          "certified_intervals": 369,
+          "elapsed_s": 50.1,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            33,
+            35
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.29999828338623047,
+          "distance_evaluations": 15,
+          "certified_intervals": 8,
+          "elapsed_s": 1.14,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            35,
+            91.0
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.29999828338623047,
+          "distance_evaluations": 247,
+          "certified_intervals": 124,
+          "elapsed_s": 12.68,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "qualification": "Prescribed deformation with a vertex-displacement bound. Not an elastic force/contact solution; geometry follows the same path in reverse for insertion."
+    },
+    "overflow_seating": {
+      "closed_interference_mm3": 0.0,
+      "closed_spring_gap_mm": 0.1999999523162841,
+      "minimum_gap_from_designed_relief_to_cropped_inner_cavity_mm": 3.236567650285868,
+      "positive_stop_and_detent_engagement": true,
+      "closed_lid_interference_mm3": 0
+    },
+    "overflow_prescribed_removal": {
+      "illustrated_max_deflection_mm": 0.2,
+      "near_closed_states_mm_and_overlap": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0.002,
+          0.0
+        ],
+        [
+          0.005,
+          0.0
+        ],
+        [
+          0.01,
+          0.0
+        ],
+        [
+          0.02,
+          0.0
+        ]
+      ],
+      "continuous_distance_checks": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 11,
+          "certified_intervals": 6,
+          "elapsed_s": 6.55,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            33
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.05000114440917969,
+          "distance_evaluations": 629,
+          "certified_intervals": 315,
+          "elapsed_s": 208.93,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            33,
+            35
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.39999961853027344,
+          "distance_evaluations": 7,
+          "certified_intervals": 4,
+          "elapsed_s": 1.27,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            35,
+            65.0
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.39999961853027344,
+          "distance_evaluations": 113,
+          "certified_intervals": 57,
+          "elapsed_s": 10.78,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "qualification": "Prescribed deformation with a vertex-displacement bound. Not an elastic force/contact solution; geometry follows the same path in reverse for insertion."
+    },
+    "overflow_inward_capsule_path": {
+      "probe_mm": [
+        25.12,
+        10.12
+      ],
+      "turn": {
+        "range": [
+          0,
+          90
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.14999919265338948,
+        "distance_evaluations": 127,
+        "certified_intervals": 64,
+        "elapsed_s": 6.28,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "drop": {
+        "range": [
+          0,
+          7.300000000000001
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.14999980926707626,
+        "distance_evaluations": 17,
+        "certified_intervals": 9,
+        "elapsed_s": 2.21,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "qualification": "One prescribed crosswise orientation; ends above the bowl floor. No settling or arbitrary orientation claim."
+    }
+  },
+  "scope": "Geometric fit and prescribed deformation/path checks only. PLA print does not establish PETG force, fatigue or final pouring reliability.",
+  "status": "pass",
+  "source_sha256": {
+    "config.json": "1824f5fb58531659030f04268afc8912ed593ebc33a820e25137f3bc83f21ae6",
+    "build.py": "bd35582a00f0da9b5525f56f5934ff9c2f5e6ce8a82860f680a8841496fe9e0c",
+    "overflow_shape.py": "920330a8823e65c59801c1c3f1682f133474332e171729a65e77825d7b485d02",
+    "check_geometry.py": "b25dbfe0fb342b77c304a46f1f55faa4925af6b120d5713052592363b606ca35",
+    "manifest.json": "e1e3e020ab8d0f185461e529e8006725e9aae1fb1ba6216e9fc9b0427caa0c0d"
+  }
+}

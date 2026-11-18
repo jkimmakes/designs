@@ -1,0 +1,65 @@
+{
+  "prototype": "scoop-organizer-p3-reinforced-hinge",
+  "status": "pass",
+  "actual_body_barrel_lengths_mm": [
+    11.0,
+    11.0,
+    11.0,
+    11.0
+  ],
+  "actual_lid_barrel_lengths_mm": [
+    14.0,
+    14.0
+  ],
+  "section_measurements": [
+    {
+      "part": "body",
+      "section_x_mm": 48.1,
+      "minimum_bore_to_outer_boundary_mm": 3.008620328432015
+    },
+    {
+      "part": "body",
+      "section_x_mm": 73.9,
+      "minimum_bore_to_outer_boundary_mm": 3.008620328432015
+    },
+    {
+      "part": "lid",
+      "section_x_mm": 61.0,
+      "minimum_bore_to_outer_boundary_mm": 3.0086203284320163
+    },
+    {
+      "part": "body",
+      "section_x_mm": 170.1,
+      "minimum_bore_to_outer_boundary_mm": 3.008620328432016
+    },
+    {
+      "part": "body",
+      "section_x_mm": 195.9,
+      "minimum_bore_to_outer_boundary_mm": 3.008620328432016
+    },
+    {
+      "part": "lid",
+      "section_x_mm": 183.0,
+      "minimum_bore_to_outer_boundary_mm": 3.0086203284320163
+    }
+  ],
+  "previous_section_minima_mm": {
+    "body": 2.5096906784777055,
+    "lid": 2.509690678477706
+  },
+  "group_span_mm": {
+    "before": 22.8,
+    "after": 36.8
+  },
+  "filament_finished_between_heads_mm": 38.0,
+  "tangent_root_blend_export_probes": "pass for both lid roots",
+  "scope": "Axial lengths and local mid-knuckle transverse sections, not a whole-model thickness audit or load/durability test. Actual filament fit, end retention and strength remain untested.",
+  "source_sha256": {
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "exports/body.stl": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+    "exports/lid.stl": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b",
+    "reference/p2-short-hinge/config.json": "2d82f61f7141f1d15714d5ac8ed9a21e825a33f450af0a52995c4afe32f4337e",
+    "reference/p2-short-hinge/hinge_body.stl": "b5524a397b738f2bca0f2ef1462d9a1bc8f80cb80ede419b7f5d6cd0bfeb2543",
+    "reference/p2-short-hinge/hinge_lid.stl": "eb643ad825330e2c74e8bb113af778560fb363309ee43011c53c1dd423a816ad"
+  }
+}

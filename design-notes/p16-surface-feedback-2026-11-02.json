@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-02",
+  "user_feedback": {
+    "retention": "Good enough for now",
+    "overflow": "The removable closure should be flush with the surrounding case wall",
+    "daily_scoops": "Maintain the scoop shape; make the fixed tray form a continuous surface with the scoops",
+    "clarification": "Both the entry and the side rims"
+  },
+  "implementation": "../redesign-p16/README.md",
+  "moving_part_shapes": "Preserve P14 daily and P15 overflow",
+  "scope": "CAD revision and actual-mesh renders; no print requested",
+  "test_sample_observation": "The old P15 fixed sample top was global Z19, while its seated moving sample top was Z15.4. Use full-height interface previews."
+}

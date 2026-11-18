@@ -1,0 +1,15 @@
+{
+  "preserved_directory": "../redesign",
+  "prototype": "scoop-organizer-p3-reinforced-hinge",
+  "files": {
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "design.py": "ebc703826a6eb3a4ad7cfb12e49ce10ce5191ed788412971981323df6e9da4c3",
+    "prepare.py": "510a290b9e1c66e65c226b11408a6527beb1f2dabdd9f8ae10d665f18025b063",
+    "organizer.scad": "66f1989558843c5d5845172671a5b7ecaaed7c0baf2571212be776cc85d2c22c",
+    "exports/body.stl": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+    "exports/lid.stl": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b",
+    "exports/scoop_unlabelled.stl": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+    "manifest.json": "3a1c284c34e3a87c57c435b1073e0de29495e3c7fd782aeecece79131ab1b838"
+  },
+  "reason": "Keep the exact printed P3 geometry unchanged while developing P4 from print feedback dated 2026-10-28."
+}

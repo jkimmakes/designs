@@ -1,0 +1,76 @@
+{
+  "scope": "Slicing audit only. No job is uploaded or started; generated G-code is discarded.",
+  "jobs": [
+    {
+      "file": "fit-prints/01_dock_hinge_overflow_BLACK_PLA.3mf",
+      "model_sha256": "0a97aac0092b2e776a0553fb7aa68ce1d1e0eddba89734c55b59a87caefc0eaa",
+      "profile_sha256": "56994893d71299d0e6533554b0dfcd839a45c557bc5a8756b498513c2eb3bb72",
+      "profile": "redesign-p4/../print-jobs/2026-10-26/MK3S_PLA_0.20mm_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "18h 9m 2s",
+      "material_g": "215.50",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.2",
+      "gcode_discarded": true
+    },
+    {
+      "file": "fit-prints/02_hinge_samples_CLEAR_PLA.3mf",
+      "model_sha256": "ab0b6f0afa78e2fdbcbb2b2ceb4e8e73f8f7f54f070520c5f730b98e84423abe",
+      "profile_sha256": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd",
+      "profile": "redesign-p4/../print-jobs/2026-10-27/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "1h 30m 17s",
+      "material_g": "14.65",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.3",
+      "gcode_discarded": true
+    },
+    {
+      "file": "production-preview/01_body_BLACK_PLA.3mf",
+      "model_sha256": "a4d85fc66e9e7b410a863e56d51228dc9b40df68e12b901e3e77bfc8beadc69d",
+      "profile_sha256": "56994893d71299d0e6533554b0dfcd839a45c557bc5a8756b498513c2eb3bb72",
+      "profile": "redesign-p4/../print-jobs/2026-10-26/MK3S_PLA_0.20mm_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "1d 2h 54m 18s",
+      "material_g": "339.68",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.2",
+      "gcode_discarded": true
+    },
+    {
+      "file": "production-preview/02_seven_scoops_and_overflow_BLACK_PLA.3mf",
+      "model_sha256": "b6959ef7a7b18961630a42ef5d20d0f558e5a74679de92d306e6567d15aaddfe",
+      "profile_sha256": "56994893d71299d0e6533554b0dfcd839a45c557bc5a8756b498513c2eb3bb72",
+      "profile": "redesign-p4/../print-jobs/2026-10-26/MK3S_PLA_0.20mm_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "11h 10m 31s",
+      "material_g": "134.31",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.2",
+      "gcode_discarded": true
+    },
+    {
+      "file": "production-preview/03_lid_CLEAR_PLA.3mf",
+      "model_sha256": "2164bab95b05587951305bf760a5ba684478fe92f16506847b9993dc44755114",
+      "profile_sha256": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd",
+      "profile": "redesign-p4/../print-jobs/2026-10-27/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "10h 50m 55s",
+      "material_g": "114.33",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.3",
+      "gcode_discarded": true
+    }
+  ],
+  "all_pass": true
+}

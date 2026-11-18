@@ -1,0 +1,26 @@
+[
+  {
+    "file": "assembly.png",
+    "sha256": "7387a9cc6bdae9f9c48b02f677b54fcbfee8929e4e7c9e8b1beef038b93594fc"
+  },
+  {
+    "file": "ramp_dividers.png",
+    "sha256": "e303be8ca62dbdc27a224a77a62ba7bfd7c6cae97fbcbe328bab073142ce38b0"
+  },
+  {
+    "file": "ramp_dividers_reverse.png",
+    "sha256": "b62334d895bcde59bdb7d81f7a3de1ab52afccbb42223d5b35fd3bd7230f12fb"
+  },
+  {
+    "file": "overflow_outside.png",
+    "sha256": "c277d87efc1a6d2fe73b75dae9fbc13336abe6baa458b6cd6c35accaa61f52ba"
+  },
+  {
+    "file": "overflow_inside.png",
+    "sha256": "5395e962f71519571e3b83d7d150a932ba28fb1a18771b8aca90bb4d191f6593"
+  },
+  {
+    "file": "removed.png",
+    "sha256": "5bb3bddb8ded34f9189e3aae73b4e9a465423a5c75ca46c42d836865993bd69e"
+  }
+]

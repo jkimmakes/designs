@@ -1,0 +1,11 @@
+scene=is_undef(scene)?"plate":scene;
+if(scene=="plate")color([.16,.16,.17])import("fit-prints/01_P12_RECEIVERS_ONLY_PLA_NO_BRIM.stl");
+if(scene=="daily"){
+ color([.4,.41,.42])import("exports/daily_receiver_PLA.stl");
+ color([.13,.13,.14])import("exports/daily_slider_PETG.stl");
+}
+if(scene=="overflow"){
+ color([.4,.41,.42])import("exports/overflow_receiver_PLA.stl");
+ color([.13,.13,.14])import("exports/overflow_slider_PETG.stl");
+}
+if(scene=="window")color([.22,.23,.24])import("exports/daily_receiver_PLA.stl");

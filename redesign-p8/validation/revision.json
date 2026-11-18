@@ -1,0 +1,227 @@
+{
+  "prototype": "scoop-organizer-p8-solid-wall-deep-overflow",
+  "physical_tests": "NOT RUN",
+  "checks": {
+    "preserved_baselines_and_export_integrity": {
+      "status": "pass",
+      "exports": 16,
+      "seven_daily_scoops_bitwise_unchanged_from_p4": true,
+      "p3_p4_and_p5_preserved": true
+    },
+    "closed_matched_assembly": {
+      "status": "pass",
+      "body_envelope_mm": [
+        244.0,
+        200.5,
+        42.5
+      ],
+      "drawer_envelope_mm": [
+        62.0,
+        39.29998779296875,
+        31.59999990463257
+      ],
+      "body_and_drawer_components": 1,
+      "nominal_interference_volume_mm3": 0,
+      "body_height_increase_from_p4_mm": 3
+    },
+    "open_rail_cradle_and_spillway": {
+      "status": "pass",
+      "unobstructed_bottom_window_width_mm": 28,
+      "window_length_mm": 63.2,
+      "rails_end_x_mm": 38,
+      "nominal_rail_width_mm": 6.0,
+      "rail_top_z_mm": 3,
+      "body_ceiling_z_mm": 20.9,
+      "fixed_spillway_exit_z_mm": 23.0,
+      "scope": "Open access below the roof/catch for bed-grown supports. Physical support removal remains untested."
+    },
+    "solid_wall_and_taller_bowl": {
+      "status": "pass",
+      "solid_wall_sample_columns": 13,
+      "old_wall_slot_present": false,
+      "side_wall_depth_mm": [
+        13.000402999999999,
+        13.000402999999999
+      ],
+      "same_nominal_depth_as_daily_scoops": true,
+      "rim_height_increase_at_middle_mm": 6.864770857962872,
+      "solid_inner_wall_flare_angle_deg": 45,
+      "spillway_tip_inset_x_mm": 9.2,
+      "rear_rim_blend_full_at_x_mm": 29
+    },
+    "rounded_bowl_and_pour_nose": {
+      "status": "pass",
+      "rear_cove_radius_mm": 6,
+      "rear_cove_fit_residual_mm": 0.0004516760850741264,
+      "nominal_floor_and_wall_mm": [
+        2.4,
+        2.4
+      ],
+      "bowl_floor_z_mm": 5.8,
+      "nose_final_10mm_width_height_mm": [
+        30.16581712032331,
+        8.525693607609718
+      ],
+      "taper_ratio": 0.65,
+      "mirrored_bowl_vertex_error_mm": 1.787984272425447e-15,
+      "rim": "Same quartic transverse interior and tangent rounded rim construction as the daily scoops; rounded 0.8 mm nose/lower-edge treatment.",
+      "actual_transfer": "UNTESTED"
+    },
+    "pouring_tip_closed_retention": {
+      "status": "pass",
+      "raised_tip_only_mm": 1.2000000000000002,
+      "side_wall_proud_mm": 0,
+      "tip_top_z_mm": 8.479839,
+      "engagement_height_mm": 0.529839,
+      "recess_roof_gap_mm": 0.6201609999999995,
+      "closed_2mm_straight_pull_blocked_volume_mm3": 11.909171330640289,
+      "interference_is_only_at_tip": true,
+      "catch_block_width_length_mm": [
+        16,
+        4.0
+      ],
+      "physical_retention_forces_and_orientation_tests": "NOT RUN"
+    },
+    "continuous_tip_release_tilt": {
+      "status": "pass",
+      "range": [
+        0,
+        2.8
+      ],
+      "margin_mm": 0,
+      "minimum_sampled_gap_mm": 0.2849230399743213,
+      "distance_evaluations": 7,
+      "certified_intervals": 4,
+      "elapsed_s": 1.85,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "continuous_tilted_first_withdrawal": {
+      "status": "pass",
+      "range": [
+        0,
+        7.5
+      ],
+      "margin_mm": 0,
+      "minimum_sampled_gap_mm": 0.31077710090752186,
+      "distance_evaluations": 31,
+      "certified_intervals": 16,
+      "elapsed_s": 7.94,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "continuous_lower_after_catch": {
+      "status": "pass",
+      "range": [
+        0,
+        2.8
+      ],
+      "margin_mm": 0,
+      "minimum_sampled_gap_mm": 0.350006103515625,
+      "distance_evaluations": 7,
+      "certified_intervals": 4,
+      "elapsed_s": 1.69,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "continuous_remaining_removal": {
+      "status": "pass",
+      "range": [
+        7.5,
+        70
+      ],
+      "margin_mm": 0,
+      "minimum_sampled_gap_mm": 0.350006103515625,
+      "distance_evaluations": 195,
+      "certified_intervals": 98,
+      "elapsed_s": 21.11,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "lid_blocks_closed_drawer": {
+      "status": "pass",
+      "closed_lid_blocks_2mm_withdrawal": true,
+      "lift_lid_before_opening_drawer": true,
+      "closed_lid_obstructs_1deg_before_tip_can_clear": true
+    },
+    "near_continuous_piano_hinge": {
+      "status": "pass",
+      "segments": 15,
+      "fixed_segments": 8,
+      "moving_segments": 7,
+      "barrel_span_mm": 228.0,
+      "barrel_material_coverage_mm": 219.6,
+      "only_axial_gaps_mm": 0.6,
+      "minimum_measured_barrel_wall_mm": 3.8653631011496117,
+      "diameter_mm": 11.0,
+      "finished_filament_axle_between_heads_mm": 229.2,
+      "axles": 1,
+      "straight_gauge_d_mm": 2.0
+    },
+    "four_hinge_coupon_pairs": {
+      "status": "pass",
+      "range": [
+        0,
+        110
+      ],
+      "margin_mm": 0,
+      "minimum_sampled_gap_mm": 0.5999908447265625,
+      "distance_evaluations": 63,
+      "certified_intervals": 32,
+      "elapsed_s": 6.69,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "all_seven_scoop_paths": {
+      "status": "pass",
+      "complete_continuous_straight_withdrawals": 7,
+      "padded_convex_hull_mm": 0.02,
+      "scoop_seating_z_mm": 6.3
+    },
+    "continuous_full_lid_swing": {
+      "status": "pass",
+      "range": [
+        0,
+        110
+      ],
+      "margin_mm": 0,
+      "minimum_sampled_gap_mm": 0.5999908447265625,
+      "distance_evaluations": 1023,
+      "certified_intervals": 512,
+      "elapsed_s": 36.95,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "central_rear_backing_extra_allowance": {
+      "status": "pass",
+      "range": [
+        0,
+        110
+      ],
+      "margin_mm": 0.8,
+      "minimum_sampled_gap_mm": 1.3999977111816406,
+      "distance_evaluations": 225,
+      "certified_intervals": 113,
+      "elapsed_s": 0.18,
+      "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+    },
+    "no_brim_layouts": {
+      "status": "pass",
+      "production_plates": 3,
+      "fit_plates": 2,
+      "seven_scoops_and_integrated_drawer_share_one_bed": true,
+      "minimum_part_spacing_mm": 3
+    }
+  },
+  "limitations": [
+    "Printed bridge quality, fit forces, wear, optical clarity, actual pill flow and bag/jar fit remain untested.",
+    "No lid-open stop/support is provided."
+  ],
+  "status": "pass",
+  "release_front_lift_mm": 1.6427060256170876,
+  "source_sha256": {
+    "config.json": "37c9e03e35db38eff438f73b9fe878cb2c56a5c0859f8a625c90e6c657bf6344",
+    "design.py": "1174ef8926ff9b2603265a2b3c5b717bf544ecb78b906e8db6596068b4491fff",
+    "organizer.scad": "b1c46e14bbb01025a52aa0f8fe9068459c36366127d3d94d45f831fd34fddd40",
+    "parameters.scad": "000fa2e0acae4b01643c1273f22902ad3099f1180eef6b97fa5b339fd50195af",
+    "surfaces.py": "5e65f6a42c909f55ee18286de6fbc5fe8cdf945f461277fbde04465dcca8f23d",
+    "geometry.py": "e9172f0c8ac901801a027ec61a2e17ddb016bbebb19f819692602ff66bf63c48",
+    "axis_rays.py": "122ee5557390ba9cc15613a1d7aa5821fc2f592ab8951de9a57e2a79290d9f07",
+    "check_revision.py": "2fb5f8ab4e9d7dd873835797579282ca66d8581864e3fc07745e65c3f25cb55c",
+    "manifest.json": "019ea3e382f98b974cbabc1af71d1e390e2a499161a85001583074debd991a13"
+  }
+}

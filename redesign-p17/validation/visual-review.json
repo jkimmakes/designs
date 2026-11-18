@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-03",
+  "status": "reviewed",
+  "views_inspected": [
+    "assembly.png",
+    "scoop_original_shape.png",
+    "entry.png"
+  ],
+  "observations": [
+    "Whole original scoop shape preserved",
+    "Fixed divider tops are flat with a narrow edge blend",
+    "Entry and side mating heights retained"
+  ],
+  "geometry_checks": "pass",
+  "new_print_started": false,
+  "exports_sha256": {
+    "overflow_surround_FULL_HEIGHT_REVIEW.stl": "065ca7376b59b58d753b17598f2f7da39d5f9cb170b87d231cd0c249af8f59a9",
+    "daily_entry_scoop_REVIEW.stl": "9d9fbf20cf2dc1d434d9f37b95f2b822135f3a25c302effe6386213bd66647bc",
+    "daily_seated_REVIEW.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "daily_entry_surround_REVIEW.stl": "17c751a8b72681129a540e09d42b3a8456401fd6b4c444d083ee4610132a4ff4",
+    "overflow_seated_REVIEW.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b",
+    "daily_scoop_PETG_REVIEW.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "overflow_drawer_PETG_REVIEW.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "body_PLA_REVIEW.stl": "9731484da063174ba06f6fdb3789773569087af5b23200dc7dc97603609a5b9c"
+  }
+}

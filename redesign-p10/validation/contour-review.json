@@ -1,0 +1,90 @@
+{
+  "status": "pass",
+  "scope": "Overflow contour review only. Retention redesign and slicing not released.",
+  "physical_testing": "NOT RUN",
+  "checks": {
+    "connected_positive_closed_solids": 4,
+    "closed_interference_mm3": {
+      "body": 0.0,
+      "lid": 0.0
+    },
+    "seam_profile": {
+      "samples": 110,
+      "new_inner_max_residual_mm": 0.029606999999998607,
+      "old_inner_max_residual_mm": 4.1871540000000005,
+      "outer_max_residual_mm": 1.000000000139778e-06,
+      "side_running_seam_mm": 0.25,
+      "scope": "Face and inner contour at both seams; not an airtight joint."
+    },
+    "pour_corner_rise_mm": {
+      "samples": 55,
+      "minimum": 3.953995,
+      "maximum": 3.9983519999999997,
+      "nominal_new_rim_above_floor": 6.2,
+      "nominal_old_rim_above_floor": 2.2
+    },
+    "sampled_removal": {
+      "translation_mm_and_interference_mm3": [
+        [
+          1,
+          0.0
+        ],
+        [
+          3,
+          0.0
+        ],
+        [
+          6,
+          0.0
+        ],
+        [
+          10,
+          0.0
+        ],
+        [
+          15,
+          0.0
+        ],
+        [
+          20,
+          0.0
+        ],
+        [
+          25,
+          0.0
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          35,
+          0.0
+        ],
+        [
+          40,
+          0.0
+        ],
+        [
+          50,
+          0.0
+        ],
+        [
+          65,
+          0.0
+        ]
+      ],
+      "scope": "Twelve static poses using old P9 reference springs compressed 0.2 mm. No continuous path or new retention-force claim."
+    }
+  },
+  "sha256": {
+    "config.json": "c5fc3d512663d7272d108bec525ba091b99838f017253bb1c66c8bb9e5ab9ceb",
+    "build_review.py": "7cdd267d69224ae60a6f1727071468894942cebe00fcc71f1684513f8ac2cd13",
+    "overflow_shape.py": "de33a35fa6867d665ed1740df83fa83487e5d21a24db037f05eb969d5a4b0332",
+    "check_review.py": "8b128e43a400f2ee9f77d8945c07a48e751d0547e99f9e250ab5cecd7108f451",
+    "exports/closure.stl": "0e57b47cb453652d1dd72dc7658f289e84954675e5fed4c677c60c3d9103a775",
+    "exports/overflow_review_P9_spring_reference.stl": "cb91a7adbe1319ef3c5a271119855164a6a98c467cb52cee5d8cef6bd20f864c",
+    "exports/overflow_bowl.stl": "1c7663152ee699c921d3c35822b885088c057af77702f234f24cfa21eefad42f",
+    "exports/overflow_rigid_review.stl": "bea93558b91f6d519340b5655b962025105f82632066b63e4fb832a49ab1d929"
+  }
+}

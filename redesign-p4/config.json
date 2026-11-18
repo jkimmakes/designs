@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "prototype": "scoop-organizer-p4-print-feedback",
+  "days": 7,
+  "day_pitch": 33.5,
+  "side_margin": 4.75,
+  "depth": 188,
+  "deck_z": 22,
+  "wall_top": 32,
+  "base_t": 3,
+  "bay_web_top": 19.2,
+  "scoop": {
+    "width": 29.6,
+    "length": 88,
+    "grip_length": 12,
+    "floor_t": 2.4,
+    "depth": 13,
+    "wall_t": 2.4,
+    "nose_rise": 3,
+    "nose_fraction": 0.25,
+    "mouth_ratio": 0.8,
+    "plan_corner": 1,
+    "running_clearance": 0.3,
+    "z": 3.3
+  },
+  "guide": {
+    "start_gap": 0.3,
+    "end_y": 114,
+    "handoff_downstep": 0.2
+  },
+  "lid": {
+    "panel_t": 1.2,
+    "rim_t": 6.65,
+    "seat_clearance": 0.6,
+    "z": 32.9,
+    "open_angle": 110
+  },
+  "enclosure": {
+    "skirt_t": 2.4,
+    "body_side_t": 6.1,
+    "side_overlap": 3,
+    "front_bottom_z": 0.35,
+    "roof_clearance": 1.4,
+    "rear_backing_t": 3,
+    "edge_chamfer": 0.6,
+    "rear_backing_setback": 5,
+    "cove_r": 6
+  },
+  "hinge": {
+    "bore_d": 2.3,
+    "shaft_d": 1.75,
+    "shaft_range": [
+      1.7,
+      1.8
+    ],
+    "outer_r": 5.5,
+    "body_knuckle_l": 12,
+    "lid_knuckle_l": 16,
+    "root_r": 2.5,
+    "gap": 0.6,
+    "axis_y_offset": 7,
+    "axis_z": 34,
+    "retention": "filament ends formed into heads after assembly; physical trial required",
+    "head_d": 2.8,
+    "head_t": 0.8,
+    "coupon_bores": [
+      2.1,
+      2.2,
+      2.3,
+      2.4
+    ],
+    "web_depth": 9,
+    "group_count": 3
+  },
+  "assumptions": {
+    "bag_gauge_opening_mm": [
+      32,
+      12
+    ],
+    "bag_insertion_mm": 10,
+    "largest_capsule_mm": [
+      25,
+      10
+    ],
+    "smallest_tablet_mm": [
+      5,
+      3
+    ],
+    "daily_assortment": {
+      "large": 2,
+      "medium": 3,
+      "small": 2,
+      "largest_mm": [
+        25,
+        10
+      ],
+      "source": "user-reported approximate dimensions; medium and small dimensions unmeasured"
+    },
+    "packing_probe_mm": {
+      "large": [
+        25,
+        10
+      ],
+      "medium": [
+        18,
+        8
+      ],
+      "small": [
+        10,
+        5
+      ]
+    },
+    "return_spout": "P4: removable side-wall gate and separate docked overflow catch tray; no jar spout",
+    "working_area": "prototype parameter, not measured user minimum",
+    "status": "P4 responds to physical P3 feedback; medium/small pill dimensions and actual new capacity remain unmeasured"
+  },
+  "working_basin": {
+    "recess": 1.6,
+    "front_offset": 1,
+    "cove_r": 6
+  },
+  "side_grips": {
+    "y_start": 18,
+    "y_end": 38,
+    "radius": 5.5,
+    "center_x": -2.2
+  },
+  "overflow": {
+    "side": "left",
+    "start_y": 134,
+    "opening_length": 40,
+    "gate_inner_x": 13.1,
+    "pocket_floor_z": 17.7,
+    "gate_bottom_z": 17.95,
+    "fit_clearance": 0.2,
+    "tray_width": 44,
+    "tray_length": 48,
+    "tray_height": 25,
+    "tray_entry_z": 17.3,
+    "key_depth": 2.75,
+    "key_width": 8
+  }
+}

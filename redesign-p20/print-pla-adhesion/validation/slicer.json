@@ -1,0 +1,123 @@
+{
+  "status": "pass",
+  "material": "PLA",
+  "object_count": 1,
+  "objects": [
+    "P20_FULL_TRAY_PLA id:0 copy 0"
+  ],
+  "estimated_time": "1d 5h 48m 9s",
+  "filament_g": "375.52",
+  "extrusion_bounds_mm": [
+    [
+      0.749,
+      2.499,
+      0.2
+    ],
+    [
+      249.251,
+      207.501,
+      42.4
+    ]
+  ],
+  "max_flow_mm3_s": 11.418119358327125,
+  "startup_purge_segments": 2,
+  "perimeters": 4,
+  "nozzle_first_later_c": [
+    215,
+    210
+  ],
+  "bed_c": 65,
+  "brim_mm": 3,
+  "brim_separation_mm": 0,
+  "brim_type": "outer_only",
+  "skirts": 0,
+  "raft_layers": 0,
+  "bed_soak_seconds": 300,
+  "standby_nozzle_c": 150,
+  "first_layer_speed_mm_s": 15.0,
+  "first_layer_acceleration_mm_s2": 500,
+  "disable_fan_first_layers": 3,
+  "full_fan_speed_layer": 6,
+  "actual_fan_pwm_first_six_layers": {
+    "1": [
+      0
+    ],
+    "2": [
+      0
+    ],
+    "3": [
+      0
+    ],
+    "4": [
+      84.15
+    ],
+    "5": [
+      170.85
+    ],
+    "6": [
+      255.0
+    ]
+  },
+  "extruded_bead_xy_bounds_mm": [
+    [
+      0.539,
+      2.289
+    ],
+    [
+      249.461,
+      207.711
+    ]
+  ],
+  "brim_segments": 744,
+  "full_front_edge_brim_passes": 6,
+  "first_layer_preview_sha256": "b5fe18808df9ff1479f947eed0a9ea07819847210eed87b85a500999512b152a",
+  "supports": "Targeted bed-grown organic supports under overflow cradle only",
+  "roof_coverage_samples": 162,
+  "max_roof_to_support_distance_mm": 0.21046825369435337,
+  "support_root_segments": 1259,
+  "support_roots_clear_of_actual_body": true,
+  "support_preview_sha256": "4f6fb1b6e3b6907c1e38d55f6934ecda57fd5184493bc6a80d9240d592d51ae5",
+  "gcode": "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/print-pla-adhesion/slice-review/P20_FULL_TRAY_BLACK_PLA_BRIM_65C_MK3S.gcode",
+  "gcode_sha256": "74ce36a8959931279798f2dc44d00119e7d1c121a7cd5ea50f63de73096f6c99",
+  "project_sha256": "661708d98d3949545ec51743e3571c975703f45833b1790efaab324b11332ae9",
+  "slicer_version": "2.9.7",
+  "slicer_executable_sha256": "3cd83fba86b4e4f1293412e907f4deede8bbe01600de0dde0a165bb57327495d",
+  "input_model_sha256": "3fd94762275e2fa41dddc4233e77c8c7d4b6fcb880d12496945860508c492c19",
+  "profile_sha256": "525ff951fc10f2d39d68006729765bae1fdab8ac1477fde53221c8d188f2aa48",
+  "noncritical_cache_diagnostics": {
+    "count": 54,
+    "category": "Reviewed noncritical radius-0 cache fallback",
+    "review_sha256": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd",
+    "messages": [
+      "Error: Not precalculated Placeable areas requested, radius 0, layer 0, critical: 0",
+      "[2026-11-14 10:02:30.179320] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.191374] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.196768] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.199467] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.205093] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.216172] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.225324] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.228823] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.236173] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.248647] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.250170] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.262196] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.269297] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.274328] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.283267] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.291485] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.301413] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.307630] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.322223] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.327397] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.331820] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.342852] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.351660] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.360158] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.364361] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.370939] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+      "[2026-11-14 10:02:30.375116] [0x00000001f8059300] [error]   Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!"
+    ]
+  },
+  "embedded_project_config_verified_by_slicing_without_external_profile": true
+}

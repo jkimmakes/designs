@@ -1,0 +1,89 @@
+{
+  "prototype": "scoop-organizer-p4-print-feedback",
+  "status": "pass",
+  "scope": "Sampled exterior occupancy with named exterior bands; no airtight or fine-fragment seal claim. Narrow lap running seams are explicitly reported.",
+  "face_coverage": {
+    "front": {
+      "samples": 3160,
+      "covered": 3160,
+      "intentional_lap_seam_samples": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -10,
+        -0.01
+      ]
+    },
+    "left": {
+      "samples": 2257,
+      "covered": 2256,
+      "intentional_lap_seam_samples": [
+        [
+          3.5,
+          29.562499999999993
+        ]
+      ],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        13.3
+      ]
+    },
+    "right": {
+      "samples": 2257,
+      "covered": 2256,
+      "intentional_lap_seam_samples": [
+        [
+          3.5,
+          29.562499999999993
+        ]
+      ],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        230.7,
+        244.1
+      ]
+    },
+    "rear": {
+      "samples": 2923,
+      "covered": 2923,
+      "intentional_lap_seam_samples": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        180,
+        188.1
+      ]
+    },
+    "roof": {
+      "samples": 2880,
+      "covered": 2880,
+      "intentional_lap_seam_samples": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        38.24999999999999,
+        39.65
+      ]
+    },
+    "base": {
+      "samples": 2880,
+      "covered": 2880,
+      "intentional_lap_seam_samples": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        3.1
+      ]
+    }
+  },
+  "negative_without_lid_front_misses": 3160,
+  "rear_internal_roof_gap_mm": 1.399996999999999,
+  "gate_to_neighbor_contour_max_residual_mm": 1.999999998503199e-06,
+  "gate_fit_clearance_mm": 0.2,
+  "source_sha256": {
+    "config.json": "c71e68fe10882bfbf0ab50cb58dc91bbddb0c79551a20a2a9e8754dbf86b14ba",
+    "check_enclosure.py": "cb5fd101210e9dda408b277bef83c47646de55d72c7979dc5b8f4a0624b767fd",
+    "axis_rays.py": "122ee5557390ba9cc15613a1d7aa5821fc2f592ab8951de9a57e2a79290d9f07",
+    "exports/body.stl": "eaca895f022191f291f79a886ce2595333554dae23e88da50936beba33f91403",
+    "exports/lid.stl": "5ffb32fd1e1042be5bb45ce3f8fee4f6218ef0e761c74bdb7b5aaf966c695cd9",
+    "exports/overflow_gate.stl": "09bdbb7bd32119422b9c2cfea0105e699f3256b0f309ebc7f4f9c6b7c48457bd"
+  }
+}

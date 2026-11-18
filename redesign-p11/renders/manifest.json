@@ -1,0 +1,25 @@
+{
+  "views": [
+    {
+      "file": "closed_daily.png",
+      "sha256": "8909b6ec0b00644df2a89e80cf1a4341fd702e734b5b89d9b8f58eb4e25ba81d"
+    },
+    {
+      "file": "closed_overflow.png",
+      "sha256": "4194d8404c477847f637f7eeb89387da364b3ec212e82f107afbaa111afe997a"
+    },
+    {
+      "file": "overflow_removed.png",
+      "sha256": "f1029d222c432a61d854a42900adc8ca0ffd0386039e53822cff95f592f2d9df"
+    },
+    {
+      "file": "spring_detail.png",
+      "sha256": "eeacfae639228c2389a4ce3248355b45951096b8788776322b1d9cb602787eed"
+    },
+    {
+      "file": "test_plate.png",
+      "sha256": "7b907fc825da29edcf341287e4ab8bd874d087baf8ab4ce968428c85bb333633"
+    }
+  ],
+  "note": "Amber highlights an integral spring region; it is the same PETG as the scoop, not a separate insert."
+}

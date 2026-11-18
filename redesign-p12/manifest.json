@@ -1,0 +1,43 @@
+{
+  "prototype": "P12 framed catch window and relaxed PETG spring",
+  "states": {
+    "daily": {
+      "closed_preload_mm": 0,
+      "sliding_deflection_mm": 1.4047935790210069,
+      "nominal_engagement_mm": 1.2
+    },
+    "overflow": {
+      "closed_preload_mm": 0,
+      "sliding_deflection_mm": 1.404273885664907,
+      "nominal_engagement_mm": 1.2000000000000002
+    }
+  },
+  "print_now": "two PLA receiver sections only",
+  "source_sha256": {
+    "config.json": "2b8b877608e2358cc74a5577e5ad892d5b8a89ab976b617add6f9ad5b3122eb3",
+    "build.py": "3d1aba5f276ae415ea3321c0b692a5c2e33d737ecd2ccf757ea43b4a101e548b"
+  },
+  "inputs_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/body.stl": "64403e94f6e9193d3c9209a4110f60457d0a69cc87457d3f9ae0771961e7854e",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_04.stl": "3b81f75c8dde75146311f15e64bc33f76d7f3cd901b25a6ada0a5d442727254b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/lid.stl": "eaec13b555910412e0e17474995a044b839e0a7813cd36bc6459867ba76a2284",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/build.py": "bd35582a00f0da9b5525f56f5934ff9c2f5e6ce8a82860f680a8841496fe9e0c",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/config.json": "1824f5fb58531659030f04268afc8912ed593ebc33a820e25137f3bc83f21ae6",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p11/build.py": "23d992274fbb2c0c4eb38aec889ac489fee60fdff3dbdb66e962c066a27df654",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p10/exports/overflow_bowl.stl": "1c7663152ee699c921d3c35822b885088c057af77702f234f24cfa21eefad42f",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p10/exports/closure.stl": "0e57b47cb453652d1dd72dc7658f289e84954675e5fed4c677c60c3d9103a775"
+  },
+  "exports_sha256": {
+    "overflow_receiver_PLA.stl": "4efd6bd9ba1e21a9372e5d01d4180d8332c1dd1cfd0aa30cefefe758265896d8",
+    "daily_rigid_INSPECTION.stl": "83a5b4820248ac051333bdd1977674aa41b04c96e79147058d85f34d11f10ab2",
+    "daily_spring_INSPECTION.stl": "acc49c3633fd735ef8f3af3f66061f9f4a925ed43e0e42ac6c90649ab5ad74b3",
+    "overflow_spring_INSPECTION.stl": "9e1f24a235b7d7818bdc00d72608e696673942be285660425a11e19a0e782585",
+    "overflow_rigid_INSPECTION.stl": "598aec339b3a1ac056fcd07efa8eb63b6339489fa3dc28664eeca8240dec9736",
+    "overflow_drawer_PETG.stl": "ac4bd27f02bb247468c24770dda6193e701bee02cdd94b0f252519234dfacdf8",
+    "body_REFERENCE_NOT_FOR_CURRENT_PRINT.stl": "c30547a41cc1ecf5fc87211e7e3c5467e9b7a0fd25fc353185a02f87edf33e68",
+    "daily_scoop_PETG.stl": "94f637b8c6edec213e5549e84ccf54b37ac1e7cc3c3fad563ba9f9687e378602",
+    "overflow_slider_PETG.stl": "590e5ed9686878424b28258f8a1911234ac210362492237ac9d6fe645be88f30",
+    "daily_receiver_PLA.stl": "61515f8913d1554f7efb1f18cf58a81fca847db14cc5d125e6273f1b8c1cf024",
+    "daily_slider_PETG.stl": "88761aa6c253d6ac61d545aed36c08e073fe81fdb838ac5eee9bde48a7add3a8"
+  }
+}

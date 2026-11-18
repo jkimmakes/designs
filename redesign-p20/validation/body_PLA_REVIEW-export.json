@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "discarded_numerical_sheets": [],
+  "maximum_allowed_normal_thickness_mm": 0.001,
+  "watertight_binary_STL": true
+}

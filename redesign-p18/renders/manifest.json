@@ -1,0 +1,14 @@
+[
+  {
+    "file": "assembly.png",
+    "sha256": "2f5374a69826f8eb3b0c83efe012ce97de2ffc24cfc30a16763e9e8175247c2e"
+  },
+  {
+    "file": "ramp_dividers.png",
+    "sha256": "50eda802f54352c8285de71066ed47509edcba5325eee9e4bb637407abefc49c"
+  },
+  {
+    "file": "ramp_dividers_reverse.png",
+    "sha256": "1e9bbdd41cfd4e51bf507a8303f80bde617f82d48883dd3971a797c4640781f5"
+  }
+]

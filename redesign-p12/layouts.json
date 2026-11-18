@@ -1,0 +1,46 @@
+[
+  {
+    "file": "fit-prints/01_P12_RECEIVERS_ONLY_PLA_NO_BRIM.stl",
+    "model_3mf": "fit-prints/01_P12_RECEIVERS_ONLY_PLA_NO_BRIM.3mf",
+    "model_3mf_sha256": "9f477a9846c331603aa4d4bb3a887d292531f1d2fc9ec4e3dd3afbe27ee8a99c",
+    "components": 2,
+    "part_bounds": [
+      [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          56.0,
+          44.79999923706055,
+          22.199999809265137
+        ]
+      ],
+      [
+        [
+          65.0,
+          8.0,
+          0.0
+        ],
+        [
+          103.0,
+          60.0,
+          19.000000476837158
+        ]
+      ]
+    ],
+    "sha256": "ea8399dbacfdce17e600f44fdaed4e8d5259361b9167dee4413ecf1bf336d3fe",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PLA",
+    "labels": [
+      "daily_receiver_PLA",
+      "overflow_receiver_PLA"
+    ],
+    "scope": "Receiver-only print. No moving or PETG parts in this job."
+  }
+]

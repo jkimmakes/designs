@@ -1,0 +1,26 @@
+[
+  {
+    "file": "plate.png",
+    "sha256": "cfe290d69c0d4021b482d9e62590dc3f56f709ffc4d2d68fffeba5b2b439a93c"
+  },
+  {
+    "file": "daily.png",
+    "sha256": "70408af58c06a489f289241650c8160f8ed68370c0ce25709981389c757311fe"
+  },
+  {
+    "file": "overflow.png",
+    "sha256": "168b6e44a3bc207954a036c868b6d3b0751643d1e3733164dc22ea92a3624fff"
+  },
+  {
+    "file": "overflow_removed.png",
+    "sha256": "bb239b69407ead9a3516900f1d6ea5dfabb5d64e53d814dafae6e33cf01f973f"
+  },
+  {
+    "file": "closed_daily.png",
+    "sha256": "8b071bed74d55610485020f9777ab1bc341be75d081d926f8150069d787ccaa9"
+  },
+  {
+    "file": "closed_overflow.png",
+    "sha256": "213dd3a785a201a987043a26f0e11f6bca035cba2da7ca61354f5bfc7e2614a1"
+  }
+]

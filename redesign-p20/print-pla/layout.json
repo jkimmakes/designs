@@ -1,0 +1,63 @@
+{
+  "file": "P20_FULL_TRAY_BLACK_PLA_NO_BRIM.stl",
+  "model_3mf": "P20_FULL_TRAY_BLACK_PLA_NO_BRIM.3mf",
+  "model_3mf_sha256": "76be4c09b6cd80b72d9994a8cbc85ea5c36d68b2d2da5da67541e883a0c04d0f",
+  "components": 1,
+  "part_bounds": [
+    [
+      [
+        3.0,
+        4.75,
+        0.0
+      ],
+      [
+        247.0,
+        205.25,
+        42.5
+      ]
+    ]
+  ],
+  "sha256": "30bd5efff0503311b5faf35ce53591c4a3b0188677f1a48f18422803669ab78f",
+  "brim_mm": 0,
+  "support_enforcers": 1,
+  "support_enforcer_objects": [
+    1
+  ],
+  "support_enforcer_bounds": [
+    [
+      [
+        2.900000000000002,
+        139.15,
+        0.10000000000000142
+      ],
+      [
+        66.0,
+        178.35,
+        21.7
+      ]
+    ]
+  ],
+  "object_settings": {},
+  "status": "pass",
+  "material": "PLA",
+  "labels": [
+    "P20_FULL_TRAY_PLA"
+  ],
+  "assembly_to_bed_translation_mm": [
+    3.0,
+    4.75,
+    0.0
+  ],
+  "support_roles": [
+    "open_cradle"
+  ],
+  "source_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/exports/body_PLA_REVIEW.stl": "a125be28e0f9a42710d28654dc59c1cc0bc701c4f669ab4e9a86e6d10b57897b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/print-settings/MK3S_GENERIC_PLA_NO_BRIM.ini": "84de5283f2fab2a7d30984fd02a4497c8518505f10900a0f4acf8cd8f5920ea1",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/print-settings/MK3S_BLACK_PLA_DRAWER_BAY_SUPPORTS_NO_BRIM.ini": "75f0bc77ed4dd253c7ed97a4f5b0f371696b94598df9f405a7df50d14a40907a",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/validation/geometry.json": "b1b75c4742c0221a7451818af163713edd421fd553a2677e2b1dc988cd1fa698",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/print-pla/prepare.py": "3655067070827db3f960d45338b9baeead80bb38bf15e5e7583a3b26003c5c4f"
+  },
+  "profile": "print-settings/MK3S_BLACK_PLA_TARGETED_SUPPORTS_NO_BRIM.ini",
+  "profile_sha256": "35b77b81053038dcea7efa9ed0238deea6c9d3e12115ce14fb6d689957cf559e"
+}

@@ -1,0 +1,12 @@
+{
+  "corner": {
+    "watertight": true,
+    "connected_components": 1,
+    "extents_mm": [
+      62.0,
+      39.2,
+      16.54033598981881
+    ]
+  },
+  "scope": "One diagonal corner lowered on both adjacent walls. Standalone shape study; docking, retention, capsule flow and jar fit unverified."
+}

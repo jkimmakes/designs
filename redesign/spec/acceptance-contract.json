@@ -1,0 +1,1259 @@
+{
+  "schema_version": 2,
+  "title": "Pill organizer redesign review contract",
+  "date": "2026-10-25",
+  "status": "requirements_direction_accepted_details_pending",
+  "geometry_implementation_status": "first_fit_prototype_implemented",
+  "test_implementation_status": "subset_implemented_see_prototype_reports",
+  "geometry_test_results": "see ../scoop-organizer/redesign/validation; broader acceptance and physical tests remain incomplete",
+  "authority": "Conversation-derived requirements and subsequently approved numeric criteria. AI boards are qualitative references only, never a CAD or fit oracle.",
+  "requirements": [
+    {
+      "id": "R01",
+      "status": "conversation",
+      "title": "Two uses, one organizer",
+      "text": "Prepare daily assortments, keep them in a covered organizer at home, and optionally remove a day's scoop to pour it into a small zip-top bag. Default seven days; support 7–30 days through a configurable station, additional modules, or repeated batches.",
+      "checks": [
+        "C16",
+        "P01",
+        "P02"
+      ]
+    },
+    {
+      "id": "R02",
+      "status": "conversation",
+      "title": "One large continuous working surface",
+      "text": "Keep a broad, level rear sorting floor where one supplement type can be dumped once and swept to all seven days. Loading happens along one edge. Guide contours stay in the front entry band; do not divide the entire working area into seven lanes. If the floor prints in sections, its assembled seams must be flush and captive.",
+      "checks": [
+        "C04",
+        "C16",
+        "P01"
+      ]
+    },
+    {
+      "id": "R03",
+      "status": "conversation",
+      "title": "The working floor cannot tip up",
+      "text": "The fixed platform must stay seated during sorting and scoop removal. Prefer an integral body/deck; if separate pieces are necessary, mechanically capture the deck without glue. Do not repeat the printed prototype's loose platform.",
+      "checks": [
+        "C12",
+        "P03"
+      ]
+    },
+    {
+      "id": "R04",
+      "status": "conversation",
+      "title": "Recessed entrances and lower scoops",
+      "text": "Each fixed rounded loading entrance and its seated scoop are lower than the surrounding main tray plane. Provide a smooth downhill path into the scoop, with no abrupt step or raised vertical curb. Define and measure the actual height differences.",
+      "checks": [
+        "C05",
+        "C07",
+        "P01"
+      ]
+    },
+    {
+      "id": "R05",
+      "status": "conversation",
+      "title": "Smooth contour walls guide a selected day",
+      "text": "Broad, smoothly rounded shoulders between the lowered entrances provide resistance to sideways motion and help guide a sweep into one selected scoop. They are substantial parts of the fixed deck, not fragile divider fins. Tune the contours to reduce accidental dispensing; geometry alone does not establish actual pill behavior.",
+      "checks": [
+        "C05",
+        "C13",
+        "P01"
+      ]
+    },
+    {
+      "id": "R06",
+      "status": "conversation",
+      "title": "Each complete daily scoop is independently removable",
+      "text": "There is exactly one separate scoop per day. Its whole floor, sidewalls, holding area, open nose and grip move together. It slides forward out of its dock without moving neighboring scoops or dismantling the platform. Fixed guides must not bridge or fuse to it. An empty dock is a cradle, not a second hidden day container.",
+      "checks": [
+        "C02",
+        "C03",
+        "C10",
+        "P03"
+      ]
+    },
+    {
+      "id": "R07",
+      "status": "conversation",
+      "title": "Preserve the selected standalone scoop shape",
+      "text": "Use the compact gently tapered Option B standalone scoop as the qualitative reference. Keep a short broad grip, shallow holding area and short open rounded pouring end. Taper modestly toward the mouth. Do not substitute a rectangular bowl, long tongue, pinched neck, skinny nozzle or long ingredient-scoop handle.",
+      "checks": [
+        "C03",
+        "C06",
+        "C18",
+        "P02"
+      ]
+    },
+    {
+      "id": "R08",
+      "status": "conversation",
+      "title": "A continuous, symmetric scoop interior",
+      "text": "The holding area blends continuously into the pouring edge, with generous floor-to-wall rounding. No distinct bowl-to-tongue step, hard internal crease, separate shelf or abrupt hump. Left and right contours match. Front-to-back differences for the grip and pouring mouth are intentional.",
+      "checks": [
+        "C06",
+        "C07",
+        "P01",
+        "P02"
+      ]
+    },
+    {
+      "id": "R09",
+      "status": "conversation",
+      "title": "Pills remain in a level withdrawn scoop",
+      "text": "Retain a shallow dish or gentle rise toward the open end so normal level withdrawal does not spill pills. Do not make a completely flat shovel, and do not solve retention by returning to a deep bowl. Capacity and retention must be checked with the intended daily assortment.",
+      "checks": [
+        "C09",
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "R10",
+      "status": "conversation",
+      "title": "Easy bag entry and pouring",
+      "text": "The rounded open nose can enter an actual small EZY DOSE zip-top bag far enough to clear the zipper while the grip remains outside. Exterior surfaces must be smooth, without rails, hooks or protrusions that catch the film. Pills leave through the open nose rather than over a sidewall.",
+      "checks": [
+        "C08",
+        "C09",
+        "P02"
+      ]
+    },
+    {
+      "id": "R11",
+      "status": "conversation",
+      "title": "Visible, inspectable daily contents",
+      "text": "Keep daily scoops open at the top for inspection during sorting, and aim for useful visibility through the closed transparent cover. Preserve a readable identity for each day, including when a scoop is removed. Label style is a design detail; do not cut fragment traps into the pill path.",
+      "checks": [
+        "C03",
+        "C11",
+        "C18",
+        "P01",
+        "P04"
+      ]
+    },
+    {
+      "id": "R12",
+      "status": "conversation",
+      "title": "Covered permanent storage",
+      "text": "Provide one transparent rear-hinged lid covering all daily contents for the organizer's permanent home. It rotates on a cut-filament axle through printed hinge knuckles and opens without obstructing the working area. Hole fit, knuckle dimensions, opening angle and axle retention are trial-controlled details. Do not infer airtightness, light protection or storage suitability from a render. The closed lid must enclose the entire storage chamber, including the scoop fronts and the hinge area. Use a full front apron, overlapping side edges and a rear backing wall; lift the lid before withdrawing scoops. Allow printed fit clearances without claiming an airtight seal.",
+      "checks": [
+        "C11",
+        "P04",
+        "C19",
+        "P07"
+      ]
+    },
+    {
+      "id": "R13",
+      "status": "conversation",
+      "title": "Simple sturdy printed geometry",
+      "text": "Use substantial walls and well-rounded roots. Avoid thin fins, long snap arms, tiny projecting clips, long inserted tabs and slender support legs. If elevation is needed, favor a continuous body or broad wall supports. Strength must be checked physically as well as by geometry.",
+      "checks": [
+        "C13",
+        "C15",
+        "P03",
+        "P05",
+        "C19",
+        "P07"
+      ]
+    },
+    {
+      "id": "R14",
+      "status": "conversation",
+      "title": "Assembly holds together without glue",
+      "text": "No glue or metal screws/nuts are required. Prefer simple, short, well-supported printed joints where joints are necessary. Fixed structural parts and the cover attachment must remain seated in use; daily scoops remain intentionally removable. The old clip, divider and spout retention failures are lessons, not mechanisms to copy. A cut length of filament is the user-selected hinge axle; include it in the assembly inventory rather than designing a thin printed axle.",
+      "checks": [
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "P03",
+        "P05",
+        "C19",
+        "P07"
+      ]
+    },
+    {
+      "id": "R15",
+      "status": "conversation",
+      "title": "Rounded edges and aligned interfaces",
+      "text": "Ease exposed edges, the scoop mouth and grip, and any return-spout outlet. Keep adjoining visible walls flush apart from deliberate assembly clearances. Smooth pill-contact transitions must not conceal fused moving parts. No fragile feather edges or unexplained ledges.",
+      "checks": [
+        "C07",
+        "C08",
+        "C13",
+        "C17",
+        "P02",
+        "P05"
+      ]
+    },
+    {
+      "id": "R16",
+      "status": "conversation",
+      "title": "Plain sweepable outer walls",
+      "text": "Remove the nonfunctional right-side gutter, decorative inner fence and sculpted channel. Use simple rounded floor-to-wall transitions. Avoid unnecessary recesses where tablets or fragments could lodge. The seven intentional front loading recesses are distinct from the removed side channel.",
+      "checks": [
+        "C04",
+        "C18",
+        "P05"
+      ]
+    },
+    {
+      "id": "R17",
+      "status": "conversation",
+      "title": "Use the available materials",
+      "text": "Opaque structure and scoops: matte-black PLA. Cover: owned SUNLU transparent PLA. PETG is reserved for parts that actually require flexibility; it is not required for every part. Keep the saved transparency experiments as starting points, not a guaranteed slicer recipe.",
+      "checks": [
+        "C14",
+        "C15",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "id": "R18",
+      "status": "conversation",
+      "title": "Print on the Prusa MK3S+",
+      "text": "Every supplied production job fits the 250 × 210 × 210 mm volume in its documented orientation, including brim and support envelopes. Minimize supports, especially in pill paths and mating features. Do not silently scale a part to fit.",
+      "checks": [
+        "C14",
+        "C15",
+        "C16"
+      ]
+    },
+    {
+      "id": "R19",
+      "status": "conversation",
+      "title": "Keep part count and print jobs low",
+      "text": "Avoid a return to eight production plates. Prefer one fixed body, seven complete scoops and one cover, with cut-filament hinge axle segment(s) listed as nonprinted assembly items. Any other joint pieces must be justified. Distinguish physical part count, nonprinted items and print-job count. A three-job body/scoop-set/clear-cover plan remains a proposal, subject to actual packing; the filament axle does not add a print job.",
+      "checks": [
+        "C02",
+        "C14",
+        "C15",
+        "C19"
+      ]
+    },
+    {
+      "id": "R20",
+      "status": "conversation",
+      "title": "Parametric code and modularity",
+      "text": "Expose day count, scoop dimensions/capacity, bag-entry dimensions, working area, guide depth/shoulders, clearances, wall/edge radii and cover geometry as named parameters. Adapt to other bag sizes and day counts without manual remodels. A 30-day configuration is not required to be one oversized print.",
+      "checks": [
+        "C06",
+        "C08",
+        "C14",
+        "C16"
+      ]
+    },
+    {
+      "id": "R21",
+      "status": "conversation",
+      "title": "Respect the accepted footprint",
+      "text": "Keep the new organizer comparable to the footprint/envelope the user accepted after printing. Historical tray and stand bounds are references, not a proof of the complete assembly envelope. Record the new closed, open-lid and scoop-withdrawal envelopes separately; agree limits before implementation.",
+      "checks": [
+        "C14",
+        "C16",
+        "C18"
+      ]
+    },
+    {
+      "id": "R22",
+      "status": "omitted_by_user",
+      "title": "Returning excess pills to the jar",
+      "text": "User explicitly selected Leave it out for the corner jar-return spout on 2026-10-25. No spout or side gutter; C17/P06 are not applicable.",
+      "checks": [
+        "C17",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "id": "R23",
+      "status": "conversation",
+      "title": "Deliver actual editable and printable artifacts",
+      "text": "After requirements approval: editable parametric source, separate part STLs, explicitly arranged seven-day print jobs, parameter/assembly/use documentation, and views rendered from that same CAD. Supply small interface/flow trials before another complete print. AI images remain discussion aids, not evidence that CAD fits or moves.",
+      "checks": [
+        "C01",
+        "C03",
+        "C14",
+        "C18",
+        "P01",
+        "P02",
+        "P03"
+      ]
+    },
+    {
+      "id": "R24",
+      "status": "review_process",
+      "title": "One approved specification controls the implementation",
+      "text": "This review draft and approved numeric criteria must control the code. Assembly views may not override the chosen standalone scoop. Track changes to geometry and requirements, and report checks as passed, failed, not run or blocked. Missing data and physical tests cannot be recorded as passing.",
+      "checks": [
+        "C01",
+        "C03",
+        "C16",
+        "C18",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "C19",
+        "P07"
+      ]
+    },
+    {
+      "id": "R25",
+      "status": "from_user",
+      "title": "Filament axle for the lid hinge",
+      "text": "Use cut filament through aligned holes in interleaved body/lid hinge knuckles as the rotational axle. Start with nominal 1.75 mm filament as an adjustable assumption, then use the actual measured diameter and a tested hole allowance. Give rotating knuckles a clearance fit, substantial rounded roots and an accessible axle insertion path. Deliberately retain the axle against walking out without glue or metal hardware. Select the retention method and number of axle segments during hinge trials; do not silently use a nominal 1.75 mm printed hole or treat a friction fit as proven capture. Extend the bearing knuckles and provide substantial rounded attachment roots; retain the simple cut-filament axle and glue-free assembly.",
+      "checks": [
+        "C11",
+        "C13",
+        "C15",
+        "C19",
+        "P07"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D01",
+      "topic": "Scoop proportions",
+      "needed": "Approve numeric boundaries for the selected compact scoop: mouth taper, short nose length, holding depth and internal radii.",
+      "proposal": "Start with mouth width 75–85% of the widest holding area, nose length no more than 25% of usable scoop length, and internal radii at least 3 mm. These are proposed translations of the visual choice, not user-approved dimensions. Also freeze an explicit maximum holding depth; without it, a deep bowl could pass taper-only checks. A usable-length/body-width range of 1.2–1.9 is a further compactness proposal."
+    },
+    {
+      "id": "D02",
+      "topic": "Guidance and handoff",
+      "needed": "Choose the guide recess depth, shoulder height/barrier, maximum handoff gap and permissible upward mismatch.",
+      "proposal": "Start trials at 3 mm entrance depression, at least 2 mm lateral shoulder rise, at most 0.5 mm transfer gap and at most 0.2 mm upward mismatch; tune with real pills. No new raised crosswise dam is assumed. Start with at least 4 mm of substantial rounded shoulder width between entries."
+    },
+    {
+      "id": "D03",
+      "topic": "Supplements and capacity",
+      "needed": "Measure representative smallest tablet, largest capsule/tablet, and a full high-volume day's assortment. Capture dimensions, counts and approximate mass.",
+      "proposal": "Use those actual shapes as independent geometric probes and the actual mixed assortment in the physical trial; volume alone cannot establish fit or transfer.",
+      "user_reported": {
+        "count": 7,
+        "large": 2,
+        "medium": 3,
+        "small": 2,
+        "largest_mm": [
+          25,
+          10
+        ],
+        "remaining": "medium/small dimensions, thickness, mass and physical assortment trial"
+      }
+    },
+    {
+      "id": "D04",
+      "topic": "Actual bag opening",
+      "needed": "Measure or trial the usable opened bag mouth and the required insertion depth past the zipper.",
+      "proposal": "Define a conservative rigid entry gauge from those measurements. Previous assumptions of 59 mm usable flat zipper width or nominal bag size do not establish a new scoop's fit."
+    },
+    {
+      "id": "D05",
+      "topic": "Footprint and working area",
+      "needed": "Agree the new closed body limits and minimum uninterrupted working rectangle. Decide whether the earlier height is only an upper reference.",
+      "proposal": "Use the old stand part's 244 × 168 mm footprint as a starting target and the old tray's 232 × 156 mm bounds as context. The old stand height was 133.2 mm; the new design can be lower. The old corner spout may extend beyond these part bounds."
+    },
+    {
+      "id": "D06",
+      "topic": "Cover mechanism",
+      "needed": "Finalize bore allowance, knuckle geometry, axle insertion/access, retention and the open position. The choice between a rear hinge and lift-off lid is resolved in favor of the filament-axle hinge.",
+      "proposal": "Use interleaved rear hinge knuckles, with clearance in rotating lid bores and separately defined axle retention on the fixed side. Two short rear hinge groups are a candidate layout. Test representative black-PLA body and clear-PLA lid knuckles with real filament before freezing hole sizes. No glue, metal pin or thin printed axle is required.",
+      "status": "mechanism_selected_details_pending",
+      "resolution": "The user selected a cut-filament axle through printed hinge holes on 2026-10-25; rear-hinged shared cover retained."
+    },
+    {
+      "id": "D07",
+      "topic": "Jar-return spout",
+      "needed": "None: user explicitly omitted the spout.",
+      "proposal": "Omit the corner jar-return spout.",
+      "status": "resolved_omitted",
+      "resolution": "User answer: Leave it out, 2026-10-25."
+    },
+    {
+      "id": "D08",
+      "topic": "Printing and batch strategy",
+      "needed": "Agree the production-job budget and behavior for counts beyond a seven-day unit.",
+      "proposal": "Target three jobs: black fixed body, a set of black scoops, clear lid. For 14/30 days, use repeated batches or defined modules; do not widen one piece beyond the bed. Any additional job or part needs a stated reason."
+    },
+    {
+      "id": "D09",
+      "topic": "CAD and numerical policy",
+      "needed": "Choose the scripted CAD backend, approved tolerances and the precision of continuity/collision claims.",
+      "proposal": "Use a backend that supports the required curves, deterministic exports and inspection sections. Existing OpenSCAD is legacy context, not a mandate. Check exact surfaces when available; label mesh-only approximations and numerical limits explicitly."
+    }
+  ],
+  "parameters": [
+    {
+      "id": "default_days",
+      "value": 7,
+      "unit": "days",
+      "status": "from_user",
+      "note": "Default configuration."
+    },
+    {
+      "id": "printer_volume_mm",
+      "value": [
+        250,
+        210,
+        210
+      ],
+      "unit": "mm",
+      "status": "from_user",
+      "note": "Prusa MK3S+ supplied build volume."
+    },
+    {
+      "id": "reference_tray_bounds_mm",
+      "value": [
+        232,
+        156,
+        42
+      ],
+      "unit": "mm",
+      "status": "historical_geometry",
+      "note": "Printed v20 tray part only; not new CAD or full assembly bounds."
+    },
+    {
+      "id": "reference_stand_bounds_mm",
+      "value": [
+        244,
+        168,
+        133.2
+      ],
+      "unit": "mm",
+      "status": "historical_geometry",
+      "note": "Printed v20 stand part only; return spout may project beyond it."
+    },
+    {
+      "id": "mouth_to_body_width_ratio",
+      "value": [
+        0.75,
+        0.85
+      ],
+      "unit": "ratio",
+      "status": "proposed",
+      "note": "Maximum width excludes grip; mouth width is the open leading edge's outside width."
+    },
+    {
+      "id": "max_nose_length_fraction",
+      "value": 0.25,
+      "unit": "ratio",
+      "status": "proposed",
+      "note": "Nose is the terminal taper region; usable length excludes grip."
+    },
+    {
+      "id": "holding_depth_max_mm",
+      "value": null,
+      "unit": "mm",
+      "status": "needs_measurement_or_decision",
+      "note": "Maximum actual scoop interior depth; must enforce the selected shallow form while accommodating the measured assortment."
+    },
+    {
+      "id": "usable_length_to_body_width_ratio",
+      "value": [
+        1.2,
+        1.9
+      ],
+      "unit": "ratio",
+      "status": "proposed",
+      "note": "Usable interior length excludes the grip; this is a proposed compactness bound, not an approved image-derived dimension."
+    },
+    {
+      "id": "entry_shoulder_width_min_mm",
+      "value": 4,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Minimum substantial land between neighboring lowered entrances; subject to day pitch and actual pill tests."
+    },
+    {
+      "id": "guide_recess_depth_min_mm",
+      "value": 3,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Below rear sorting plane at defined handoff section."
+    },
+    {
+      "id": "lateral_shoulder_rise_min_mm",
+      "value": 2,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Above guide floor, measured along inter-day escape paths."
+    },
+    {
+      "id": "scoop_mouth_drop_min_mm",
+      "value": 3,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Mouth below main sorting plane; must match actual entrance/drop design."
+    },
+    {
+      "id": "handoff_gap_max_mm",
+      "value": 0.5,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Surface-to-surface gap along transfer interface; check against smallest pill."
+    },
+    {
+      "id": "handoff_upstep_max_mm",
+      "value": 0.2,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Maximum upward surface mismatch in direction of loading."
+    },
+    {
+      "id": "internal_radius_min_mm",
+      "value": 3,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Pill-contact interior blends, excluding actual print texture."
+    },
+    {
+      "id": "external_edge_radius_min_mm",
+      "value": 1,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Exposed grip/nose edges; revise if nose becomes too bulky for bag."
+    },
+    {
+      "id": "structural_wall_min_mm",
+      "value": 2.4,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "General rigid walls; attachment roots may need more."
+    },
+    {
+      "id": "scoop_floor_min_mm",
+      "value": 2.4,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Floor thickness except separately approved edge transitions."
+    },
+    {
+      "id": "retention_root_min_mm",
+      "value": 3,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Only if a structural attachment feature is needed; not a strength guarantee."
+    },
+    {
+      "id": "scoop_escape_rise_min_mm",
+      "value": 2,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Geometric rise to easiest escape, not a measured spill guarantee."
+    },
+    {
+      "id": "working_floor_flatness_tol_mm",
+      "value": 0.1,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "As-designed surface; as-printed warpage needs a physical check."
+    },
+    {
+      "id": "symmetry_max_deviation_mm",
+      "value": 0.05,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Whole mirrored scoop except explicit grip-label region."
+    },
+    {
+      "id": "running_clearance_per_side_mm",
+      "value": [
+        0.2,
+        0.4
+      ],
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Side running clearance; intended supporting contacts are separately identified."
+    },
+    {
+      "id": "tangent_join_max_angle_deg",
+      "value": 2,
+      "unit": "degrees",
+      "status": "proposed",
+      "note": "Independent surface/profile measurement, not triangle-normal noise."
+    },
+    {
+      "id": "mesh_chord_tolerance_mm",
+      "value": 0.02,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Target tessellation tolerance; actual adapter must verify/export it."
+    },
+    {
+      "id": "geometry_distance_tol_mm",
+      "value": 0.05,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Comparison tolerance with documented numerical error budget."
+    },
+    {
+      "id": "print_spacing_min_mm",
+      "value": 3,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Between complete brim/support envelopes, not just STL bounds."
+    },
+    {
+      "id": "production_jobs_target",
+      "value": 3,
+      "unit": "jobs",
+      "status": "proposed",
+      "note": "Seven-day body, seven-scoop set and clear lid; verify packing."
+    },
+    {
+      "id": "working_rectangle_mm",
+      "value": null,
+      "unit": "mm [width, depth]",
+      "status": "needs_measurement_or_decision",
+      "note": "Minimum uninterrupted rear working rectangle, not inferred from images."
+    },
+    {
+      "id": "closed_body_limits_mm",
+      "value": null,
+      "unit": "mm [width, depth, height]",
+      "status": "needs_measurement_or_decision",
+      "note": "Compare to historical part bounds, then approve new envelope."
+    },
+    {
+      "id": "bag_entry_gauge",
+      "value": null,
+      "unit": "measured profile and insertion depth in mm",
+      "status": "needs_measurement_or_decision",
+      "note": "Opened mouth geometry and zipper clearance; not nominal bag dimensions."
+    },
+    {
+      "id": "pill_probes",
+      "value": null,
+      "unit": "measured shapes/dimensions in mm",
+      "status": "needs_measurement_or_decision",
+      "note": "Smallest tablet, largest capsule/tablet and relevant shape families."
+    },
+    {
+      "id": "daily_assortment",
+      "value": null,
+      "unit": "counts, dimensions and approximate mass",
+      "status": "needs_measurement_or_decision",
+      "note": "Actual high-volume day; no capacity inferred from three rendered pills."
+    },
+    {
+      "id": "cover_mechanism",
+      "value": "rear_hinged_cover_with_filament_axle",
+      "unit": "design choice",
+      "status": "from_user",
+      "note": "Mechanism selected; bore fit, retention, knuckle layout and opening details remain to be tested."
+    },
+    {
+      "id": "module_strategy",
+      "value": null,
+      "unit": "design choice",
+      "status": "needs_measurement_or_decision",
+      "note": "How day counts beyond bed capacity are handled."
+    },
+    {
+      "id": "jar_return_enabled",
+      "value": null,
+      "unit": "boolean",
+      "status": "needs_measurement_or_decision",
+      "note": "Earlier request preserved for review; must not be silently lost."
+    },
+    {
+      "id": "source_backend_and_versions",
+      "value": null,
+      "unit": "pinned toolchain",
+      "status": "needs_measurement_or_decision",
+      "note": "Selected scripted CAD, mesher and slicer versions."
+    },
+    {
+      "id": "filament_axle_nominal_diameter_mm",
+      "value": 1.75,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Adjustable nominal starting assumption for the available printer filament; not a measured shaft diameter."
+    },
+    {
+      "id": "filament_axle_diameter_range_mm",
+      "value": null,
+      "unit": "mm [minimum, maximum]",
+      "status": "needs_measurement_or_decision",
+      "note": "Actual segment diameter/variation used by the bore-clearance test. Cut length is derived from the selected knuckle group and retention design."
+    },
+    {
+      "id": "hinge_bore_coupon_diameters_mm",
+      "value": [
+        1.9,
+        2,
+        2.1,
+        2.2
+      ],
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Exploratory bore candidates for nominal 1.75 mm filament; not every candidate is expected to be a successful production fit."
+    },
+    {
+      "id": "hinge_rotating_bore_diametral_clearance_mm",
+      "value": [
+        0.2,
+        0.4
+      ],
+      "unit": "mm",
+      "status": "proposed",
+      "note": "DIAMETRAL difference between the minimum inscribed rotating bore and maximum shaft diameter; radial clearance is half this amount. Fixed retention zones are assessed separately."
+    },
+    {
+      "id": "hinge_axis_alignment_tol_mm",
+      "value": 0.05,
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Maximum departure of bore centerlines from their declared common axis, assessed with the geometry error budget."
+    },
+    {
+      "id": "hinge_knuckle_axial_gap_mm",
+      "value": [
+        0.3,
+        0.5
+      ],
+      "unit": "mm",
+      "status": "proposed",
+      "note": "Candidate free gaps between neighboring rotating/fixed knuckle end faces; verify through the full rotation."
+    },
+    {
+      "id": "hinge_group_count",
+      "value": 2,
+      "unit": "groups",
+      "status": "proposed",
+      "note": "Candidate pair of short rear hinge groups. Axle segment count and cut lengths must follow the actual chosen layout and be listed in the BOM."
+    },
+    {
+      "id": "hinge_axle_retention_method",
+      "value": null,
+      "unit": "design choice",
+      "status": "needs_measurement_or_decision",
+      "note": "An explicit glue-free method is required to prevent axial drift. Friction-only retention must be labeled as such and tested physically; no geometric positive-capture claim without a blocking feature."
+    },
+    {
+      "id": "hinge_open_angle_deg",
+      "value": 110,
+      "unit": "degrees",
+      "status": "proposed",
+      "note": "Initial rear-opening candidate; check opening sweep, stopping/support position and sorting access."
+    }
+  ],
+  "deterministic_checks": [
+    {
+      "id": "C01",
+      "title": "Evidence belongs to this build",
+      "method": "Hash the actual source files, configuration, reference specification, exported part files and print layouts. Record pinned CAD/mesher/slicer versions, command arguments, units and transforms. Resolve all dependent artifact hashes before running a downstream check. Use explicit pass/fail/not_run/blocked statuses; preserve raw logs.",
+      "pass": "A report can pass only with matching inputs and completed measurements. A stale hash, missing artifact, parse failure, unresolved required threshold or unexecuted check cannot pass.",
+      "parameters": [
+        "source_backend_and_versions"
+      ],
+      "limit": "This is provenance and result integrity, not proof of fit.",
+      "covers": [
+        "R23",
+        "R24"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C02",
+      "title": "Valid meshes and complete parts",
+      "method": "Inspect the actual exported solids/triangles for closure, orientation, zero-area faces, self-intersections and disconnected fragments. Inventory one complete scoop per day, fixed body pieces, cover and any explicitly approved extras. Check each scoop has its own floor and sidewalls. Classify filament axle segments as nonprinted assembly items: they appear in the assembled BOM and collision model but do not require production STL components or a print bed.",
+      "pass": "Every production part is a valid solid with the expected declared connected-component count. Exactly N complete scoop objects exist for N days; no loose labels, fused scoops or undeclared hardware. The preferred simple seven-day printed BOM is body + 7 scoops + lid, with cut-filament axle segment(s) declared separately; extra parts are not silently ignored.",
+      "parameters": [],
+      "limit": "A single connected component alone does not prove a scoop is removable or that a surface has the selected shape.",
+      "covers": [
+        "R06",
+        "R19"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C03",
+      "title": "The same scoop is used everywhere",
+      "method": "Export production scoop parts first. Use those exact geometry artifacts with rigid transforms in seated, withdrawn, exploded, bag-gauge and print-layout scenes. Inverse-transform scene instances and compare surfaces to production geometry. Check the shared unlabeled scoop body against each day's export; a permitted label difference is confined to a declared dry grip region.",
+      "pass": "Production exports, assembly instances, trials and rendered scenes agree within the geometry error budget. No separate bowl approximation exists in a header/assembly scene. Masks cannot exclude the mouth, basin, guide junction or moving walls.",
+      "parameters": [
+        "geometry_distance_tol_mm"
+      ],
+      "limit": "An image hash pins a discussion reference; it cannot validate geometric similarity to an AI image. Numeric shape criteria need approval first.",
+      "covers": [
+        "R06",
+        "R07",
+        "R11",
+        "R23",
+        "R24"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C04",
+      "title": "Continuous working area and plain outer walls",
+      "method": "Probe/section the exported body over the approved working rectangle. Verify solid floor below it, planarity and no obstacles above it. Inspect side-wall sections and defined sweep-clearance regions for an additional trench or inner fence. Repeat across any assembled deck seams.",
+      "pass": "The minimum rectangle is uninterrupted, supported, level within tolerance and sweepable to the front entry band. Both side walls have the intended simple floor-to-wall blend; no decorative right gutter or unexplained side recess is present.",
+      "parameters": [
+        "working_rectangle_mm",
+        "working_floor_flatness_tol_mm"
+      ],
+      "limit": "Numerical surface checks do not establish as-printed warpage or cleanability.",
+      "covers": [
+        "R02",
+        "R16"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C05",
+      "title": "Recess height and inter-day guidance",
+      "method": "Set the main working plane to z=0. Extract longitudinal sections for each guide and transverse sections across every neighboring pair. Measure guide-floor height, seated mouth height, the inter-day shoulder saddle, shoulder width and guide-band extent on actual geometry.",
+      "pass": "Every guide and seated mouth is below the main plane by its approved amount. Adjacent paths have the approved positive rounded barrier and substantial land; no lateral low shortcut bypasses the shoulder. The guides do not extend into the reserved rear work rectangle. Measure the shoulder's minimum actual land width against its approved minimum.",
+      "parameters": [
+        "guide_recess_depth_min_mm",
+        "scoop_mouth_drop_min_mm",
+        "lateral_shoulder_rise_min_mm",
+        "working_rectangle_mm",
+        "entry_shoulder_width_min_mm"
+      ],
+      "limit": "A geometric lateral barrier is not proof against accidental real-pill entry or cross-dispensing.",
+      "covers": [
+        "R04",
+        "R05"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C06",
+      "title": "Compact taper and left/right symmetry",
+      "method": "Measure actual plan-view widths and the terminal taper region of each scoop, excluding the grip. Compare the scoop with its mirrored geometry using a bidirectional surface-distance or validated solid-difference calculation. Check nose length, width ratio and absence of a neck or separate tongue. Measure maximum interior holding depth and usable-length/body-width ratio so a deep or overlong bowl cannot pass on taper alone.",
+      "pass": "Approved taper and compactness bounds hold. Maximum mirror mismatch is within tolerance. Any label exception is limited to the grip and cannot hide asymmetric bowl or mouth surfaces. Maximum holding depth and compact length bounds must also hold; unresolved depth is blocked.",
+      "parameters": [
+        "mouth_to_body_width_ratio",
+        "max_nose_length_fraction",
+        "symmetry_max_deviation_mm",
+        "holding_depth_max_mm",
+        "usable_length_to_body_width_ratio"
+      ],
+      "limit": "These are proposed numerical translations of the chosen shape; approval is needed before they become an acceptance oracle.",
+      "covers": [
+        "R07",
+        "R08",
+        "R20"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C07",
+      "title": "Continuous contours and the tray-to-scoop handoff",
+      "method": "Measure the exported centerline and off-center longitudinal profiles, plus transverse floor-to-wall sections. Evaluate local radii, tangent changes, gaps and height mismatch at the transfer edge. Use analytic/BRep surface queries when available. For mesh-only data, use a documented fitted-profile method and error/resolution bound instead of treating adjacent triangle normals as exact curvature.",
+      "pass": "No bowl-to-tongue step, internal corner or abrupt separate shelf exceeds the approved continuity limits. Interior blends meet the radius/angle criteria. At every handoff section the gap and uphill mismatch are within limits, and fixed and moving solids stay distinct.",
+      "parameters": [
+        "internal_radius_min_mm",
+        "tangent_join_max_angle_deg",
+        "handoff_gap_max_mm",
+        "handoff_upstep_max_mm",
+        "mesh_chord_tolerance_mm"
+      ],
+      "limit": "Mesh-only results must be labeled approximate. Undersampling or unknown approximation error produces blocked/indeterminate, not an exact G1-continuity claim.",
+      "covers": [
+        "R04",
+        "R08",
+        "R15"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C08",
+      "title": "Nose enters a measured bag-opening gauge",
+      "method": "Build an independent conservative rigid gauge from actual opened-bag measurements, including zipper lips and required insertion depth. Sweep the real scoop nose through the approach and insertion path, testing full exterior geometry and margins. Keep the grip outside the gauge.",
+      "pass": "The complete prescribed insertion sweep clears the gauge. Only the intended short mouth needs to enter. No hook, guide rail, shoulder or edge obstructs the path.",
+      "parameters": [
+        "bag_entry_gauge",
+        "external_edge_radius_min_mm"
+      ],
+      "limit": "A rigid gauge is a geometric proxy, not a simulation of flexible bag film, snagging, friction or one-handed ease.",
+      "covers": [
+        "R10",
+        "R15",
+        "R20"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C09",
+      "title": "Pill probes, holding pocket and capacity",
+      "method": "Use independently measured pill probes and an approved daily assortment. Check a collision-free geometric loading/pouring path for representative orientations. Measure the lowest available escape saddle from the scoop's holding area using the probe's configuration space. Verify at least one explicit collision-free placement witness for the full daily assortment below the allowed fill region.",
+      "pass": "The approved pill probes have a feasible geometric route, the escape rise meets its criterion, and the full assortment has a valid contained placement. Capacity is not passed from empty volume or a few decorative capsules alone.",
+      "parameters": [
+        "pill_probes",
+        "daily_assortment",
+        "scoop_escape_rise_min_mm"
+      ],
+      "limit": "Geometric feasibility/packing is not a gravity, rolling, friction or dynamic withdrawal simulation. Sticky supplements, powder and real dispensing require physical trials.",
+      "covers": [
+        "R09",
+        "R10"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C10",
+      "title": "Each whole scoop can actually withdraw",
+      "method": "For every day, hold the other scoops seated and the cover in its intended open state. Compute collision/clearance over the entire forward insertion/removal sweep of the actual exported scoop. Prefer a swept solid/Minkowski-segment test for straight motion, or continuous collision detection. If adaptive pose sampling is used, require a conservative distance/motion bound between samples. Check fully extracted separation and reversibility.",
+      "pass": "All N scoops withdraw independently without intersecting fixed guides, body, lid or neighbors, and reach a fully detached pose with their complete floors and walls. Intended supporting contacts are named and localized; there is no blanket collision exception for a dock. No unbounded finite set of poses can establish a continuous pass.",
+      "parameters": [
+        "running_clearance_per_side_mm",
+        "geometry_distance_tol_mm",
+        "cover_mechanism"
+      ],
+      "limit": "This proves idealized geometric motion only. Printed sliding force, flex, retention and wear remain physical tests.",
+      "covers": [
+        "R06",
+        "R14"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C11",
+      "title": "Cover fit, opening and visibility",
+      "method": "Use the selected cover mechanism's actual geometry. Sweep its full opening/removal path, check closed seating against loaded fill envelopes, and check clearance for forward scoop removal with the cover open. Project viewing regions/lines of sight over all days. Inventory any lid retention/hinge pieces. Include the actual filament axle segment(s), common hinge axis and knuckle geometry in every opening pose; use C19 for shaft/bore insertion and retention geometry.",
+      "pass": "The cover seats, covers all daily contents and clears the working and removal zones when open. No collision occurs through its declared motion. Viewing geometry is unobstructed and extra hinge parts are declared. The lid rotates about the filament axis without axle/knuckle interference, and its intended open position is supported without requiring a hand on the lid.",
+      "parameters": [
+        "cover_mechanism",
+        "daily_assortment",
+        "closed_body_limits_mm",
+        "hinge_open_angle_deg"
+      ],
+      "limit": "No CAD ray/visibility check proves printed PLA transparency, airtightness or suitability for a particular supplement.",
+      "covers": [
+        "R11",
+        "R12",
+        "R14",
+        "R25"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C12",
+      "title": "The fixed platform is supported and captured",
+      "method": "Check the body's actual connected structure and support/contact regions. If the deck is separate, test upward/tilt escape paths and identify material overlaps that mechanically block unintended movement; verify the complete installation path and capture sequence. Model rigid support stability under declared loading assumptions.",
+      "pass": "The working floor cannot freely lift or pivot out in the nominal assembled geometry. Every separate fixed joint has a named physical capture and an installation path, without glue/metal hardware. A friction-only claim is not geometric capture.",
+      "parameters": [
+        "daily_assortment"
+      ],
+      "limit": "Digital capture/contact does not establish holding force, stiffness, real flex or resistance to printed warpage.",
+      "covers": [
+        "R03",
+        "R14"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C13",
+      "title": "Sturdy sections and eased edges",
+      "method": "Measure local wall/floor thickness and load-bearing root sections from exported geometry, including slot corners, guide shoulders, nose edges, cover joints and any spout interface. Inspect all approved joint roots and slender projections, not just selected favorable slices. Compare to edge/radius limits and report worst locations.",
+      "pass": "Approved regional minima are met; there are no disconnected whiskers, fragile fins or unapproved thin/long snap arms. Thickness exceptions, such as a transparent viewing panel, must be localized and explicitly approved rather than exempting a whole part.",
+      "parameters": [
+        "structural_wall_min_mm",
+        "scoop_floor_min_mm",
+        "retention_root_min_mm",
+        "external_edge_radius_min_mm"
+      ],
+      "limit": "Thickness/radius alone do not establish strength, layer adhesion, fatigue, creep or acceptable assembly force.",
+      "covers": [
+        "R05",
+        "R13",
+        "R14",
+        "R15",
+        "R25"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C14",
+      "title": "Print bounds, layouts and job budget",
+      "method": "Measure each oriented part and each complete arranged job, including brims/supports and start/edge exclusions from its pinned slicer configuration. Check spatial separation, material assignment, exact quantities and the declared total production-job count. Measure closed body, open-cover and withdrawal envelopes separately. Inventory cut-filament axle segment(s) separately from printed pieces: record their count and derived cut lengths without assigning them an extra print plate.",
+      "pass": "All jobs fit 250 × 210 × 210 mm at 100% scale, preserve required spacing and contain the correct parts. The seven-day job budget and closed-body limits meet the approved values. A bounding box for one STL is not enough to pass a packed bed with brim.",
+      "parameters": [
+        "printer_volume_mm",
+        "print_spacing_min_mm",
+        "production_jobs_target",
+        "closed_body_limits_mm"
+      ],
+      "limit": "The historical tray/stand part bounds do not certify the complete old or new assembly envelope.",
+      "covers": [
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R23"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C15",
+      "title": "Slicing and practical print orientation",
+      "method": "Slice every production/trial job with pinned profiles and inspect layer footprints, unsupported starts, thin-wall omissions, islands and support locations. Compare layer support/reach with the approved bridge/overhang policy. Record warnings explicitly and require accessible removal if any supports are allowed.",
+      "pass": "No omitted functional walls or floating features. Mating and pill-contact regions are support-free under the approved policy, or an explicitly approved accessible cleanup procedure is validated physically. Unknown/new warnings fail review; benign exceptions have names and reasons.",
+      "parameters": [
+        "source_backend_and_versions"
+      ],
+      "limit": "An overhang angle or successful slicer exit code alone does not prove reliable printing. Transparent-lid settings need separate sample tests.",
+      "covers": [
+        "R13",
+        "R17",
+        "R18",
+        "R19",
+        "R25"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C16",
+      "title": "Parameter and boundary cases",
+      "method": "Freeze expected behavior for 1, 2 and 7 days, alternate approved bag-entry sizes and relevant pill profiles. Add 14/30-day batch/module cases after the strategy is selected. Check zero/negative/fractional day counts, impossible clearances and oversized shapes are rejected with clear errors. Rerun applicable geometry and layout checks for each case.",
+      "pass": "Every declared supported case meets the same applicable checks. An oversized request becomes a defined printable module plan or a named error, never silent scaling/truncation or a passing out-of-bed part. Conditional skips state their trigger.",
+      "parameters": [
+        "module_strategy",
+        "bag_entry_gauge",
+        "pill_probes"
+      ],
+      "limit": "Successful default exports alone do not establish parametric behavior. Larger counts need a frozen expected outcome before implementation.",
+      "covers": [
+        "R01",
+        "R02",
+        "R18",
+        "R20",
+        "R21",
+        "R24"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C17",
+      "title": "Corner return, only after its scope is resolved",
+      "method": "If enabled, check a floor-level entry, approximately 45° exterior direction, smooth tapered pouring shape, rounded outlet, flush wall joins and collision-free jar access. If separate, verify its capture/installation with C12/C13. If disabled by an explicit requirement revision, verify no unwanted gutter/stub remains.",
+      "pass": "Scope is explicitly resolved. Enabled geometry meets approved entry/angle/edge/interface criteria and has no uphill curb; disabled geometry has no leftover channel. An unresolved decision is blocked, not silently not-applicable.",
+      "parameters": [
+        "jar_return_enabled",
+        "external_edge_radius_min_mm",
+        "handoff_upstep_max_mm"
+      ],
+      "limit": "Jar mouth fit, full transfer and actual holding strength require a physical trial; the old attachment design is not automatically reused.",
+      "covers": [
+        "R15",
+        "R22"
+      ],
+      "status": "not_applicable",
+      "reason": "R22 explicitly omitted by user on 2026-10-25."
+    },
+    {
+      "id": "C18",
+      "title": "Inspection views come from the actual CAD",
+      "method": "Render actual production exports in fixed documented poses: all seated, one half withdrawn, one fully removed with empty dock, standalone scoop, top view, longitudinal/transverse sections, print orientation and bag-gauge insertion. Bind every scene to the same artifact manifest and part transforms as C03. Show clear seams between fixed and moving solids. Include an end-on hinge-axis view and a section through the rotating bore, axle and any axial retainer.",
+      "pass": "Views depict the same geometry that passes the checks and will be exported. No AI substitution or separate assembly approximation is used as verification. Visual inspection confirms the intended part boundaries and chosen shape before a full print.",
+      "parameters": [
+        "source_backend_and_versions"
+      ],
+      "limit": "Deterministic scene provenance is automated; whether a view communicates the design clearly still needs human review.",
+      "covers": [
+        "R07",
+        "R11",
+        "R16",
+        "R21",
+        "R23",
+        "R24"
+      ],
+      "status": "defined_not_implemented"
+    },
+    {
+      "id": "C19",
+      "title": "Filament hinge axle, aligned bores and insertion",
+      "method": "Inspect actual hinge bore sections, not only a nominal diameter parameter. Construct the maximum-diameter straight filament envelope from the measured shaft range. Measure common-axis alignment, minimum inscribed clearance along every rotating bore, knuckle axial gaps, surrounding root thickness and the accessible full axle-insertion path. Include every declared axle segment and its derived cut length. For noncircular/self-supporting printed holes, use the inscribed round-shaft clearance. Check the selected axial retention geometry separately from free rotation. Any intentional fixed-side interference zone must be localized and quantified, with physical fit/force left to P07; it cannot be hidden in a blanket collision exception.",
+      "pass": "Bore alignment, rotating diametral clearance and end-face gaps meet the approved limits; the shaft can follow its intended insertion path through all free-clearance sections; C11 verifies full lid rotation and C13 verifies substantial roots. A declared end-retention method and complete axle inventory are required. If retention is friction-only, report that classification and require P07 rather than claiming positive geometric capture. Missing shaft measurements or an unresolved retention method block acceptance, even if the CAD contains a hole.",
+      "parameters": [
+        "filament_axle_diameter_range_mm",
+        "hinge_rotating_bore_diametral_clearance_mm",
+        "hinge_axis_alignment_tol_mm",
+        "hinge_knuckle_axial_gap_mm",
+        "hinge_group_count",
+        "hinge_axle_retention_method",
+        "hinge_open_angle_deg",
+        "geometry_distance_tol_mm"
+      ],
+      "limit": "Ideal straight-shaft geometry does not establish real filament straightness, printed hole size, friction, wear, opening force or resistance to axle migration. Test the actual printed orientations/materials with P07.",
+      "status": "defined_not_implemented",
+      "covers": [
+        "R12",
+        "R13",
+        "R14",
+        "R19",
+        "R24",
+        "R25"
+      ]
+    }
+  ],
+  "physical_tests": [
+    {
+      "id": "P01",
+      "title": "Selective sorting and level retention",
+      "procedure": "Print a representative two- or three-day entry/deck segment using the actual surfaces and the adjacent shoulder geometry. With actual supplements, sweep into a chosen day, inspect for unintended entries/crossing, and withdraw its loaded scoop approximately level.",
+      "acceptance": "Proposed pilot: 10 selected-day sweeps per representative shape and 10 loaded withdrawals with zero unintended day transfers or escaped pills. Record pill types, quantities, handling and the observed failure mode; counts/conditions need approval.",
+      "covers": [
+        "R01",
+        "R02",
+        "R04",
+        "R05",
+        "R08",
+        "R09",
+        "R11",
+        "R23",
+        "R24"
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "P02",
+      "title": "Actual bag insertion and transfer",
+      "procedure": "Print one complete chosen scoop, try real EZY DOSE bags, insert only its short nose past the zipper and pour the intended daily assortment.",
+      "acceptance": "Proposed pilot: 10 insert/pour/remove cycles without film snagging, tearing, pills escaping outside the bag or excessive repositioning. Record time and any pills needing manual help.",
+      "covers": [
+        "R01",
+        "R07",
+        "R08",
+        "R10",
+        "R15",
+        "R23",
+        "R24"
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "P03",
+      "title": "Platform stability, docking and everyday removal",
+      "procedure": "Print a representative dock plus its complete scoop; test seated support, forward removal, reinsertion and platform lift under normal handling. Test any separate fixed capture in its actual material/orientation.",
+      "acceptance": "No deck lift, unintended joint release, cracked/whitened roots or scoop binding. Useful sliding/holding force must be agreed and measured; a digital contact or audible click is not a physical pass.",
+      "covers": [
+        "R03",
+        "R06",
+        "R09",
+        "R13",
+        "R14",
+        "R23",
+        "R24"
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "P04",
+      "title": "Lid clarity and closure",
+      "procedure": "Use the saved transparent-PLA coupon sequence with SUNLU PLA, then a representative cover/hinge trial. Inspect real daily contents at the intended lid-to-pill distance and room lighting.",
+      "acceptance": "Contents remain useful to inspect; the lid seats and stays clear during sorting without contact with the loaded contents. No optical, air-seal or storage-performance claims are inferred from CAD.",
+      "covers": [
+        "R11",
+        "R12",
+        "R17",
+        "R24"
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "P05",
+      "title": "Print, assembly, durability and cleaning",
+      "procedure": "Use the actual PLA/PETG orientations and settings; assemble without glue/metal hardware, exercise the joints, remove/resit scoops, and inspect fillets, seams and contacts for trapped fragments.",
+      "acceptance": "No fragile features breaking during ordinary assembly/use, inaccessible supports or persistent pill/fragment traps. Cycle counts, loads and cleaning procedure are recorded and agreed before strength/durability claims.",
+      "covers": [
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R22",
+        "R24"
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "P06",
+      "title": "Excess return, if retained",
+      "procedure": "Test the chosen floor-level corner spout with the actual supplement jars and representative pills. Sweep extras from the continuous floor back into the jar; inspect attachment retention if separate.",
+      "acceptance": "No snagging at a floor curb, escaped pills or spout detachment. Resolve scope first; do not mark an unbuilt/untried spout as passing.",
+      "covers": [
+        "R22",
+        "R24"
+      ],
+      "status": "not_applicable",
+      "reason": "R22 explicitly omitted by user on 2026-10-25."
+    },
+    {
+      "id": "P07",
+      "title": "Filament hinge fit and axle retention",
+      "procedure": "Print a small body/lid hinge coupon derived from the actual hinge geometry in the intended black-PLA and clear-PLA production orientations. Try the proposed bore-size series with a straight cut segment of the intended filament. Record measured shaft diameter, insertion behavior, rotating clearance, end gaps, chosen retention, cut length and any postprocessing. Exercise the complete intended opening arc and open stop/support.",
+      "acceptance": "Select a freely rotating fit that inserts without damaging the knuckles and retains its axle without glue/metal hardware. Proposed pilot: 50 opening/closing cycles without binding, cracking, excessive wobble, lid disengagement or the axle walking out. Record actual cycle count and drift. Pilot success is not a lifetime durability claim.",
+      "status": "not_run",
+      "covers": [
+        "R12",
+        "R13",
+        "R14",
+        "R24",
+        "R25"
+      ]
+    }
+  ],
+  "historical_evidence": {
+    "repository": "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/repository",
+    "tag": "printed-v20-baseline",
+    "commit": "c256ff79f31bb944295556cf3a284b0fbecc8f47",
+    "geometry_source": "validation/meshes.json",
+    "user_print_feedback": "docs/first-print-feedback.md",
+    "lesson": "Old idealized geometric checks did not establish useful physical retention; the user reported glue was required."
+  },
+  "shape_references": {
+    "preferred_standalone_scoop": "../reference/concept-b-gently-tapered-scoop.png",
+    "underlying_continuous_contour": "../reference/concept-b-compact-continuous-scoop.png",
+    "user_metal_reference": "../reference/user-reference-metal-ingredient-scoop.png",
+    "assembly_boards": "Context only; their fused/deep-bowl depictions do not override the selected scoop."
+  },
+  "reporting_policy": {
+    "statuses": [
+      "pass",
+      "fail",
+      "not_run",
+      "blocked"
+    ],
+    "missing_data": "blocked",
+    "stale_artifact": "fail",
+    "not_applicable": "Only with a resolved condition, explicit reason and requirement reference; never a substitute for an undecided feature.",
+    "release_rule": "No 'ready to print/use' claim from this review package. Future geometric acceptance requires resolved applicable thresholds and completed checks. Physical behavior remains unverified until the relevant trials pass.",
+    "threshold_approval": "A proposed value is not an approved acceptance limit even when numeric. Before claiming acceptance, freeze applicable limits in an approved revision. Historical part bounds remain references; they do not become new assembly limits automatically."
+  },
+  "review_history": [
+    {
+      "date": "2026-10-25",
+      "event": "User found the overall requirements reasonable and selected a filament piece as the hinge axle through printed holes.",
+      "scope": "Overall design direction and filament-axle mechanism accepted. Unmeasured pill/bag dimensions and untested fit/retention remain explicit; no physical or geometry validation claimed."
+    },
+    {
+      "date": "2026-10-25",
+      "event": "User authorized design implementation; supplied seven-pill assortment (2 large/3 medium/2 small, largest 25x10 mm), and explicitly omitted the corner spout.",
+      "scope": "P1 fit geometry and deterministic engineering checks; physical validation remains pending."
+    },
+    {
+      "date": "2026-10-25",
+      "event": "User requested complete enclosure around the seated scoops, rather than a cover above an open front.",
+      "scope": "P2 front apron, lapped sides and rear hinge backing; enclosure sections/coverage and motion/slicing checks. Printing clearances and physical testing remain explicit."
+    },
+    {
+      "date": "2026-10-25",
+      "event": "User requested a longer, more secure hinge because the existing hinge appeared underbuilt.",
+      "scope": "P3 longer fixed/moving barrels, larger barrel diameter and tangent lid-root blends; same filament-axle concept and print-job count. Geometry checks do not establish physical strength."
+    }
+  ],
+  "implementation": "../README.md"
+}

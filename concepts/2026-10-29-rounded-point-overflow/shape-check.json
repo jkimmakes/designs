@@ -1,0 +1,29 @@
+{
+  "status": "Shape study only; retention, fit, capsule flow and slicing not validated.",
+  "parameters_mm": {
+    "length": 62.0,
+    "width": 39.2,
+    "wall": 2.4,
+    "floor": 2.4,
+    "nominal_depth": 13.0,
+    "taper_start": 27.0,
+    "tip_outer_width": 6.0,
+    "tip_plan_radius": 3.0,
+    "tip_side_depth": 0.0
+  },
+  "bowl_watertight": true,
+  "bowl_connected_components": 1,
+  "bowl_bounds_mm": [
+    [
+      -8.939921633775679e-16,
+      134.4,
+      3.4
+    ],
+    [
+      62.0,
+      173.6,
+      19.702610221031417
+    ]
+  ],
+  "source_p8_drawer_sha256": "c633ff0da3841245237fa1580ea16e69a14a857a9f9a93c49deebe9076159359"
+}

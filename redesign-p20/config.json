@@ -1,0 +1,40 @@
+{
+  "prototype": "P20 continuous flat dividers and flush overflow well wall",
+  "status": "CAD review only; no slicing or printing requested",
+  "days": 7,
+  "pitch_mm": 33.5,
+  "first_center_mm": 21.5,
+  "body_width_mm": 244.0,
+  "side_wall_mm": 6.1,
+  "base_top_mm": 6.0,
+  "retention_preserve_until_y_mm": 40.0,
+  "retention_preserve_below_z_mm": 18.0,
+  "scoop_length_mm": 88.0,
+  "scoop_side_clearance_mm": 0.3,
+  "handoff_seam_mm": 0.3,
+  "guide_end_y_mm": 114.0,
+  "guide_end_z_mm": 25.0,
+  "maximum_surface_grid_mm": 0.35,
+  "overflow_seat_z_mm": 3.4,
+  "overflow_center_y_mm": 154.0,
+  "overflow_wall_top_mm": 35.0,
+  "overflow_seam_each_side_mm": 0.25,
+  "material_body": "PLA",
+  "material_moving_parts": "PETG",
+  "brim_mm": 0,
+  "fixed_edge_blend_width_mm": 0.45,
+  "flat_dividers": {
+    "top_z_mm": 25.0,
+    "width_mm": 6.0,
+    "edge_bevel_mm": 0,
+    "root_bottom_z_mm": 7.0
+  },
+  "divider_transition": {
+    "start_y_mm": 66.0,
+    "bank_blend_mm": 6.0
+  },
+  "overflow_pocket": {
+    "horizontal_clearance_mm": 0.3,
+    "end_clearance_mm": 0.25
+  }
+}

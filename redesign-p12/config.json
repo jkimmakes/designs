@@ -1,0 +1,29 @@
+{
+  "prototype": "P12 framed catch window and relaxed PETG spring",
+  "daily": {"width": 29.6, "length": 88, "seat_z": 6.3, "clearance": 0.3, "center": 122, "retention_offset_u": 0, "bump_projection": 1.5},
+  "overflow": {"width": 39.2, "length": 62, "seat_z": 3.4, "clearance": 0.4, "center_y": 154, "retention_offset_u": -4, "bump_projection": 1.6},
+  "retention": {
+    "root_start_u": 5.5, "root_end_u": 9.5, "free_start_u": 12, "free_end_u": 35.2,
+    "leaf_root_thickness": 2.0, "leaf_tip_thickness": 1.5, "leaf_height": 6,
+    "root_corner_radius": 1.0, "tip_corner_radius": 0.45,
+    "relief_depth": 3.5, "relief_top": 8.5, "relief_end_u": 37,
+    "relief_corner_radius": 0.55,
+    "bump_front_u": 27, "bump_crest_start_u": 30, "bump_crest_end_u": 32,
+    "bump_rear_u": 34.8, "bump_projection": 1.5, "bump_corner_radius": 0.3,
+    "load_station_u": 31,
+    "pocket_u0": 26, "pocket_u1": 36, "pocket_depth": 1.5,
+    "closed_gap_target": 0.2, "sliding_gap_target": 0.1,
+    "stop_u0": 1.2, "stop_u1": 7, "stop_projection": 0.68,
+    "stop_root_depth": 3.6, "stop_height": 6, "stop_corner_radius": 0.25
+  },
+  "receiver": {
+    "window_bottom_z": -0.2, "window_shoulder_z": 6.4,
+    "interior_window_depth": 3.4,
+    "daily_sample_length": 48, "daily_sample_half_width": 18.4,
+    "overflow_sample_length": 38, "overflow_sample_half_width": 26,
+    "overflow_sample_global_top_z": 19,
+    "overflow_brace_width": 4, "overflow_brace_height": 3
+  },
+  "materials": {"receiver_print_now": "PLA", "moving_parts_later": "PETG"},
+  "print": {"brim_mm": 0, "skirts": 0, "raft_layers": 0, "supports": false}
+}

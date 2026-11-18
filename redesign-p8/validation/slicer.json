@@ -1,0 +1,260 @@
+{
+  "source_sha256": {
+    "slice_jobs.py": "36584b2830dea1ae68e53f8bd3a349c4f94626c023eca0cc04abda8c8e240aff",
+    "support_preview.py": "eba36f5f721fc39648e667e2518b8c5fd65aa95ecc8ca06cbce720ec4c9be991",
+    "layouts.json": "6bfc55a5658757dfb21f481270351510c2b90b0b528e622c0cfb776b2d2715a8",
+    "validation/prusaslicer-organic-diagnostic.json": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd"
+  },
+  "scope": "Slicing audit only. No job is uploaded or started; generated G-code is discarded.",
+  "jobs": [
+    {
+      "file": "fit-prints/01_tip_catch_and_rail_cradle_BLACK_PLA.3mf",
+      "model_sha256": "544f1b8e7985dd36cff382f4c6e7e36d0922bbcf055e0560a8ef8151bdb9b6fb",
+      "profile_sha256": "75f0bc77ed4dd253c7ed97a4f5b0f371696b94598df9f405a7df50d14a40907a",
+      "profile": "print-settings/MK3S_BLACK_PLA_DRAWER_BAY_SUPPORTS_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "noncritical_cache_diagnostics": {
+        "category": "noncritical placeable-area cache recomputation",
+        "count": 140,
+        "source_review": "validation/prusaslicer-organic-diagnostic.json",
+        "source_review_sha256": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd",
+        "messages": [
+          "Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+          "Error: Not precalculated Placeable areas requested, radius 0, layer 0, critical: 0"
+        ]
+      },
+      "slicer_returncode": 0,
+      "estimated_time": "6h 6m 30s",
+      "material_g": "54.43",
+      "brim_mm": "0",
+      "supports": "1",
+      "layer_height": "0.2",
+      "gcode_discarded": true,
+      "targeted_supports": {
+        "roof_support_coverage": {
+          "deck": {
+            "underside_z_mm": 20.9,
+            "grid_points": 260,
+            "maximum_xy_distance_to_support_path_mm": 0.24560212306704193,
+            "support_path_z_range_mm": [
+              20.2,
+              20.8
+            ]
+          },
+          "tip_catch_step": {
+            "underside_z_mm": 7.95,
+            "grid_points": 36,
+            "maximum_xy_distance_to_support_path_mm": 0.2242847840053691,
+            "support_path_z_range_mm": [
+              7.2,
+              7.8
+            ]
+          },
+          "tip_recess": {
+            "underside_z_mm": 9.1,
+            "grid_points": 36,
+            "maximum_xy_distance_to_support_path_mm": 0.15343404344718348,
+            "support_path_z_range_mm": [
+              8.4,
+              9.0
+            ]
+          },
+          "exit_lip": {
+            "underside_z_mm": 20.6,
+            "grid_points": 65,
+            "maximum_xy_distance_to_support_path_mm": 0.23147709194976143,
+            "support_path_z_range_mm": [
+              20.0,
+              20.4
+            ]
+          }
+        },
+        "bed_roots_in_open_cradle": true,
+        "preview": "validation/01_tip_catch_and_rail_cradle_BLACK_PLA_support_paths.png",
+        "preview_sha256": "0b3c7bc7ec7682ddbee0ff6419437f79371c994e948bcdefbc18d9e246b9d295",
+        "support_preview_source_sha256": "eba36f5f721fc39648e667e2518b8c5fd65aa95ecc8ca06cbce720ec4c9be991",
+        "limitations": "Toolpaths confirm support placement and access geometry; printed finish and removal forces are untested.",
+        "extrusion_bounds_mm": [
+          [
+            2.603,
+            9.435,
+            0.2
+          ],
+          [
+            67.77,
+            48.563,
+            21.4
+          ]
+        ],
+        "only_in_targeted_regions": [
+          "open_cradle"
+        ],
+        "organic_branch_envelope": "25 degree maximum branch angle plus 3 mm tip/anchor allowance; all paths must fit bed",
+        "type": "Bed-grown organic supports with two interface layers, 0.2 mm top/bottom separation and 0.5 mm XY clearance.",
+        "scope": "Actual extruding XY toolpaths; retractions are excluded. Physical removal and surface finish remain untested."
+      },
+      "support_style": "organic",
+      "global_support_from_buildplate_only": "1",
+      "object_settings": {}
+    },
+    {
+      "file": "fit-prints/02_hinge_CLEAR_PLA.3mf",
+      "model_sha256": "d94e5c9a1cf1133e4c3c403ace3e617e41d7f9d699acb04cf47fe742c746701e",
+      "profile_sha256": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd",
+      "profile": "print-settings/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "noncritical_cache_diagnostics": {
+        "category": "noncritical placeable-area cache recomputation",
+        "count": 0,
+        "source_review": "validation/prusaslicer-organic-diagnostic.json",
+        "source_review_sha256": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd",
+        "messages": []
+      },
+      "slicer_returncode": 0,
+      "estimated_time": "2h 8m 37s",
+      "material_g": "19.85",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.3",
+      "gcode_discarded": true
+    },
+    {
+      "file": "production-preview/01_body_BLACK_PLA.3mf",
+      "model_sha256": "640df3b067f0c7656c98ab6a49f3eef78151a6af3887bd50299ef1166a3656fe",
+      "profile_sha256": "75f0bc77ed4dd253c7ed97a4f5b0f371696b94598df9f405a7df50d14a40907a",
+      "profile": "print-settings/MK3S_BLACK_PLA_DRAWER_BAY_SUPPORTS_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "noncritical_cache_diagnostics": {
+        "category": "noncritical placeable-area cache recomputation",
+        "count": 62,
+        "source_review": "validation/prusaslicer-organic-diagnostic.json",
+        "source_review_sha256": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd",
+        "messages": [
+          "Had to calculate Placeable Areas at radius 0 and layer 0, but precalculate was called. Performance may suffer!",
+          "Error: Not precalculated Placeable areas requested, radius 0, layer 0, critical: 0"
+        ]
+      },
+      "slicer_returncode": 0,
+      "estimated_time": "1d 8h 42m 53s",
+      "material_g": "388.50",
+      "brim_mm": "0",
+      "supports": "1",
+      "layer_height": "0.2",
+      "gcode_discarded": true,
+      "targeted_supports": {
+        "roof_support_coverage": {
+          "deck": {
+            "underside_z_mm": 20.9,
+            "grid_points": 260,
+            "maximum_xy_distance_to_support_path_mm": 0.23200545652194388,
+            "support_path_z_range_mm": [
+              20.2,
+              20.8
+            ]
+          },
+          "tip_catch_step": {
+            "underside_z_mm": 7.95,
+            "grid_points": 36,
+            "maximum_xy_distance_to_support_path_mm": 0.18526197667087202,
+            "support_path_z_range_mm": [
+              7.2,
+              7.8
+            ]
+          },
+          "tip_recess": {
+            "underside_z_mm": 9.1,
+            "grid_points": 36,
+            "maximum_xy_distance_to_support_path_mm": 0.1665820843929786,
+            "support_path_z_range_mm": [
+              8.4,
+              9.0
+            ]
+          },
+          "exit_lip": {
+            "underside_z_mm": 20.6,
+            "grid_points": 65,
+            "maximum_xy_distance_to_support_path_mm": 0.24112341238461032,
+            "support_path_z_range_mm": [
+              20.0,
+              20.4
+            ]
+          }
+        },
+        "bed_roots_in_open_cradle": true,
+        "preview": "validation/01_body_BLACK_PLA_support_paths.png",
+        "preview_sha256": "c4506e6fcd108a5f6118128d2cead7b3d22ba1ff9b10bf723b33ed8ae9cf8684",
+        "support_preview_source_sha256": "eba36f5f721fc39648e667e2518b8c5fd65aa95ecc8ca06cbce720ec4c9be991",
+        "limitations": "Toolpaths confirm support placement and access geometry; printed finish and removal forces are untested.",
+        "extrusion_bounds_mm": [
+          [
+            11.607,
+            136.436,
+            0.2
+          ],
+          [
+            66.609,
+            175.569,
+            21.4
+          ]
+        ],
+        "only_in_targeted_regions": [
+          "open_cradle"
+        ],
+        "organic_branch_envelope": "25 degree maximum branch angle plus 3 mm tip/anchor allowance; all paths must fit bed",
+        "type": "Bed-grown organic supports with two interface layers, 0.2 mm top/bottom separation and 0.5 mm XY clearance.",
+        "scope": "Actual extruding XY toolpaths; retractions are excluded. Physical removal and surface finish remain untested."
+      },
+      "support_style": "organic",
+      "global_support_from_buildplate_only": "1",
+      "object_settings": {}
+    },
+    {
+      "file": "production-preview/02_seven_scoops_and_drawer_BLACK_PLA.3mf",
+      "model_sha256": "ea91fc584047f187fe3fec52de50c887c8c5246e8a7d8780b0a68992f2260282",
+      "profile_sha256": "f0a4cf5c371ab85492f924fb2a9bd678354c473dce8c663d96f3524392558cbb",
+      "profile": "print-settings/MK3S_BLACK_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "noncritical_cache_diagnostics": {
+        "category": "noncritical placeable-area cache recomputation",
+        "count": 0,
+        "source_review": "validation/prusaslicer-organic-diagnostic.json",
+        "source_review_sha256": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd",
+        "messages": []
+      },
+      "slicer_returncode": 0,
+      "estimated_time": "10h 49m 58s",
+      "material_g": "129.80",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.2",
+      "gcode_discarded": true
+    },
+    {
+      "file": "production-preview/03_lid_CLEAR_PLA.3mf",
+      "model_sha256": "32f828b3da5084f58c42e5ededd20df3ee8e3023b623e23b6a2d8adb04a62540",
+      "profile_sha256": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd",
+      "profile": "print-settings/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "noncritical_cache_diagnostics": {
+        "category": "noncritical placeable-area cache recomputation",
+        "count": 0,
+        "source_review": "validation/prusaslicer-organic-diagnostic.json",
+        "source_review_sha256": "0263087cea5a29bbdb4deddb2f74b9e3c59a1390a094b38270b65b28e3875afd",
+        "messages": []
+      },
+      "slicer_returncode": 0,
+      "estimated_time": "11h 45m 22s",
+      "material_g": "123.28",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.3",
+      "gcode_discarded": true
+    }
+  ],
+  "all_pass": true
+}

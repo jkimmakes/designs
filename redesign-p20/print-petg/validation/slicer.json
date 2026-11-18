@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "material": "PETG",
+  "object_count": 8,
+  "objects": [
+    "day_01_FULL_PETG id:0 copy 0",
+    "day_02_FULL_PETG id:1 copy 0",
+    "day_03_FULL_PETG id:2 copy 0",
+    "day_04_FULL_PETG id:3 copy 0",
+    "day_05_FULL_PETG id:4 copy 0",
+    "day_06_FULL_PETG id:5 copy 0",
+    "day_07_FULL_PETG id:6 copy 0",
+    "overflow_FULL_PETG id:7 copy 0"
+  ],
+  "estimated_time": "11h 39m 22s",
+  "filament_g": "145.46",
+  "extrusion_bounds_mm": [
+    [
+      10.227,
+      10.225,
+      0.2
+    ],
+    [
+      226.775,
+      193.775,
+      31.6
+    ]
+  ],
+  "max_flow_mm3_s": 8.085320632534367,
+  "startup_purge_segments": 2,
+  "perimeters": 4,
+  "nozzle_c": 240,
+  "bed_first_later_c": [
+    85,
+    90
+  ],
+  "brim_mm": 0,
+  "skirts": 0,
+  "raft_layers": 0,
+  "supports": false,
+  "gcode": "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/print-petg/slice-review/P20_7_SCOOPS_AND_OVERFLOW_PETG_NO_BRIM_MK3S.gcode",
+  "gcode_sha256": "32d2c8cf36141fed32a5ad953112353afeafaba00b427fd5c799564606c61f23",
+  "project_sha256": "1add94b78053330a4f673edce323ebe19ac6759de00326bfae9b2cc79cd4a8a3",
+  "input_model_sha256": "31204e9c8609e46943d5427130ab5140aaca86d2a2c3c8c605ec7d680e98ddf8",
+  "profile_sha256": "4b3a7a1d841f570fba8eee8b5d5d3d7b9b145185d5b7b0ab59bc750a3b0ea3d8",
+  "embedded_project_config_verified_by_slicing_without_external_profile": true
+}

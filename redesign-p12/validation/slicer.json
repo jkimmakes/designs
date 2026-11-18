@@ -1,0 +1,93 @@
+{
+  "status": "pass",
+  "scope": "Local slice audit only. Physical readiness, authorization, and printer status are recorded in the print-job preflight.",
+  "vendor_profile_sha256": "a6155d92471d3b0ae11bed051bb04a4c1157fd6b05fef22416eafd12bce9c839",
+  "resolved_filament_settings": {
+    "cooling": "1",
+    "compatible_printers": "",
+    "compatible_printers_condition": "nozzle_diameter[0]!=0.8 and printer_notes!~/.*PG.*/ and printer_notes!~/.*MINIIS.*/ and printer_model!=\"MK3.5\" and ! (printer_notes=~/.*PRINTER_VENDOR_PRUSA3D.*/ and printer_notes=~/.*PRINTER_MODEL_MK(2.5|3).*/ and single_extruder_multi_material)",
+    "end_filament_gcode": "\"; Filament-specific end gcode\"",
+    "extrusion_multiplier": "1",
+    "filament_loading_speed": "28",
+    "filament_loading_speed_start": "3",
+    "filament_unloading_speed": "90",
+    "filament_unloading_speed_start": "100",
+    "filament_toolchange_delay": "0",
+    "filament_cooling_moves": "4",
+    "filament_cooling_initial_speed": "2.2",
+    "filament_cooling_final_speed": "3.4",
+    "filament_load_time": "0",
+    "filament_unload_time": "0",
+    "filament_ramming_parameters": "\"120 100 6.6 6.8 7.2 7.6 7.9 8.2 8.7 9.4 9.9 10.0| 0.05 6.6 0.45 6.8 0.95 7.8 1.45 8.3 1.95 9.7 2.45 10 2.95 7.6 3.45 7.6 3.95 7.6 4.45 7.6 4.95 7.6\"",
+    "filament_minimal_purge_on_wipe_tower": "15",
+    "filament_cost": "25.4",
+    "filament_density": "1.24",
+    "filament_diameter": "1.75",
+    "filament_notes": "\"\"",
+    "filament_settings_id": "\"\"",
+    "filament_soluble": "0",
+    "min_print_speed": "15",
+    "slowdown_below_layer_time": "12",
+    "start_filament_gcode": "\"{if printer_notes!~/.*(MK3.5|MINIIS).*/}\\nM900 K{if printer_notes=~/.*PRINTER_MODEL_MINI.*/ and nozzle_diameter[0]==0.6}0.12{elsif printer_notes=~/.*PRINTER_MODEL_MINI.*/ and nozzle_diameter[0]==0.8}0.06{elsif printer_notes=~/.*PRINTER_MODEL_MINI.*/}0.2{elsif nozzle_diameter[0]==0.8}0.01{elsif nozzle_diameter[0]==0.6}0.04{else}0.05{endif} ; Filament gcode LA 1.5\\n{if printer_notes=~/.*PRINTER_MODEL_MINI.*/};{elsif printer_notes=~/.*PRINTER_HAS_BOWDEN.*/}M900 K200{elsif nozzle_diameter[0]==0.6}M900 K18{elsif nozzle_diameter[0]==0.8};{else}M900 K30{endif} ; Filament gcode LA 1.0\\n{endif}\\n\\n{if printer_notes=~/.*MINIIS.*/}\\nM572 S{if nozzle_diameter[0]==0.6}0.17{elsif nozzle_diameter[0]==0.8}0.12{elsif nozzle_diameter[0]==0.4}0.27{elsif nozzle_diameter[0]==0.25}0.85{else}0{endif}\\n{endif}\\n\\n{if printer_notes=~/.*MK3.5.*/}\\nM572 S{if nozzle_diameter[0]==0.4}0.035{elsif nozzle_diameter[0]==0.5}0.025{elsif nozzle_diameter[0]==0.6}0.02{elsif nozzle_diameter[0]==0.8}0.014{elsif nozzle_diameter[0]==0.25}0.12{elsif nozzle_diameter[0]==0.3}0.08{else}0{endif} ; Filament gcode\\n{endif}\"",
+    "bed_temperature": "60",
+    "bridge_fan_speed": "100",
+    "disable_fan_first_layers": "1",
+    "full_fan_speed_layer": "4",
+    "fan_always_on": "1",
+    "fan_below_layer_time": "100",
+    "filament_colour": "#FF8000",
+    "filament_max_volumetric_speed": "15",
+    "filament_type": "PLA",
+    "first_layer_bed_temperature": "60",
+    "first_layer_temperature": "215",
+    "max_fan_speed": "100",
+    "min_fan_speed": "100",
+    "temperature": "210",
+    "filament_vendor": "Generic"
+  },
+  "profile_sha256": "60f925ad10028a35e872edf4d2f11a112406595c182816f093e5aa8caa5781a4",
+  "embedded_project_config_verified_by_slicing_without_external_profile": true,
+  "jobs": [
+    {
+      "estimated_time": "1h 55m 0s",
+      "filament_g": "22.35",
+      "extrusion_bounds_mm": [
+        [
+          8.225,
+          8.225,
+          0.2
+        ],
+        [
+          102.775,
+          59.775,
+          22.2
+        ]
+      ],
+      "startup_purge_segments": 2,
+      "max_flow_mm3_s": 9.483556910713704,
+      "objects": [
+        "daily_receiver_PLA id:0 copy 0",
+        "overflow_receiver_PLA id:1 copy 0"
+      ],
+      "material": "PLA",
+      "brim_mm": 0,
+      "supports": false,
+      "perimeters": 4,
+      "temperature_first_later_c": [
+        215,
+        210
+      ],
+      "bed_first_later_c": [
+        60,
+        60
+      ],
+      "file": "slice-review/01_P12_RECEIVERS_ONLY_PLA_NO_BRIM_MK3S.3mf",
+      "gcode": "slice-review/01_P12_RECEIVERS_ONLY_PLA_NO_BRIM_MK3S.gcode",
+      "input_model_sha256": "9f477a9846c331603aa4d4bb3a887d292531f1d2fc9ec4e3dd3afbe27ee8a99c",
+      "project_sha256": "2129033bc4684587b579d5839539b934aafc2694a1f8018799d377ef861df2ca",
+      "gcode_sha256": "da22412c344ae98b65b9e876e6b553e54d3048bf6093adf102ad565b2dc3ce81",
+      "status": "pass"
+    }
+  ],
+  "source_sha256": "caad4d15843dd6635c8fe4f279beb52ce6e26c601966075c50ecb562e105b859"
+}

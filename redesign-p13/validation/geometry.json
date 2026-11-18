@@ -1,0 +1,156 @@
+{
+  "status": "pass",
+  "printed": false,
+  "scope": "Nominal fit, unchanged latch geometry, prescribed motion and print orientation. Physical wiggle and pull force remain untested.",
+  "receiver_changed": false,
+  "checks": {
+    "daily": {
+      "old_total_vertical_translation_mm": 0.6713775873184205,
+      "new_total_vertical_translation_mm": 0.17000639438629148,
+      "rear_guide_gap_per_side_mm": 0.1500001907348647,
+      "old_rear_running_gap_per_side_mm": 0.3,
+      "retention_spring_and_bump_unchanged": true,
+      "full_body_and_lid_overlap_mm3": 0,
+      "near_seat_path": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.08000000298023223,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 0.06,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "withdrawal_paths": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 67,
+          "certified_intervals": 34,
+          "elapsed_s": 1.22,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            36
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.06363979912466942,
+          "distance_evaluations": 547,
+          "certified_intervals": 274,
+          "elapsed_s": 12.34,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            36,
+            38
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.18000001192092896,
+          "distance_evaluations": 31,
+          "certified_intervals": 16,
+          "elapsed_s": 0.64,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            38,
+            43
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.18000001192092896,
+          "distance_evaluations": 11,
+          "certified_intervals": 6,
+          "elapsed_s": 0.2,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "downward_faces_steeper_than_45_degrees_above_first_layer": 0
+    },
+    "overflow": {
+      "old_total_vertical_translation_mm": 0.7713741123676301,
+      "new_total_vertical_translation_mm": 0.1700046598911285,
+      "rear_guide_gap_per_side_mm": 0.14999961853027344,
+      "old_rear_running_gap_per_side_mm": 0.4,
+      "retention_spring_and_bump_unchanged": true,
+      "full_body_and_lid_overlap_mm3": 0,
+      "near_seat_path": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.08000000298023223,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 0.19,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "withdrawal_paths": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 67,
+          "certified_intervals": 34,
+          "elapsed_s": 4.26,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            36
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.06363961180551207,
+          "distance_evaluations": 495,
+          "certified_intervals": 248,
+          "elapsed_s": 25.71,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            36,
+            38
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.2800000059604644,
+          "distance_evaluations": 31,
+          "certified_intervals": 16,
+          "elapsed_s": 0.73,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            38,
+            43
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.2800000059604644,
+          "distance_evaluations": 11,
+          "certified_intervals": 6,
+          "elapsed_s": 0.24,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "downward_faces_steeper_than_45_degrees_above_first_layer": 0
+    }
+  },
+  "source_sha256": {
+    "config.json": "aaecd7996c688b8c9a314db6ce8c138d2dcb046c435aa72b32871261407abbd1",
+    "build.py": "ab6cec634c29d956237a662aeb573c0c46d52bc212174af5f5d9b6c030304163",
+    "check_geometry.py": "0a01675f746ea330dd6d595860bc45f4b9233ae2d4da403501cc568d794f3b8f",
+    "manifest.json": "5f22088c4060d7181a5572ef5a637f17a368d9aad7a49c4eac9e66e4de0684d2"
+  }
+}
