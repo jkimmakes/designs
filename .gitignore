@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.gcode
+*.bgcode
+*.gcode.tmp
+*.bak
+*~
+/miter-saw-vac-adapter/full-print/
+/miter-saw-vac-adapter/ready/
