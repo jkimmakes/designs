@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-03",
+  "status": "reviewed",
+  "views": [
+    {
+      "file": "assembly.png",
+      "sha256": "2f5374a69826f8eb3b0c83efe012ce97de2ffc24cfc30a16763e9e8175247c2e"
+    },
+    {
+      "file": "ramp_dividers.png",
+      "sha256": "50eda802f54352c8285de71066ed47509edcba5325eee9e4bb637407abefc49c"
+    },
+    {
+      "file": "ramp_dividers_reverse.png",
+      "sha256": "1e9bbdd41cfd4e51bf507a8303f80bde617f82d48883dd3971a797c4640781f5"
+    }
+  ],
+  "observations": [
+    "Six raised separators are confined to the down ramps.",
+    "Rounded sides and blended ends grow from the fixed body.",
+    "Removable scoop shapes are preserved."
+  ],
+  "geometry_status": "pass",
+  "ramp_checks_status": "pass",
+  "new_print_started": false,
+  "exports_sha256": {
+    "overflow_surround_FULL_HEIGHT_REVIEW.stl": "065ca7376b59b58d753b17598f2f7da39d5f9cb170b87d231cd0c249af8f59a9",
+    "daily_seated_REVIEW.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "overflow_seated_REVIEW.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b",
+    "daily_scoop_PETG_REVIEW.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "overflow_drawer_PETG_REVIEW.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "body_PLA_REVIEW.stl": "63df9a444f47a2e92050ee8586902b11f5c7a6a6604cc7b5b400cfd40ff763f3"
+  }
+}

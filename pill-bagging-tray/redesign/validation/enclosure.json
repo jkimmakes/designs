@@ -1,0 +1,74 @@
+{
+  "prototype": "scoop-organizer-p3-reinforced-hinge",
+  "status": "pass",
+  "scope": "Closed exterior sampled coverage and independent exported sections; no airtight, liquid-tight or fine-fragment seal claim.",
+  "face_coverage": {
+    "front": {
+      "samples": 3160,
+      "uncovered": 0,
+      "exterior_band_mm": [
+        -10,
+        -0.01
+      ]
+    },
+    "left": {
+      "samples": 1961,
+      "uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        5.6
+      ]
+    },
+    "right": {
+      "samples": 1961,
+      "uncovered": 0,
+      "exterior_band_mm": [
+        238.4,
+        244.1
+      ]
+    },
+    "rear": {
+      "samples": 2923,
+      "uncovered": 0,
+      "exterior_band_mm": [
+        158.5,
+        174
+      ]
+    },
+    "roof": {
+      "samples": 2460,
+      "uncovered": 0,
+      "exterior_band_mm": [
+        32.699999999999996,
+        34.1
+      ]
+    },
+    "base": {
+      "samples": 2460,
+      "uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        3.1
+      ]
+    }
+  },
+  "negative_original_cover_uncovered_front_samples": 3097,
+  "measurements_mm": {
+    "front_apron_t": 2.400001,
+    "side_neck_t": 2.400001,
+    "side_running_gap": 0.34999899999999995,
+    "side_overlap": 2.6500020000000006,
+    "rear_wall_to_roof_gap": 0.39999699999999905
+  },
+  "closed_lid_blocks_all_seven_scoops": true,
+  "opened_lid_clears_all_seven_continuous_withdrawal_paths": true,
+  "physical_fit": "UNTESTED",
+  "source_sha256": {
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "exports/body.stl": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+    "exports/lid.stl": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b",
+    "exports/scoop_unlabelled.stl": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+    "reference/p1-open-cover/body.stl": "d779310dd6f52c94a2d7a73f25d87921f50a4d99d7da8305bf4f562522f28912",
+    "reference/p1-open-cover/lid.stl": "14fc4a2a6e42dcc894f4d70dca72a90fb3e1fd69ea32614ffa796f4fed90e6b4"
+  }
+}

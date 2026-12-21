@@ -1,0 +1,75 @@
+{
+  "status": "pass",
+  "physical_testing": "NOT RUN",
+  "checks": {
+    "scope_and_preserved_parts": {
+      "daily_meshes_bitwise_unchanged": true,
+      "body_envelope_unchanged": true,
+      "changes_outside_dividers_and_overflow_upper_pocket_mm3": 2.3316498383691094e-06
+    },
+    "continuous_flat_dividers": {
+      "divider_count": 6,
+      "flat_top_max_residual_mm": 0.0,
+      "transition_joint_max_step_mm": 0.0007570000000001187,
+      "previous_joint_step_mm": 13.704989,
+      "connector_centerlines_monotone_without_valley": true,
+      "start_y_mm": 66.0
+    },
+    "pill_path": {
+      "central_handoff_max_change_mm": 0.0,
+      "largest_outward_bank_drop_mm": 0,
+      "clear_lane_width_mm": 27.5
+    },
+    "overflow_wall_full_width": {
+      "wall_samples": 1050,
+      "maximum_inside_profile_residual_mm": 0.005399999999999849,
+      "maximum_exterior_face_residual_mm": 1.000000000139778e-06,
+      "previous_maximum_inner_protrusion_mm": 4.1871540000000005,
+      "unchanged_bowl_and_opposed_springs_below_global_z_mm": 17.4,
+      "lower_geometry_difference_mm3": 3.5789048633658354e-09
+    },
+    "assembly_and_withdrawal": {
+      "daily_seated_overlap_mm3": [
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17
+      ],
+      "overflow_seated_overlap_mm3": 1.6086260220706365e-08,
+      "lid_overlap_mm3": 0.0,
+      "daily_continuous_outward_sweep": [
+        {
+          "center_mm": 21.5,
+          "overlap_mm3": 0.0,
+          "minimum_gap_mm": 0.15926868492749996
+        },
+        {
+          "center_mm": 122.0,
+          "overlap_mm3": 0.0,
+          "minimum_gap_mm": 0.1592642886618057
+        },
+        {
+          "center_mm": 222.5,
+          "overlap_mm3": 0.0,
+          "minimum_gap_mm": 0.15926413064389502
+        }
+      ],
+      "overflow_added_upper_wall_outside_sweep_mm3": 8.268705063878918e-06,
+      "overflow_continuous_upper_wall_sweep_overlap_mm3": 0.0,
+      "overflow_lower_receiver_difference_mm3": 0.0,
+      "overflow_lower_receiver_and_spring_geometry_unchanged": true
+    }
+  },
+  "limitations": [
+    "CAD review only. Printed fit, spring force and pill flow are untested.",
+    "Sliding seams remain necessary for removable parts. No slicing or print job was created."
+  ],
+  "source_sha256": {
+    "build.py": "f07ccd6d792769e4f4cc6067ccfc7d4ee8ea59d421a76d642a69f8a1f2387358",
+    "config.json": "381971e38628c995b8670ab7aea08814dea5e0bb0043376c3528b62ad3ad37e9",
+    "check_geometry.py": "53c8437300f82479b26d3851dd1ce1b46b33ec726e85bb449e332c87b09fc1ff"
+  }
+}

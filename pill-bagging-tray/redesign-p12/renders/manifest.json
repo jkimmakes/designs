@@ -1,0 +1,18 @@
+[
+  {
+    "file": "plate.png",
+    "sha256": "5f3d151e35ce5c4cdbdebcb24f70adabeb6b92906c74af950e1b4aa97d6a7ed8"
+  },
+  {
+    "file": "window.png",
+    "sha256": "bd21d7ca04e950a00047efe803acd36b7e4c4343731b9622f54b13090daa56a9"
+  },
+  {
+    "file": "daily.png",
+    "sha256": "5cde4912f190ac74c692e7aa954f469a4d4407bb8672c6155c1c9b63e0a1e601"
+  },
+  {
+    "file": "overflow.png",
+    "sha256": "da06c946a7d656b5f5190506b82921eef137a667c2ba372a0b4f84522e67f9e3"
+  }
+]

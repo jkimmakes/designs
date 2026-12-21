@@ -1,0 +1,46 @@
+{
+  "prototype": "P11 integral PETG retention test",
+  "material": "PETG",
+  "states": {
+    "daily": {
+      "closed_preload_displacement_mm": 0.25317848199139,
+      "sliding_displacement_mm": 0.7705661169703046,
+      "free_bump_projection_mm": 0.95,
+      "nominal_free_engagement_mm": 0.6499999999999999
+    },
+    "overflow": {
+      "closed_preload_displacement_mm": 0.14768744782831278,
+      "sliding_displacement_mm": 0.6648239765476537,
+      "free_bump_projection_mm": 0.95,
+      "nominal_free_engagement_mm": 0.5499999999999999
+    }
+  },
+  "receiver_changes": false,
+  "source_sha256": {
+    "config.json": "484d4c7fd02bd7a0db60b816fc6b888d0de26c6dc9805663cfb47e22c04301d4",
+    "build.py": "23d992274fbb2c0c4eb38aec889ac489fee60fdff3dbdb66e962c066a27df654"
+  },
+  "inputs_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/build.py": "bd35582a00f0da9b5525f56f5934ff9c2f5e6ce8a82860f680a8841496fe9e0c",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/config.json": "1824f5fb58531659030f04268afc8912ed593ebc33a820e25137f3bc83f21ae6",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/exports/body.stl": "d551b50735386f322ad54556b7d8e841789f789c2fff6e1065142203d85718b3",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/exports/daily_receiver.stl": "9e991349058588a1bff5dcfc31e6da4ef7b2a4d94c4f78afab3b4aff7a25f4e5",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/exports/overflow_receiver.stl": "015e61358989281e56d6e1121ae89b6c45f4ce7858268704792f5553e7782c8b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_04.stl": "3b81f75c8dde75146311f15e64bc33f76d7f3cd901b25a6ada0a5d442727254b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/lid.stl": "eaec13b555910412e0e17474995a044b839e0a7813cd36bc6459867ba76a2284",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p10/exports/overflow_bowl.stl": "1c7663152ee699c921d3c35822b885088c057af77702f234f24cfa21eefad42f",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p10/exports/closure.stl": "0e57b47cb453652d1dd72dc7658f289e84954675e5fed4c677c60c3d9103a775"
+  },
+  "exports_sha256": {
+    "overflow_rigid.stl": "1db6806ab505a3fd5da96d5bbc8358e6d2a3c3498b7ff557c40017127989ffa5",
+    "daily_rigid.stl": "1bddb61fbbbae2f17896eb1f6d35a680144f4721a1e8cda5dc1617dff986b7e9",
+    "daily_spring_inspection.stl": "59ea53b75f9a39d487b15abb56243e551654af3feeb8c627da8b250e05b3d61e",
+    "daily_retention_slider_PETG.stl": "5546cd5fa1ff1cbf9a1bc9098ac304635f6b63d66faedb1cb592404e2d2f6c73",
+    "overflow_retention_slider_PETG.stl": "ee85c0a34b7e60ad2ad70c30c6006aba61a42bc742f0e06865c31dbf31ae3d9f",
+    "overflow_spring_inspection.stl": "9ef13cd5881cd9e12be36b3ae71ec4b5b7bc8f60ef76c4520f7529552d498c35",
+    "overflow_drawer_PETG.stl": "05c2898333cdc78fc31e23cf0321a7f002170ca9bc78d55068a9108461164a98",
+    "daily_scoop_PETG.stl": "a4bd4743b4e50dadfea16c4b0ea147e7acc199fe1f4d9c5661d2e8c320f31561",
+    "overflow_closed_pose_INSPECTION.stl": "081ef07361d1a9d62a6b5a818cd1f96051a88f73f9e60d2ee2bac7fcdd115bac",
+    "daily_closed_pose_INSPECTION.stl": "1da05768a6271095474ea6320558e6a1e224d0ba90029191d9f0c9793d6b2906"
+  }
+}

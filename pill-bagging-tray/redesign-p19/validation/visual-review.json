@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "reviewed_views": [
+    {
+      "file": "assembly.png",
+      "sha256": "31dde9fa3022cccbcff2254a3df9fdc4a9c8dc3f9706a20ae882b9a9b2e85faa"
+    },
+    {
+      "file": "ramp_dividers.png",
+      "sha256": "8e2a0b7b7901fc176694290c802d733e66e6ee98c6b87866efa3eb9936fe614d"
+    },
+    {
+      "file": "ramp_dividers_reverse.png",
+      "sha256": "eca704f1d6cf2aee02363691829668c5151c489c52b0797af3f409bb295653b9"
+    }
+  ],
+  "observations": [
+    "Divider shelves remain level with the sorting deck.",
+    "Ramp banks join the shelves smoothly without narrow side gutters.",
+    "Removable scoop shapes remain unchanged."
+  ],
+  "geometry_checks": "pass",
+  "physical_testing": "NOT RUN",
+  "print_started": false
+}

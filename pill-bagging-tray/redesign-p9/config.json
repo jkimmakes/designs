@@ -1,0 +1,58 @@
+{
+  "prototype": "P9 modular-fit-test",
+  "status": "Prototype interface pending printed fit; not frozen",
+  "p8_source": "../redesign-p8",
+  "daily": {
+    "width": 29.6,
+    "length": 88.0,
+    "seat_z": 6.3,
+    "clearance": 0.3,
+    "sample_day": 4
+  },
+  "overflow": {
+    "width": 39.2,
+    "length": 62.0,
+    "seat_z": 3.4,
+    "clearance": 0.4,
+    "center_y": 154.0,
+    "receiver_length": 38.0,
+    "retention_offset_u": -4.0
+  },
+  "retention": {
+    "root_u": 11.0,
+    "free_start_u": 15.0,
+    "free_end_u": 32.3,
+    "leaf_thickness": 1.4,
+    "leaf_height": 6.0,
+    "relief_depth": 2.2,
+    "relief_top": 6.8,
+    "bump_u0": 27.8,
+    "bump_u1": 31.8,
+    "bump_projection": 0.55,
+    "pocket_u0": 27.0,
+    "pocket_u1": 32.6,
+    "pocket_depth": 0.45,
+    "pocket_roof_start": 6.4,
+    "stop_u0": 3.2,
+    "stop_u1": 7.0,
+    "stop_projection": 0.6
+  },
+  "corner_pour": {
+    "central_floor_t": 2.4,
+    "nominal_depth": 13.0,
+    "low_rim_above_floor": 2.2,
+    "direction_degrees": 45.0,
+    "low_diagonal_start": 39.0,
+    "blend_start": 32.0,
+    "rear_cove_radius": 8.6
+  },
+  "print": {
+    "material": "PLA",
+    "nozzle_mm": 0.4,
+    "brim_mm": 0,
+    "skirt_loops": 0,
+    "raft_layers": 0,
+    "supports": "Organic, bed-only, overflow receiver roof only",
+    "purpose": "Dimensional and handling test; PETG retention force is not established by PLA samples"
+  }
+}

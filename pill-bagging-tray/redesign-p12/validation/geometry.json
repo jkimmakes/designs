@@ -1,0 +1,184 @@
+{
+  "status": "pass",
+  "scope": "Geometry and prescribed deflection only; pull force and PETG durability remain untested.",
+  "checks": {
+    "closed_connected_exports": {
+      "count": 11,
+      "PLA_print_contains_only_receivers": true
+    },
+    "daily_interface": {
+      "actual_engagement_mm": 1.1999992370605461,
+      "closed_preload_mm": 0,
+      "closed_spring_gap_mm": 0.20000000298023224,
+      "sliding_load_station_deflection_mm": 1.4047935790210069,
+      "free_leaf_gap_at_full_prescribed_bend_mm": 0.1669742614030838,
+      "remaining_pill_wall_gap_mm": 2.492412476423189,
+      "window_crown_mm": 4.5,
+      "full_frame_width_ahead_of_window_mm": 3.299987999999999,
+      "closed_body_and_lid_overlap_mm3": 0
+    },
+    "daily_sample_removal": {
+      "closed_stop_sweep_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "near_seat": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.20000000298023224,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 0.06,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "continuous_prescribed_path": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 67,
+          "certified_intervals": 34,
+          "elapsed_s": 1.12,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            36
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.07000019401311874,
+          "distance_evaluations": 481,
+          "certified_intervals": 241,
+          "elapsed_s": 8.82,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            36,
+            38
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.29999828338623047,
+          "distance_evaluations": 31,
+          "certified_intervals": 16,
+          "elapsed_s": 0.62,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            38,
+            43
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.29999828338623047,
+          "distance_evaluations": 11,
+          "certified_intervals": 6,
+          "elapsed_s": 0.16,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "qualification": "Imposed bending path, not a contact-force or strain solution."
+    },
+    "daily_support_free_orientation": {
+      "downward_faces_steeper_than_45_degrees_above_first_layer": 0
+    },
+    "overflow_interface": {
+      "actual_engagement_mm": 1.2000007629394518,
+      "closed_preload_mm": 0,
+      "closed_spring_gap_mm": 0.20000000298023224,
+      "sliding_load_station_deflection_mm": 1.404273885664907,
+      "free_leaf_gap_at_full_prescribed_bend_mm": 0.16765060275793076,
+      "remaining_pill_wall_gap_mm": 3.468753517926283,
+      "window_crown_mm": 4.199999999999999,
+      "full_frame_width_ahead_of_window_mm": 6.0,
+      "closed_body_and_lid_overlap_mm3": 0
+    },
+    "overflow_sample_removal": {
+      "closed_stop_sweep_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "near_seat": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.20000000298023224,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 0.19,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "continuous_prescribed_path": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 39,
+          "certified_intervals": 20,
+          "elapsed_s": 2.49,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            36
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.10000038146972656,
+          "distance_evaluations": 335,
+          "certified_intervals": 168,
+          "elapsed_s": 15.19,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            36,
+            38
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.39999961853027344,
+          "distance_evaluations": 15,
+          "certified_intervals": 8,
+          "elapsed_s": 0.37,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            38,
+            43
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.39999961853027344,
+          "distance_evaluations": 7,
+          "certified_intervals": 4,
+          "elapsed_s": 0.11,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "qualification": "Imposed bending path, not a contact-force or strain solution."
+    },
+    "overflow_support_free_orientation": {
+      "downward_faces_steeper_than_45_degrees_above_first_layer": 0
+    }
+  },
+  "source_sha256": {
+    "config.json": "2b8b877608e2358cc74a5577e5ad892d5b8a89ab976b617add6f9ad5b3122eb3",
+    "build.py": "3d1aba5f276ae415ea3321c0b692a5c2e33d737ecd2ccf757ea43b4a101e548b",
+    "prepare.py": "cf8caee6cd9206dca66436ad56e37b52401bc394295691408c1cbed8345a5454",
+    "check_geometry.py": "8e02f17d2ee1bec05868e58cf7e482c8ab51c92e020867246947cd3f534cba32",
+    "manifest.json": "d63686a22d674bb8727963f9fff1b9a3c34c59b01d1b746bafa66b534197c298",
+    "layouts.json": "46fc0d5f9550975d8845a3285a1054492826faca22a1cd7a0fce00d354c875a4"
+  }
+}

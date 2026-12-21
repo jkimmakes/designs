@@ -1,0 +1,36 @@
+[
+  {
+    "file": "fit-prints/02_P15_OVERFLOW_RECEIVER_ONLY_PLA_FOR_LATER_NO_BRIM.stl",
+    "model_3mf": "fit-prints/02_P15_OVERFLOW_RECEIVER_ONLY_PLA_FOR_LATER_NO_BRIM.3mf",
+    "model_3mf_sha256": "468157b00e971460731774950ca2c86b80f7e1a5ff04007f21983f6d73792096",
+    "components": 1,
+    "part_bounds": [
+      [
+        [
+          100.0,
+          75.0,
+          0.0
+        ],
+        [
+          138.0,
+          127.0,
+          19.000000476837158
+        ]
+      ]
+    ],
+    "sha256": "3bca15063776a2de3ba426f7ba28fcbea45adf70385aa53c63c8428ec8715ed4",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PLA",
+    "labels": [
+      "overflow_receiver_PLA_FOR_LATER"
+    ],
+    "source_sha256": {
+      "exports/overflow_receiver_PLA_FOR_LATER.stl": "5678362770c7a1e4186af8d871a03c364b2d2591de4b7c1d0954193ce9991462"
+    },
+    "scope": "One PLA object. PETG sample now; matching PLA receiver is a separate later print."
+  }
+]

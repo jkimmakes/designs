@@ -1,0 +1,209 @@
+{
+  "prototype": "scoop-organizer-p3-reinforced-hinge",
+  "artifact_consistency": "pass",
+  "release": "FIT PROTOTYPE ONLY; physical trials not run; broader acceptance incomplete",
+  "versions": {
+    "python": "3.12.14",
+    "OpenSCAD": "OpenSCAD version 2026.09.30",
+    "PrusaSlicer": "PrusaSlicer-2.9.6 based on Slic3r (with GUI support)",
+    "python_packages": {
+      "numpy": "2.5.4",
+      "trimesh": "5.2.0",
+      "manifold3d": "3.5.4",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "shapely": "2.2.0"
+    }
+  },
+  "all_generic_slice_jobs_without_warnings": true,
+  "closed_enclosure_check": "pass",
+  "actual_assembly_envelopes": {
+    "closed_all_seated": {
+      "bounds_mm": [
+        [
+          0.0,
+          -5.75,
+          0.0
+        ],
+        [
+          244.0,
+          173.5,
+          34.0
+        ]
+      ],
+      "width_depth_height_mm": [
+        244.0,
+        179.25,
+        34.0
+      ]
+    },
+    "lid_open_all_seated": {
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          244.0,
+          233.46648315009014,
+          199.98587270549993
+        ]
+      ],
+      "width_depth_height_mm": [
+        244.0,
+        233.46648315009014,
+        199.98587270549993
+      ]
+    },
+    "lid_open_one_scoop_withdrawn_72mm": {
+      "bounds_mm": [
+        [
+          0.0,
+          -72.0,
+          0.0
+        ],
+        [
+          244.0,
+          233.46648315009014,
+          199.98587270549993
+        ]
+      ],
+      "width_depth_height_mm": [
+        244.0,
+        305.46648315009014,
+        199.98587270549993
+      ]
+    }
+  },
+  "files": {
+    ".gitignore": "25058ede84c29b15cf582796371bd849b3c162535e64229f76ea642de60653b0",
+    "README.md": "d3c1ef9c4315e403e954d631d4ee73d6737ce4af1b37a368e33598a5e4e71f4c",
+    "capacity.scad": "aacc3a7234eea1bd4ac630924332651e13c4eed60a1758bbd58fe51ab49bf25b",
+    "check_capacity.py": "80670cabcd619f74f67ac5f293a0c074a84e0ee1e381b93d9ba6aa613f040c20",
+    "check_enclosure.py": "777345638a7dc908c4c33556edf4c59cf1b7fc339091b5ef99ab86c2b91a11d4",
+    "check_geometry.py": "e52b1d97dd9b5b0466b1cbf1375cca88148b8a1eaaff9e315ab13f6d5755974d",
+    "check_hinge.py": "eeb370231703acc838e2a2f54ac7720c5263283d9f2f742b99a289e6861da466",
+    "check_parameters.py": "cf9124de50882c5814497dd1379cf99d8b06edac900be72e5bfd3d6d800383ed",
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "design.py": "ebc703826a6eb3a4ad7cfb12e49ce10ce5191ed788412971981323df6e9da4c3",
+    "evidence.py": "30cb717a9b9adbd19ccb238fee6930e78a98879e2672973554994a337f79717c",
+    "exports/assembly.png": "0a25b86b8d41e8cfc7000adc6b18adf12e7b3b9524ee81ee2c6869b1851438b0",
+    "exports/axles.log": "8c7b5ebc0d005ff28a3b701bd926997f50d92e43ed7d8dfb497a3f474aaa8a86",
+    "exports/axles.stl": "55575ce8262fe4c94dd06e869b7805fdbd4d19086efd18c73cdafa037a35bd8f",
+    "exports/body.log": "ec6d16b3b7c656906a58f6a41ea2bc17d6d25f20c638d6f3b17b28d400c146c2",
+    "exports/body.stl": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+    "exports/day_01.log": "535a3f92cd8d6c7e9d9e7465f0f788ba440be015e681d3d2488d4a7a4f7d9608",
+    "exports/day_01.stl": "41e0763a0bf9e64f0e2d33022df6c669226ac8645e3a158908763c2d8029ea5e",
+    "exports/day_02.log": "e3d3df4f4f22b952e2d60d11b53c9c3ef39b14def4e8b8e86a216735f5c9146c",
+    "exports/day_02.stl": "c054b9040fde26b47c9841f85438749c5ad5b371a7238a45b8efb30b1c5aae7f",
+    "exports/day_03.log": "811685504144094131ead9978846e90e5ecb7785ab89e6105b328170a54b05c7",
+    "exports/day_03.stl": "03b9d0a70fad040fa8aed6400fbc73e4c15301fcec726496ba396c93000dd30e",
+    "exports/day_04.log": "b7a1ca00b6d113d3efd65ddc55bd0320ff2ae5cf39eece103647fc9c8450d565",
+    "exports/day_04.stl": "944eb81148a01645a78108310b6848c0b621379d37be344757c0c5484050baca",
+    "exports/day_05.log": "176f2eb8eed0151baf1d1187009d82ee519bbdaf9e66ba2621daa0c1cfd79b16",
+    "exports/day_05.stl": "accd5e1a39c47f116ba22ae3d04aa77c807c86422638a418b264e0afd61ef5b1",
+    "exports/day_06.log": "a3e564c75a61ca8e9ed04cac4050e3f4c80772ef3aec6d84cfc04508d9aeff2d",
+    "exports/day_06.stl": "80c0ea21360b9e773f9ab49cbe95ba1f8c3b3849bd1dbc69e6b2237ccf58d697",
+    "exports/day_07.log": "903d2a41e441956fbd147b19cb22042d2758f3c5cee1224e4352e8d2eebd97d9",
+    "exports/day_07.stl": "0e97d65db1327e92d929ef083dc65d195abdef547b1cd8fdddc8c33beebaeb47",
+    "exports/hinge_body.log": "4a67a13bf4e2f8d5f9269ebc82fee71182c01d6874383bce7928fb2aee6d47a0",
+    "exports/hinge_body.stl": "992dc1a7ce83c12ddc8dcdaf2ee7703dc7c727bdcdc79ed8408826f8447d8db5",
+    "exports/hinge_bores.log": "196a32918a3efc3b00569f5575e936641df76ec873caf771c784f17eed6cd9e8",
+    "exports/hinge_bores.stl": "6788cdccf526b98c195a251b9c7e3cf3259d5c805a34351b4b9218667ada1de2",
+    "exports/hinge_lid.log": "ae20d4cfa63d9b2788b8eaab6ac92796f863397a8f514bb2ae64e9e5ee0f7711",
+    "exports/hinge_lid.stl": "242030380baa7bfcc7c8835bd1e795134dfdbc423219c7299886004b19007fef",
+    "exports/hinge_lid_bores.log": "db399df00bc1a851354c2437d21fb1be7c8656e7ce03cdf3cf47b6942fe183c4",
+    "exports/hinge_lid_bores.stl": "461323ea9e4977d31af36922016cf32dd158089d4fa9d5ba75e38b08b865c24b",
+    "exports/lid.log": "629589199a21f5abe1623fcff84ea61641e628ae87e18b73e75d5a92dce8b265",
+    "exports/lid.stl": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b",
+    "exports/scoop.log": "3e0426f991dc2348bb1a19a8cc554bb0ce0f503492067be34b34c756a8f3d063",
+    "exports/scoop.stl": "03b9d0a70fad040fa8aed6400fbc73e4c15301fcec726496ba396c93000dd30e",
+    "exports/scoop_unlabelled.log": "3adce1092a5a84a2069364a98ed6f6a46927f26fb879a10fc2eb40d02037729a",
+    "exports/scoop_unlabelled.stl": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+    "exports/trial_body.log": "412d8b564702b45a530f3cddfdc8dcfd4508f897a09464e0e0f33511f021d0df",
+    "exports/trial_body.stl": "477e55c667337db4e52f1a81a04d24a13a46e4db5b129be1fe8029605cdf81bb",
+    "exports/trial_seated.log": "596085d8398f005be861837d6c80e9b8c768afcaf627c7be248aba70223f2e39",
+    "exports/trial_seated.stl": "991cb2bec2e5f7e64566f4ce441d2925e284b74c9d034073eaa3b2c93bcfdc3d",
+    "fit-prints/01_dock_scoops_hinges_BLACK_PLA.3mf": "ca7d679f216ed37d4574a1e50b0994ad55e724d4af54e0e14ad48c9524454636",
+    "fit-prints/01_dock_scoops_hinges_BLACK_PLA.stl": "fa246a49ddb6e2a3650a4cf07f24a0647fa9ba0406f256571f64c9fb06dec822",
+    "fit-prints/02_hinge_samples_CLEAR_PLA.3mf": "08a5faf3aedc56487c9a6bbf6f14ff9ffc6492d023a5cbd9739e3c3d66731322",
+    "fit-prints/02_hinge_samples_CLEAR_PLA.stl": "75d159cb370ab3e1de01fd2ed595833463a2a350d7fbca026e3af7034d62223e",
+    "inspection.scad": "6598bbfa4c1d5863203646cfc9365be453d6a2bb8e065e17e539ca016563ce63",
+    "layouts.json": "6a8b4609b43dbd5138dca88f883c1800dacc31af617753450b51024014308904",
+    "manifest.json": "3a1c284c34e3a87c57c435b1073e0de29495e3c7fd782aeecece79131ab1b838",
+    "organizer.scad": "66f1989558843c5d5845172671a5b7ecaaed7c0baf2571212be776cc85d2c22c",
+    "prepare.py": "510a290b9e1c66e65c226b11408a6527beb1f2dabdd9f8ae10d665f18025b063",
+    "production-preview/01_body_BLACK_PLA.3mf": "895e22ee247b898cd381c543e7aaa31a4449e95cebd7d197b6fc3d4ffeba1281",
+    "production-preview/01_body_BLACK_PLA.stl": "e6c5722d25802a35e54c5eccb89c3fbd1d16d56a369f87c7fcc9794669052aff",
+    "production-preview/02_seven_scoops_BLACK_PLA.3mf": "ba6ad98394bb8a348c8cf788bea1380be83721d34bb389863b8aa50affa702e5",
+    "production-preview/02_seven_scoops_BLACK_PLA.stl": "df9fe1c3b3a1429423df022839df2255e777fa6f58622e833da879683060edeb",
+    "production-preview/03_lid_CLEAR_PLA.3mf": "72c9cf0db01292e687e5e19e6672a01f48a4939da040ba339ca6bdbe32446af8",
+    "production-preview/03_lid_CLEAR_PLA.stl": "4dcc7a2b77f4a66256e5156e1462fe8b3078c5352227d639e5f342518b40778f",
+    "raw/capacity_0.stl": "cccdf227f756f8ea066b5506aca65f6a74a0c3693d9bedda88ea6e3a1263b4b9",
+    "raw/capacity_1.stl": "90b68824d95e724fc6fb94675e5cc5603a5bc8a0b177c75c6ce82e9bfbccfbff",
+    "raw/capacity_2.stl": "a265f9c3119bfacecfd561e679cc73c43316b94a2962aab5f01d6ac74a377d0d",
+    "raw/capacity_3.stl": "ceb5c114b3bf67afa079bc7adc1fbaa29810b44546312b077c15f5856e3e35f0",
+    "raw/capacity_4.stl": "373846c9626228b519407094917f0b3a8e49a566ca4c03d30feb3239bcb290b0",
+    "raw/capacity_5.stl": "0a1bda0e68af8935d1242d359243cfdd4f6c9ea289fb3716c3bd297a36f6517f",
+    "raw/capacity_6.stl": "00e67f21e4492b29d225da479034f95a7703d4cdf192ba6b69b62d72ad1b4fcb",
+    "raw/guides.stl": "2c602d6923d22917e64b3968e695e15d5b0b633b9f2802cab09178379406ac0b",
+    "raw/scoop.stl": "f0b9dcbef405ddda93373c2033e193fa3816b1da67ec032058329c10d886e4c2",
+    "reference/concept-b-compact-continuous-scoop.png": "c7fb32cc7fcf679cbea92f97ccabe6b6e5df72e81a551e1052c8b7f230c949a5",
+    "reference/concept-b-gently-tapered-scoop.png": "104b534d98f8392bb1f7e02b93cdd53f209ad1a12c865834fbc9cf28e78231ee",
+    "reference/p1-open-cover/body.stl": "d779310dd6f52c94a2d7a73f25d87921f50a4d99d7da8305bf4f562522f28912",
+    "reference/p1-open-cover/config.json": "8d7e4ed452d1bb9d0ddbcddbf2ee0bba072ee1e50dde2f83f356d6cf5aa221a0",
+    "reference/p1-open-cover/lid.stl": "14fc4a2a6e42dcc894f4d70dca72a90fb3e1fd69ea32614ffa796f4fed90e6b4",
+    "reference/p2-short-hinge/config.json": "2d82f61f7141f1d15714d5ac8ed9a21e825a33f450af0a52995c4afe32f4337e",
+    "reference/p2-short-hinge/hinge_body.stl": "b5524a397b738f2bca0f2ef1462d9a1bc8f80cb80ede419b7f5d6cd0bfeb2543",
+    "reference/p2-short-hinge/hinge_lid.stl": "eb643ad825330e2c74e8bb113af778560fb363309ee43011c53c1dd423a816ad",
+    "reference/transparent-pla-printing-notes.md": "2ebfa77f9087c13e183e2816fe706f4bc60172d8ae32800cfef4bd4fc44dd19e",
+    "reference/user-reference-metal-ingredient-scoop.png": "3e9a8e7ed8b1845bec18fe563e4dfbd993754a1a760ee4fe5bb93845bc27738c",
+    "render.py": "da8695aea5434854428ffadccef33e6c83a9a1150d7587218bc178a3363b0dc5",
+    "renders/assembly_closed.png": "cc811175cbbb6d2fffe3edd33e3e6267727691cf635d66bd62bf59c57e16fcde",
+    "renders/assembly_closed.png.log": "fa194194a3528b0dfec501124e465c76983e506bdc150941c034975853654782",
+    "renders/assembly_open.png": "d92f71e5c9de102b5ba84cc047ddbb5eb4ac51a2dc6cd40beb479d6ea47db843",
+    "renders/assembly_open.png.log": "d01660c1ab12272f0e7e0e8fb3750d9b69accfbec72cdd3b3cf64147ab607168",
+    "renders/black_fit_plate.png": "8e9cf6cdf4c9ef45c958197100e83590d863c6885ca22d779148097cf9ce412e",
+    "renders/black_fit_plate.png.log": "2f85d072d627c2cc533872ca8d48434d68bde357f63c3fc81de79782b174b629",
+    "renders/capacity.png": "264c8316cbd3c50279b2f60d87668463ce7ba3ad1dbf15e4e430d31c5d002071",
+    "renders/capacity.png.log": "658dc67a7035c6a7aa225e8ea41e9ca84fd07696f6fa071b887b389fad21ebc5",
+    "renders/clear_fit_plate.png": "a26544889ba1bbd7f5ce3607941a625af5ff54ddc29ec065e414ab220192b2f1",
+    "renders/clear_fit_plate.png.log": "7877e6f45961dca3cab11b2fa12635414d8147f0c5e571bad8ee3591d2cff14b",
+    "renders/enclosed_front.png": "b47a5e749c37d90205240b3c3f88eefaa71b9291f32f8467570f21a333cccf62",
+    "renders/enclosed_front.png.log": "bea962cabb40d7b1d45322e7c54c2a23d65fb11c32130eb6c067e46e296fc199",
+    "renders/enclosed_rear.png": "2529850da9ce52a6eb7d4a576eb2a256f4ee61aea98866e5f79bc5d564ec22d6",
+    "renders/enclosed_rear.png.log": "ac51ac922f5ab0b41454c01411989f3646a59f5108e4dd3935dc74da8e9dcdda",
+    "renders/enclosure_section.png": "c163425e59b8d37ee1bbea21fca1114bd4efe06cae4346bf3288b91088c91fb4",
+    "renders/enclosure_section.png.log": "ea6f651b258dee1633a7ea67704cb7fbee362cab90f64899f684a470d6455308",
+    "renders/hinge.png": "76fed8d7b9314d81ac6489821ccd99ed3213cc20125da98fcaad5409165c3a41",
+    "renders/hinge.png.log": "7ec7bc7956af99b56dfa774abf6a8ed05723046319e11327248821a80f5fea1a",
+    "renders/hinge_open.png": "31f9dce7fe3d4318e2d87144a87d8b99ffc16a47dd18242c3db8ee9fcf74f6a1",
+    "renders/hinge_open.png.log": "4e32c6f313cbff8e169cbe256949b53f64392ddc3e1ed5ecce1a8eb97af214a0",
+    "renders/loading_section.png": "3b6d4bd47807fe2f80405bccf709d859b9801d3520e0c5529decbd67a9ca19a7",
+    "renders/loading_section.png.log": "08de0d95e20d6a98177f9cf6cd747170dd5f148840310048c3e0ba52cb081ca0",
+    "renders/loading_trial.png": "4c9e3d184bcd50494c2b6c2f39f183743adf0b06c3f51487f5fc0653bdf504fa",
+    "renders/loading_trial.png.log": "f479a1e796e49832c793ff8c4dab0f4219302576595c5f0bfb79c16d36973efc",
+    "renders/manifest.json": "e7946a80f1d5d14a61798ccbc1e82856508d2b9d253f2b48558779c5deecc880",
+    "renders/rear_enclosure_section.png": "4c03022e2c1c478794a99f513d2d092183496ca07abea213293b5e9e3d6f72a1",
+    "renders/rear_enclosure_section.png.log": "7e04b62d24e440866e63c2f7e3bf2b2f040753eca8fa05795e75dc3a253a9f83",
+    "renders/scoop.png": "0b5d92c4d85088e9958993c2cdb18aec655dfa7f2ad88738c23489891c8409a6",
+    "renders/scoop.png.log": "5ada0bf78afb39a6447c4400103344c256bb169d5f00f41a529a17eb54deeeb7",
+    "requirements.txt": "292fb2193f5825d066be3917c201c01584f2d17a66f27369421aa060e3e92bd8",
+    "slice_jobs.py": "fa5f0b3cf12cf8a369da64ecec99e6b8e8975afbbe30f829d54a388195430548",
+    "spec/DETERMINISTIC_CHECKS.md": "311594c7d58e75337fcf4bb2e9c7dda07ddce34e4197425d05bf4e3accaffb67",
+    "spec/REQUIREMENTS.md": "59e6a662024ef32b73193c5e47a0807fb16b427b1b0052010dc922dd228a439f",
+    "spec/acceptance-contract.json": "a819a8c88625287aebb82d5ac8d2a3c3d7b7062ee2384257ed090d1c3c533674",
+    "validation/01_body_BLACK_PLA.slicer.log": "590686e56afb92e5ae8637e27528720ac7c88226fb7b6ec3b27fd465ca979b2f",
+    "validation/01_dock_scoops_hinges_BLACK_PLA.slicer.log": "e535148e698ed10560460e6338390b58acacdbc4d8226ab43aea138f2617ea98",
+    "validation/02_hinge_samples_CLEAR_PLA.slicer.log": "7cced549b4b86435d2fb7390f0e7bfc8d2116f511114a3a6eea1f6037a15edae",
+    "validation/02_seven_scoops_BLACK_PLA.slicer.log": "05a1a452d3a4ca447809afb38ef625e280517435fb234b91e90ae18796e24e13",
+    "validation/03_lid_CLEAR_PLA.slicer.log": "0797edf803ceb8e7a41dbd0de05964e6e5c9e0a1309cc0af721f279d79f89b70",
+    "validation/capacity.json": "50606a4bd1b132781b5fdee3e69e72cda8180d0fd859bb1e27adcb813f41a817",
+    "validation/enclosure.json": "009dc4bef697d5b1cff2582f8797a71dedbe72ade0e16dc91d9cea7c1f3e5775",
+    "validation/geometry.json": "86b44cf22a7d0d73ec1458956976bc8380e8e9d95d331944c51bc7432cb26567",
+    "validation/hinge.json": "18a27696e7247fae21298ee91ac97713fe16c1f45d8d972bd06a704bd41d09bf",
+    "validation/parameters.json": "f0af3877e997330023c39a19334c7368b25636e7ea358f747eeccce7dae79a70",
+    "validation/slicer.json": "7fe37dd9a05383c2c39b749049f0818ccc47235628e82eef31de6700c2d5becd"
+  }
+}

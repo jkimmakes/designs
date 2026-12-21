@@ -1,0 +1,194 @@
+{
+  "source_sha256": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c",
+  "physical_testing": "NOT PERFORMED",
+  "boolean_backend": "Manifold",
+  "empty_space_checks": {
+    "seven_clear_downward_flow_paths": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "tray_fits_stand_bevel": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "continuous_level_sorting_area": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "working_floor_solid_across_full_rectangle": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "return_entry_floor_intact": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "spout_fits_rim_recess": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "spout_entry_no_curb": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "lower_return_corner_wall_intact": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "clip_body_clear_funnels": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "vertical_clip_insertion_arm_clearance": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "clips_clear_stand": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "fore_aft_bags_clear_wall_panels": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "clips_and_sockets_clear_pill_paths": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "blind_key_sockets_retain_solid_flow_web": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "no_guides_project_into_bag_zone": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "neck_has_no_clip_slot_in_bag_zone": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "bag_film_insertion_sweep_clear": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "outer_wall_skin_continuous_through_collar": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "side_arch_hand_access": {
+      "pass": true,
+      "intersection_volume_mm3": 0
+    },
+    "divider_rack_clear_pockets_and_floor_grooves": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    },
+    "divider_deliberate_release_path_clear": {
+      "pass": true,
+      "intersection_volume_mm3": 0.0
+    }
+  },
+  "parameter_cases": {
+    "days_1": {
+      "tray": {
+        "pass": true,
+        "size_mm": [
+          40.0,
+          156.0,
+          42.0
+        ],
+        "export_backend": "Manifold"
+      },
+      "rigid_plate": {
+        "pass": true,
+        "size_mm": [
+          52.0,
+          168.0,
+          133.2
+        ],
+        "export_backend": "CGAL"
+      },
+      "inserts_plate": {
+        "pass": true,
+        "size_mm": [
+          230.0,
+          167.35,
+          55.046
+        ],
+        "export_backend": "CGAL"
+      }
+    },
+    "days_2_larger_bag": {
+      "tray": {
+        "pass": true,
+        "size_mm": [
+          72.0,
+          156.0,
+          42.0
+        ],
+        "export_backend": "Manifold"
+      },
+      "rigid_plate": {
+        "pass": true,
+        "size_mm": [
+          84.0,
+          168.0,
+          157.0
+        ],
+        "export_backend": "CGAL"
+      },
+      "inserts_plate": {
+        "pass": true,
+        "size_mm": [
+          230.0,
+          167.35,
+          55.046
+        ],
+        "export_backend": "Manifold"
+      }
+    }
+  },
+  "bag_layout_assumption": "Bags rotated front-to-back: 63.5 mm along Y and an assumed 24 mm filled thickness across X. Not flexible-film simulation.",
+  "note": "Only grip pads intentionally interfere before elastic deflection. Contact checks are not FEA or a flow simulation.",
+  "unflexed_clip_pad_contact_volume_mm3": 2.5863,
+  "divider_lateral_capture": {
+    "left": {
+      "shift_mm": [
+        -0.7,
+        0,
+        0
+      ],
+      "blocked_volume_mm3": 314.8115
+    },
+    "right": {
+      "shift_mm": [
+        0.7,
+        0,
+        0
+      ],
+      "blocked_volume_mm3": 314.8106
+    },
+    "forward": {
+      "shift_mm": [
+        0,
+        -0.7,
+        0
+      ],
+      "blocked_volume_mm3": 631.6745
+    },
+    "backward": {
+      "shift_mm": [
+        0,
+        0.7,
+        0
+      ],
+      "blocked_volume_mm3": 19.5932
+    }
+  },
+  "clip_key_above_bag_mouth_mm": 19.0,
+  "clip_anchor_above_bag_mouth_mm": 6.0,
+  "plate_3mm_xy_clearance": {
+    "rigid_plate": true,
+    "inserts_plate": true
+  }
+}

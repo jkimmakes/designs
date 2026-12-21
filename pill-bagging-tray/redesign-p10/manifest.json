@@ -1,0 +1,16 @@
+{
+  "status": "geometry review only; not print released",
+  "preserved_receiver": "P9",
+  "retention": "Unmodified P9 reference. Stronger PETG retention is pending material architecture selection.",
+  "source_sha256": {
+    "config.json": "c5fc3d512663d7272d108bec525ba091b99838f017253bb1c66c8bb9e5ab9ceb",
+    "overflow_shape.py": "de33a35fa6867d665ed1740df83fa83487e5d21a24db037f05eb969d5a4b0332",
+    "build_review.py": "7cdd267d69224ae60a6f1727071468894942cebe00fcc71f1684513f8ac2cd13"
+  },
+  "exports_sha256": {
+    "closure.stl": "0e57b47cb453652d1dd72dc7658f289e84954675e5fed4c677c60c3d9103a775",
+    "overflow_review_P9_spring_reference.stl": "cb91a7adbe1319ef3c5a271119855164a6a98c467cb52cee5d8cef6bd20f864c",
+    "overflow_bowl.stl": "1c7663152ee699c921d3c35822b885088c057af77702f234f24cfa21eefad42f",
+    "overflow_rigid_review.stl": "bea93558b91f6d519340b5655b962025105f82632066b63e4fb832a49ab1d929"
+  }
+}

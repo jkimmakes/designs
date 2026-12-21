@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "prototype": "P9 modular-fit-test",
+  "receiver_symmetric_difference_from_actual_body_crops_mm3": {
+    "daily_receiver": 0.0012453693377410015,
+    "overflow_receiver": 0.0
+  },
+  "gcode_sha256": "a8b3898284d309655059bfe2cd63189dd884118bef6c26c2e2ab1f33baaafa65",
+  "model_sha256": "7043980f734eb7fa04d211a74ab8b10c89884cf48950365c1d74e717de76c07b",
+  "checked_files": {
+    "config.json": "1824f5fb58531659030f04268afc8912ed593ebc33a820e25137f3bc83f21ae6",
+    "build.py": "bd35582a00f0da9b5525f56f5934ff9c2f5e6ce8a82860f680a8841496fe9e0c",
+    "overflow_shape.py": "920330a8823e65c59801c1c3f1682f133474332e171729a65e77825d7b485d02",
+    "prepare.py": "9b5c3fd421d5b89f975e93efc5a8e5d30046da3d3cb8289f4bfec1c239032a84",
+    "check_geometry.py": "b25dbfe0fb342b77c304a46f1f55faa4925af6b120d5713052592363b606ca35",
+    "slice_fit.py": "b31e4105bcbd17e7599b6e271a2b4b19931dcfd6d28516d1a60b8e2bb576da5c",
+    "layouts.json": "de22912213f8f3dea5cd170b1cd8cc3a315c95f4a532988a2a29d1c21ca84011",
+    "manifest.json": "e1e3e020ab8d0f185461e529e8006725e9aae1fb1ba6216e9fc9b0427caa0c0d",
+    "validation/geometry.json": "d40c1e0a6c54785884f3a584ec81379afd644db7eb832fe33998da9d35c9463e",
+    "README.md": "3681bf8f1a3902aa811d8622225e68623c6b0364f88c7155c6cb0d9b9c2e22eb"
+  },
+  "intended_material": "PLA fit test; PETG force tuning remains pending",
+  "no_brim": true,
+  "no_skirt": true,
+  "no_raft": true,
+  "supports": "Overflow receiver roof only",
+  "authorization": "User confirmed PLA loaded and bed clear and requested this test print."
+}

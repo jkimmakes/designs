@@ -1,0 +1,166 @@
+{
+  "status": "pass",
+  "printed": false,
+  "scope": "One opposed-spring overflow sample in PETG now; matching PLA receiver later. Imposed deflection only; printed force, fit and durability remain untested.",
+  "daily_changed": false,
+  "checks": {
+    "daily_and_envelope_preserved": {
+      "daily_receiver_region_difference_mm3": 1.845875882700021e-14,
+      "all_seven_P14_daily_closed_poses_clear": true,
+      "body_bounds_unchanged": true
+    },
+    "sturdy_opposed_springs": {
+      "spring_count": 2,
+      "root_thickness_mm": 2.0,
+      "tip_thickness_mm": 1.5,
+      "inner_pill_wall_separations_mm": [
+        3.468753517926283,
+        2.586721966889045
+      ],
+      "tip_after_U41_unchanged": true,
+      "source_added_volume_mm3": 160.2373122625322
+    },
+    "receiver_frames": {
+      "backing_behind_blind_pockets_mm": [
+        4.700001,
+        4.700001
+      ],
+      "window_crowns_mm": [
+        4.199999999999999,
+        4.199999999999999
+      ],
+      "running_gap_each_side_mm": 0.2
+    },
+    "seating_and_clearances": {
+      "closed_bend_per_spring_mm": 0.3241313397884369,
+      "lateral_envelope": [
+        {
+          "side_mm": -0.101,
+          "negative_positive_bends_mm": [
+            0.48794829100370407,
+            0.15949025750160217
+          ]
+        },
+        {
+          "side_mm": 0.0,
+          "negative_positive_bends_mm": [
+            0.3237192779779434,
+            0.3237192779779434
+          ]
+        },
+        {
+          "side_mm": 0.101,
+          "negative_positive_bends_mm": [
+            0.15949025750160217,
+            0.48794829100370407
+          ]
+        }
+      ],
+      "outward_stations_mm": [
+        0.0,
+        0.02,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "negative_positive_required_bend_curves_mm": [
+        [
+          0.3237192779779434,
+          0.3310246616601944,
+          0.3419172540307045,
+          0.3598948270082474,
+          0.4125210642814636,
+          0.4961257204413414,
+          0.649466022849083
+        ],
+        [
+          0.3237192779779434,
+          0.3310246616601944,
+          0.3419172540307045,
+          0.3598948270082474,
+          0.4125210642814636,
+          0.4961257204413414,
+          0.649466022849083
+        ]
+      ],
+      "sliding_bend_mm": 1.408843350133597,
+      "free_leaf_gap_at_sliding_mm": 0.16170921176671982,
+      "total_vertical_rigid_travel_mm": 0.20001381635665896,
+      "total_front_lateral_rigid_travel_mm": 0.20000146031379704,
+      "closed_body_lid_overlap_mm3": 0
+    },
+    "motion_and_print_orientation": {
+      "near_seat": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.04390904818946496,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 0.35,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "withdrawal_paths": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.038350521186493416,
+          "distance_evaluations": 71,
+          "certified_intervals": 36,
+          "elapsed_s": 8.42,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            36
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.07071034094386515,
+          "distance_evaluations": 371,
+          "certified_intervals": 186,
+          "elapsed_s": 33.23,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            36,
+            38
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.3000000059604645,
+          "distance_evaluations": 31,
+          "certified_intervals": 16,
+          "elapsed_s": 0.77,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            38,
+            43
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.3000000059604645,
+          "distance_evaluations": 11,
+          "certified_intervals": 6,
+          "elapsed_s": 0.25,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "both_material_parts_support_free_at_model_orientation": true
+    }
+  },
+  "source_sha256": {
+    "config.json": "e44d2d0a188c1d18a811ed8933be76e7ef5d6b977d7a26701b177e2e341fe6fb",
+    "build.py": "209b2a7546f7817ca0e6e7f611100b414959a4e991d70f766409b96865bf6dbf",
+    "check_geometry.py": "79f50056412c631915b64b5e04585e322aa56a38a23da186f080c59d9bd8b3ef",
+    "manifest.json": "2a1ce2d1a730c37d467b181eda4490d603a26c1d7c65a9e43eea2e9c0008f292"
+  }
+}

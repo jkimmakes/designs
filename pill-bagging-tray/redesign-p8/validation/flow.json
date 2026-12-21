@@ -1,0 +1,44 @@
+{
+  "prototype": "scoop-organizer-p8-solid-wall-deep-overflow",
+  "status": "pass",
+  "probe_mm": [
+    25.12,
+    10.12
+  ],
+  "capsule_axis": "Y, across the overflow drawer",
+  "drawer_extension_mm": 35,
+  "rounded_exit_tip_x_mm": 9.2,
+  "turn": {
+    "range": [
+      0,
+      90
+    ],
+    "margin_mm": 0,
+    "minimum_sampled_gap_mm": 0.14999919265339115,
+    "distance_evaluations": 127,
+    "certified_intervals": 64,
+    "elapsed_s": 6.46,
+    "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+  },
+  "vertical_entry_into_bowl": {
+    "range": [
+      0,
+      7.300000000000001
+    ],
+    "margin_mm": 0,
+    "minimum_sampled_gap_mm": 0.14999980926707981,
+    "distance_evaluations": 17,
+    "certified_intervals": 9,
+    "elapsed_s": 2.07,
+    "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+  },
+  "source_sha256": {
+    "check_flow.py": "38d76c9e7cb6ba0e2886195e59eb77ecc8b27ffe5d614f0d9d389bdd6295ae35",
+    "check_revision.py": "2fb5f8ab4e9d7dd873835797579282ca66d8581864e3fc07745e65c3f25cb55c",
+    "config.json": "37c9e03e35db38eff438f73b9fe878cb2c56a5c0859f8a625c90e6c657bf6344",
+    "exports/body.stl": "64403e94f6e9193d3c9209a4110f60457d0a69cc87457d3f9ae0771961e7854e",
+    "exports/overflow_drawer.stl": "c633ff0da3841245237fa1580ea16e69a14a857a9f9a93c49deebe9076159359"
+  },
+  "physical_flow_tests": "NOT RUN",
+  "limitations": "One prescribed orientation and path, ending above the bowl floor. Does not establish arbitrary pill orientation, bounce, friction, actual landing or real transfer reliability."
+}

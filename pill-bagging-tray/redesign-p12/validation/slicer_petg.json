@@ -1,0 +1,93 @@
+{
+  "status": "pass",
+  "scope": "Local slice audit only. Physical readiness, authorization, and printer status are recorded in the PETG print-job preflight.",
+  "vendor_profile_sha256": "a6155d92471d3b0ae11bed051bb04a4c1157fd6b05fef22416eafd12bce9c839",
+  "resolved_filament_settings": {
+    "cooling": "1",
+    "compatible_printers": "",
+    "compatible_printers_condition": "nozzle_diameter[0]!=0.8 and printer_model!=\"MK2SMM\" and printer_notes!~/.*MINI.*/ and printer_notes!~/.*PG.*/ and ! (printer_notes=~/.*PRINTER_VENDOR_PRUSA3D.*/ and printer_notes=~/.*PRINTER_MODEL_MK(2.5|3).*/ and single_extruder_multi_material) and printer_model!=\"MK3.5\"",
+    "end_filament_gcode": "\"; Filament-specific end gcode\"",
+    "extrusion_multiplier": "1",
+    "filament_loading_speed": "28",
+    "filament_loading_speed_start": "3",
+    "filament_unloading_speed": "90",
+    "filament_unloading_speed_start": "100",
+    "filament_toolchange_delay": "0",
+    "filament_cooling_moves": "4",
+    "filament_cooling_initial_speed": "2.2",
+    "filament_cooling_final_speed": "3.4",
+    "filament_load_time": "0",
+    "filament_unload_time": "0",
+    "filament_ramming_parameters": "\"120 100 6.6 6.8 7.2 7.6 7.9 8.2 8.7 9.4 9.9 10.0| 0.05 6.6 0.45 6.8 0.95 7.8 1.45 8.3 1.95 9.7 2.45 10 2.95 7.6 3.45 7.6 3.95 7.6 4.45 7.6 4.95 7.6\"",
+    "filament_minimal_purge_on_wipe_tower": "15",
+    "filament_cost": "27.82",
+    "filament_density": "1.27",
+    "filament_diameter": "1.75",
+    "filament_notes": "\"\"",
+    "filament_settings_id": "\"\"",
+    "filament_soluble": "0",
+    "min_print_speed": "15",
+    "slowdown_below_layer_time": "15",
+    "start_filament_gcode": "\"{if printer_notes!~/.*(MK3.5|MINIIS).*/}\\nM900 K{if printer_notes=~/.*PRINTER_MODEL_MINI.*/ and nozzle_diameter[0]==0.6}0.12{elsif printer_notes=~/.*PRINTER_MODEL_MINI.*/ and nozzle_diameter[0]==0.8}0.06{elsif printer_notes=~/.*PRINTER_MODEL_MINI.*/}0.2{elsif nozzle_diameter[0]==0.8}0.02{elsif nozzle_diameter[0]==0.6}0.04{else}0.08{endif} ; Filament gcode LA 1.5\\n{if printer_notes=~/.*PRINTER_MODEL_MINI.*/};{elsif printer_notes=~/.*PRINTER_HAS_BOWDEN.*/}M900 K200{elsif nozzle_diameter[0]==0.6}M900 K24{elsif nozzle_diameter[0]==0.8};{else}M900 K45{endif} ; Filament gcode LA 1.0\\n{endif}\\n\\n{if printer_notes=~/.*MINIIS.*/}\\nM572 S{if nozzle_diameter[0]==0.6}0.22{elsif nozzle_diameter[0]==0.8}0.15{elsif nozzle_diameter[0]==0.4}0.36{elsif nozzle_diameter[0]==0.25}1.02{else}0{endif}\\n{endif}\\n\\n{if printer_notes=~/.*MK3.5.*/}\\nM572 S{if nozzle_diameter[0]==0.4}0.052{elsif nozzle_diameter[0]==0.5}0.042{elsif nozzle_diameter[0]==0.6}0.025{elsif nozzle_diameter[0]==0.8}0.018{elsif nozzle_diameter[0]==0.25}0.18{elsif nozzle_diameter[0]==0.3}0.1{else}0{endif} ; Filament gcode\\n{endif}\"",
+    "bed_temperature": "90",
+    "bridge_fan_speed": "50",
+    "disable_fan_first_layers": "3",
+    "full_fan_speed_layer": "5",
+    "fan_always_on": "1",
+    "fan_below_layer_time": "20",
+    "filament_colour": "#FF8000",
+    "filament_max_volumetric_speed": "8",
+    "filament_type": "PETG",
+    "first_layer_bed_temperature": "85",
+    "first_layer_temperature": "240",
+    "max_fan_speed": "50",
+    "min_fan_speed": "30",
+    "temperature": "240",
+    "filament_retract_length": "1",
+    "filament_retract_lift": "0.2",
+    "renamed_from": "\"Generic PET\"",
+    "filament_vendor": "Generic"
+  },
+  "profile_sha256": "5463f7fb0c38175109d0a4ec482191b4a66afee29481555cbf1100ec282f7a67",
+  "embedded_project_config_verified_by_slicing_without_external_profile": true,
+  "jobs": [
+    {
+      "estimated_time": "1h 25m 7s",
+      "filament_g": "17.26",
+      "extrusion_bounds_mm": [
+        [
+          25.225,
+          25.225,
+          0.2
+        ],
+        [
+          113.783,
+          66.255,
+          12.0
+        ]
+      ],
+      "startup_purge_segments": 2,
+      "max_flow_mm3_s": 8.095161959677947,
+      "objects": [
+        "daily_slider_PETG id:0 copy 0",
+        "overflow_slider_PETG id:1 copy 0"
+      ],
+      "material": "PETG",
+      "brim_mm": 0,
+      "supports": false,
+      "perimeters": 4,
+      "temperature_c": 240,
+      "bed_first_later_c": [
+        85,
+        90
+      ],
+      "file": "slice-review/02_P12_MATCHING_SLIDERS_ONLY_PETG_NO_BRIM_MK3S.3mf",
+      "gcode": "slice-review/02_P12_MATCHING_SLIDERS_ONLY_PETG_NO_BRIM_MK3S.gcode",
+      "input_model_sha256": "957f633694d5ff8fec63d1c05c8fb36fcda202ee9eed2c9240c40e59f58c69ab",
+      "project_sha256": "a13e67fd0874cedad7a6c87ca31db8e6a874f23fe0310b9e2cf322f84a004042",
+      "gcode_sha256": "3b7796e47218acce4f006ea99dfdfc4964be4be5d4a6467d03a266722c18c02f",
+      "status": "pass"
+    }
+  ],
+  "source_sha256": "652c78d743e8f9dbdd18a4228a65fdbf1db4e4841904eef4634a2378091f9717"
+}

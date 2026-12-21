@@ -1,0 +1,50 @@
+[
+  {
+    "file": "fit-prints/02_P14_AXIAL_PLAY_ONLY_PETG_NO_BRIM.stl",
+    "model_3mf": "fit-prints/02_P14_AXIAL_PLAY_ONLY_PETG_NO_BRIM.3mf",
+    "model_3mf_sha256": "b9765d8039eddc511f57c0027db3d7db1bb22af6c89ab77965017b2703fe7c49",
+    "components": 2,
+    "part_bounds": [
+      [
+        [
+          25.0,
+          25.0,
+          0.0
+        ],
+        [
+          64.0,
+          56.779998779296875,
+          12.0
+        ]
+      ],
+      [
+        [
+          75.0,
+          25.0,
+          0.0
+        ],
+        [
+          114.0,
+          66.48000144958496,
+          12.0
+        ]
+      ]
+    ],
+    "sha256": "40b674da591a05f4c987f2526e7ddcc6ee592fa519d4554b03409552735b8945",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PETG",
+    "labels": [
+      "daily_slider_PETG",
+      "overflow_slider_PETG"
+    ],
+    "source_sha256": {
+      "exports/daily_slider_PETG.stl": "6b57744ac4d779f038d2b19cfe8ad1662bbaa5762b4aad81b2b9b856ed7b0f7f",
+      "exports/overflow_slider_PETG.stl": "0b96e88e6d1ca027d211a42ecef3279462314b3a71fe72b971d5d742d6f9a0c4"
+    },
+    "scope": "Two short moving retention samples matched to the P12 PLA receivers. No PLA parts."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "prototype": "P13 locating-fit trial with unchanged P12 retention",
+  "status": "Unprinted fit-only prototype; motion and print checks required before release",
+  "closed_seat_z": -0.2,
+  "shoulder_top_chamfer": 0.2,
+  "guide_root_depth": 1.2,
+  "guide_bottom_z": 9.15,
+  "guide_top_z": 12.0,
+  "guide_corner_radius": 0.4,
+  "guide_running_gap_per_side": 0.15,
+  "daily": {"shoulder_vertical_height": 6.5, "guide_u0": 18, "guide_u1": 24},
+  "overflow": {"shoulder_vertical_height": 6.6, "guide_u0": 14, "guide_u1": 20},
+  "material": "PETG",
+  "brim_mm": 0,
+  "supports": false
+}

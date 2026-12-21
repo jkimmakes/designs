@@ -1,0 +1,27 @@
+[
+  {
+    "scene": "removed",
+    "file": "removed.png",
+    "sha256": "bd92bfae90c8cfc8bb3b1554f0540b02108604bd42f382f83b98df145fc0c887"
+  },
+  {
+    "scene": "underside",
+    "file": "underside.png",
+    "sha256": "7b044034b56fee04d6adb1e13b75f89f47b628796238e87dc8a90d3df9abac7b"
+  },
+  {
+    "scene": "closed",
+    "file": "closed.png",
+    "sha256": "1e0967ed8e24c4341e5dd749b842c13e7d8b6b986240fa27236166d5c8bb5cf1"
+  },
+  {
+    "scene": "pressed",
+    "file": "pressed.png",
+    "sha256": "30f44df15c652db888bf2d149624fa1b9e19a2a1e3f8f6b1d806cbeb619dee52"
+  },
+  {
+    "scene": "context",
+    "file": "context.png",
+    "sha256": "c61f80e87428826bfe361075c21618992f69c70c03ad1c84e6ca06cc9182c7e0"
+  }
+]

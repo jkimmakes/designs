@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "physical_testing": "NOT RUN",
+  "scope": "Full-size surface review, no print job created.",
+  "checks": {
+    "preserved_shapes_and_retention": {
+      "moving_parts_and_seated_inspection_meshes_bitwise_unchanged": true,
+      "body_bounds_unchanged": true,
+      "daily_lower_receiver_difference_mm3": 0.0,
+      "overflow_receiver_region_difference_mm3": 0.0
+    },
+    "closed_assembly": {
+      "seven_daily_body_overlaps_mm3": [
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17
+      ],
+      "overflow_body_overlap_mm3": 1.8483794169856247e-08,
+      "lid_clear": true
+    },
+    "entry_surface_heights": {
+      "samples": 567,
+      "new_maximum_height_step_mm": 0.007906999999999442,
+      "previous_maximum_height_step_mm": 12.808063999999998,
+      "longitudinal_sliding_seam_mm": 0.3,
+      "note": "Height continuity across a running seam; original rounded nose is retained."
+    },
+    "side_rims": {
+      "edge_samples": 210,
+      "crown_samples": 90,
+      "maximum_edge_height_residual_mm": 0.07766038006591813,
+      "maximum_crown_height_residual_mm": 1.7510310925672457e-06,
+      "previous_maximum_crown_mismatch_mm": 10.477552213341108,
+      "side_running_seam_mm": 0.3,
+      "scope": "Bowl/taper region; the rounded front grips retain their required swept withdrawal clearance."
+    },
+    "full_height_flush_overflow": {
+      "outer_face_max_residual_mm": 1.000000000139778e-06,
+      "inner_cove_max_residual_mm": 0.029606999999998607,
+      "drawer_and_surround_top_mm": 35,
+      "lateral_sliding_seam_each_side_mm": 0.25,
+      "earlier_short_sample_surround_was_taller_by_mm": 3.5999999999999996
+    },
+    "withdrawal_past_new_fixed_surfaces": {
+      "range_mm": [
+        0,
+        89
+      ],
+      "method": "Conservative monotone-width swept envelope",
+      "actual_rear_part_outside_envelope_mm3": 0.0,
+      "actual_front_upper_halfwidth_mm": 14.800000190734863,
+      "rear_width_nonincreasing": true,
+      "envelopes": [
+        {
+          "center_mm": 21.5,
+          "overlap_mm3": 0.0,
+          "minimum_gap_mm": 0.15926870003879368
+        },
+        {
+          "center_mm": 122.0,
+          "overlap_mm3": 0.0,
+          "minimum_gap_mm": 0.1592669665408443
+        },
+        {
+          "center_mm": 222.5,
+          "overlap_mm3": 0.0,
+          "minimum_gap_mm": 0.1592669665408443
+        }
+      ],
+      "scope": "Continuous centered rigid withdrawal relative to added surfaces; original retention geometry is unchanged."
+    }
+  },
+  "limitations": [
+    "Running seams remain; this is not a seamless seal or a monolithic part.",
+    "Original rim and nose roundovers remain; height matching does not eliminate the narrow rounded seam valley.",
+    "Physical pill sweeping, printer tolerance and visual finish need review/testing.",
+    "No slicing, G-code, upload or print was performed for this revision."
+  ],
+  "source_sha256": {
+    "build.py": "f8697cff286021661eacb710f1268dda8bc73694b4a9ef73e286ea743873bdfb",
+    "config.json": "ff86728bc500a682d252ced6a209d072d80704752151bfc08b1ad9e5dd734224",
+    "check_geometry.py": "5c49ad7a0f16011a48f4683a6f4eab9d53a9007de007f55281d279c33dcb6e7b"
+  }
+}

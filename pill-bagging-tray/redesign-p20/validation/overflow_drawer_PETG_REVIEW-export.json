@@ -1,0 +1,202 @@
+{
+  "status": "pass",
+  "discarded_numerical_sheets": [
+    {
+      "faces": 1,
+      "normal_thickness_mm": 1.4094628242311558e-18,
+      "area_mm2": 8.358733258684015e-05
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 3.8654619968965e-08,
+      "area_mm2": 0.030649572783441173
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 3.841002232797368e-07,
+      "area_mm2": 0.03347698938213767
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 3.8380550031885674e-07,
+      "area_mm2": 0.028758443771950453
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.796551393207224e-07,
+      "area_mm2": 0.01893551032942984
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 4.7657351619906363e-07,
+      "area_mm2": 0.033440900147849846
+    },
+    {
+      "faces": 2,
+      "normal_thickness_mm": 0.00025971395136908156,
+      "area_mm2": 0.0033087315548926055
+    },
+    {
+      "faces": 2,
+      "normal_thickness_mm": 7.262450393315072e-05,
+      "area_mm2": 0.00409532464488688
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.0442849635236562e-06,
+      "area_mm2": 0.02075068193083456
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 3.1724187756800026e-07,
+      "area_mm2": 0.024523990657460984
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 8.762428567350711e-07,
+      "area_mm2": 0.08016963183050613
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 3.2820188927348837e-07,
+      "area_mm2": 0.029412059945419865
+    },
+    {
+      "faces": 2,
+      "normal_thickness_mm": 9.819660493851773e-08,
+      "area_mm2": 0.009354300873625005
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.2482379758722156e-08,
+      "area_mm2": 0.025807752166655394
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 6.844817534859896e-08,
+      "area_mm2": 0.026066291733752904
+    },
+    {
+      "faces": 1,
+      "normal_thickness_mm": 3.122502256758253e-17,
+      "area_mm2": 0.0019235444471882117
+    },
+    {
+      "faces": 2,
+      "normal_thickness_mm": 9.073052802116831e-07,
+      "area_mm2": 1.3720735470744931e-05
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.6501443142469263e-08,
+      "area_mm2": 0.01241936013412804
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.9720079333374052e-08,
+      "area_mm2": 0.012814486854401794
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.9899565167208477e-07,
+      "area_mm2": 0.01296232605768591
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 6.710844005497485e-08,
+      "area_mm2": 0.013094534965771667
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 8.850408584476499e-08,
+      "area_mm2": 0.01381279278763866
+    },
+    {
+      "faces": 1,
+      "normal_thickness_mm": 1.0408340855860843e-17,
+      "area_mm2": 0.00282018199870234
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 7.875939935318016e-07,
+      "area_mm2": 0.026842349707559218
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 6.290036260944709e-08,
+      "area_mm2": 0.03632228949170296
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.67349786188431e-07,
+      "area_mm2": 0.03835643287883224
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.3874024227221449e-08,
+      "area_mm2": 0.04436642288160054
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 2.364105674071415e-07,
+      "area_mm2": 0.00388740613926971
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 4.386329612200701e-07,
+      "area_mm2": 0.026270296422879404
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 7.802042484034849e-08,
+      "area_mm2": 0.020705307751089398
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 6.203693073830729e-07,
+      "area_mm2": 0.06473386753428267
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.9745520236946236e-07,
+      "area_mm2": 0.04193192280908752
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 2.881841723490104e-07,
+      "area_mm2": 0.02986624519941041
+    },
+    {
+      "faces": 1,
+      "normal_thickness_mm": 2.42861286636753e-17,
+      "area_mm2": 0.001554644131236778
+    },
+    {
+      "faces": 5,
+      "normal_thickness_mm": 0.0007685811971971336,
+      "area_mm2": 0.0252935111477422
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 2.8307314174592577e-07,
+      "area_mm2": 0.02974490679476883
+    },
+    {
+      "faces": 2,
+      "normal_thickness_mm": 1.1620449777991274e-07,
+      "area_mm2": 0.007410567959785954
+    },
+    {
+      "faces": 2,
+      "normal_thickness_mm": 1.871345276360098e-07,
+      "area_mm2": 0.005952273124554999
+    },
+    {
+      "faces": 4,
+      "normal_thickness_mm": 1.3053119822178938e-07,
+      "area_mm2": 0.029744215600112776
+    }
+  ],
+  "maximum_allowed_normal_thickness_mm": 0.001,
+  "watertight_binary_STL": true
+}

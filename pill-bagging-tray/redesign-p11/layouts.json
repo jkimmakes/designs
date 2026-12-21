@@ -1,0 +1,100 @@
+[
+  {
+    "file": "fit-prints/01_SMALL_retention_sliders_PETG_NO_BRIM.stl",
+    "model_3mf": "fit-prints/01_SMALL_retention_sliders_PETG_NO_BRIM.3mf",
+    "model_3mf_sha256": "82a71f5e6a48f52c96b902137fd8602f80886ca586495c056cb769ed5361f630",
+    "components": 2,
+    "part_bounds": [
+      [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          44.0,
+          39.5,
+          10.5
+        ]
+      ],
+      [
+        [
+          8.0,
+          55.0,
+          0.0
+        ],
+        [
+          44.0,
+          96.0999984741211,
+          10.5
+        ]
+      ]
+    ],
+    "sha256": "6e87eb03c0e32b0b7be4e1da927f574f92ace394e18d1b5f23b9755547d63c40",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PETG",
+    "receiver_parts_included": false,
+    "support_material": false,
+    "labels": [
+      "daily_retention_slider_PETG",
+      "overflow_retention_slider_PETG"
+    ],
+    "source_parts_sha256": [
+      "5546cd5fa1ff1cbf9a1bc9098ac304635f6b63d66faedb1cb592404e2d2f6c73",
+      "ee85c0a34b7e60ad2ad70c30c6006aba61a42bc742f0e06865c31dbf31ae3d9f"
+    ]
+  },
+  {
+    "file": "fit-prints/02_FULL_daily_and_overflow_PETG_NO_BRIM.stl",
+    "model_3mf": "fit-prints/02_FULL_daily_and_overflow_PETG_NO_BRIM.3mf",
+    "model_3mf_sha256": "6ad6ae85b15d85de9e01cd30c30bb902b1e369729902a6899983880559697b15",
+    "components": 2,
+    "part_bounds": [
+      [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          96.0,
+          39.5,
+          16.331850051879883
+        ]
+      ],
+      [
+        [
+          8.0,
+          55.0,
+          0.0
+        ],
+        [
+          70.0,
+          96.0999984741211,
+          31.600000381469727
+        ]
+      ]
+    ],
+    "sha256": "cd6ecba1a86d7f39270b7a87005607194f69e5e4cfb65cd45c71b38126530ea9",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PETG",
+    "receiver_parts_included": false,
+    "support_material": false,
+    "labels": [
+      "daily_scoop_PETG",
+      "overflow_scoop_PETG"
+    ],
+    "source_parts_sha256": [
+      "a4bd4743b4e50dadfea16c4b0ea147e7acc199fe1f4d9c5661d2e8c320f31561",
+      "05c2898333cdc78fc31e23cf0321a7f002170ca9bc78d55068a9108461164a98"
+    ]
+  }
+]

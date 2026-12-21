@@ -1,0 +1,231 @@
+{
+  "prototype": "P11 integral PETG retention test",
+  "status": "pass",
+  "checks": {
+    "export_integrity_and_fixed_receivers": {
+      "receiver_files_unchanged": true,
+      "material": "PETG",
+      "separate_insert_joint": false
+    },
+    "daily_seating_and_structure": {
+      "natural_free_bump_would_interfere_mm3": 3.5442099853001574,
+      "closed_preload_displacement_at_load_station_mm": 0.25317848199139,
+      "sliding_displacement_at_load_station_mm": 0.7705661169703046,
+      "closed_gap_to_pocket_mm": 0.04000282287597656,
+      "closed_effective_engagement_mm": 0.4100000262260437,
+      "stop_blocks_overinsertion_mm3": 0.9773609960776615,
+      "detent_blocks_unflexed_pull_mm3": 8.701896454052854,
+      "free_leaf_to_rigid_wall_gap_at_max_prescribed_deflection_mm": 0.11650733649730682,
+      "minimum_designed_relief_to_cropped_pill_cavity_gap_mm": 3.4193608575504406,
+      "closed_lid_overlap_mm3": 0
+    },
+    "daily_prescribed_removal": {
+      "near_seated_shoulder_sweeps": [
+        {
+          "range_mm": [
+            0,
+            0.02
+          ],
+          "swept_interference_mm3": 0.0,
+          "method": "Exact translation sweep of a convex shoulder; closed contact allowed."
+        },
+        {
+          "range_mm": [
+            0,
+            0.02
+          ],
+          "swept_interference_mm3": 0.0,
+          "method": "Exact translation sweep of a convex shoulder; closed contact allowed."
+        }
+      ],
+      "near_seated_remainder": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.04000282287597656,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 0.39,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "continuous_intervals": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 37,
+          "certified_intervals": 19,
+          "elapsed_s": 4.67,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            33
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.07000305503606796,
+          "distance_evaluations": 409,
+          "certified_intervals": 205,
+          "elapsed_s": 26.64,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            33,
+            35
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.29999828338623047,
+          "distance_evaluations": 15,
+          "certified_intervals": 8,
+          "elapsed_s": 1.09,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            35,
+            91.0
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.29999828338623047,
+          "distance_evaluations": 247,
+          "certified_intervals": 124,
+          "elapsed_s": 11.37,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "maximum_vertex_deflection_scale": 1.3210525512695312,
+      "qualification": "A collision-free imposed bend and straight pull, reversible for insertion. Actual contact-driven deformation and pull force require a PETG print."
+    },
+    "daily_print_orientation": {
+      "flat_base_down": true,
+      "unsupported_downward_faces_steeper_than_45_degrees_above_first_layer": 0
+    },
+    "daily_small_test_is_actual_crop": {
+      "symmetric_difference_mm3": 3.7753207888609216e-07,
+      "crop_length_mm": 36,
+      "crop_height_mm": 10.5
+    },
+    "overflow_seating_and_structure": {
+      "natural_free_bump_would_interfere_mm3": 1.5422194450298425,
+      "closed_preload_displacement_at_load_station_mm": 0.14768744782831278,
+      "sliding_displacement_at_load_station_mm": 0.6648239765476537,
+      "closed_gap_to_pocket_mm": 0.039997100830078125,
+      "closed_effective_engagement_mm": 0.40999945998191833,
+      "stop_blocks_overinsertion_mm3": 0.6773678641463093,
+      "detent_blocks_unflexed_pull_mm3": 8.912138407174954,
+      "free_leaf_to_rigid_wall_gap_at_max_prescribed_deflection_mm": 0.25018310546875,
+      "minimum_designed_relief_to_cropped_pill_cavity_gap_mm": 3.9674028549118603,
+      "closed_lid_overlap_mm3": 0
+    },
+    "overflow_prescribed_removal": {
+      "near_seated_shoulder_sweeps": [
+        {
+          "range_mm": [
+            0,
+            0.02
+          ],
+          "swept_interference_mm3": 0.0,
+          "method": "Exact translation sweep of a convex shoulder; closed contact allowed."
+        },
+        {
+          "range_mm": [
+            0,
+            0.02
+          ],
+          "swept_interference_mm3": 0.0,
+          "method": "Exact translation sweep of a convex shoulder; closed contact allowed."
+        }
+      ],
+      "near_seated_remainder": {
+        "range": [
+          0,
+          0.02
+        ],
+        "margin_mm": 0,
+        "minimum_sampled_gap_mm": 0.039997100830078125,
+        "distance_evaluations": 1,
+        "certified_intervals": 1,
+        "elapsed_s": 3.35,
+        "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+      },
+      "continuous_intervals": [
+        {
+          "range": [
+            0.02,
+            1
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.019999999999999574,
+          "distance_evaluations": 25,
+          "certified_intervals": 13,
+          "elapsed_s": 30.02,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            1,
+            33
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.07999992370605469,
+          "distance_evaluations": 363,
+          "certified_intervals": 182,
+          "elapsed_s": 182.74,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            33,
+            35
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.39999961853027344,
+          "distance_evaluations": 15,
+          "certified_intervals": 8,
+          "elapsed_s": 2.8,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        },
+        {
+          "range": [
+            35,
+            65.0
+          ],
+          "margin_mm": 0,
+          "minimum_sampled_gap_mm": 0.39999961853027344,
+          "distance_evaluations": 113,
+          "certified_intervals": 57,
+          "elapsed_s": 12.28,
+          "method": "Adaptive distance intervals with a rigid-motion displacement bound and 0.005 mm numerical reserve."
+        }
+      ],
+      "maximum_vertex_deflection_scale": 1.3210525512695312,
+      "qualification": "A collision-free imposed bend and straight pull, reversible for insertion. Actual contact-driven deformation and pull force require a PETG print."
+    },
+    "overflow_print_orientation": {
+      "flat_base_down": true,
+      "unsupported_downward_faces_steeper_than_45_degrees_above_first_layer": 0
+    },
+    "overflow_small_test_is_actual_crop": {
+      "symmetric_difference_mm3": 8.103898456292474e-07,
+      "crop_length_mm": 36,
+      "crop_height_mm": 10.5
+    }
+  },
+  "physical_testing": "NOT RUN",
+  "scope": "Geometry and prescribed deformation only; not a force, strain, fatigue, creep or manufacturing-tolerance simulation.",
+  "source_sha256": {
+    "config.json": "484d4c7fd02bd7a0db60b816fc6b888d0de26c6dc9805663cfb47e22c04301d4",
+    "build.py": "23d992274fbb2c0c4eb38aec889ac489fee60fdff3dbdb66e962c066a27df654",
+    "prepare.py": "1912f649d9981ab7361097b9aaf31f10ad2766fece21a9541b01ba6afe92d2f8",
+    "check_geometry.py": "4f4cc8bc5e17bb45bd2318dcdbe956698b3cbd3b62875bb65e08d30eaf6d1ceb",
+    "manifest.json": "4ce710b0eb4e629b57bc27e6f0c0a54d6eb45db0909edfe8f097323d46c7c7c5",
+    "layouts.json": "3d38a0f9d23e7181ffe9f739461b626371866ab3198f10cddf0efd4e150db365"
+  }
+}

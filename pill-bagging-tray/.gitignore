@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+*.py[cod]
+*.log
+*.gcode
+*.gcode.tmp
+*.bak
+*~
+
+# Machine-specific print jobs and UI proofs are retained locally.
+/print-jobs/

@@ -1,0 +1,188 @@
+{
+  "prototype": "scoop-organizer-p4-print-feedback",
+  "physical_tests": "NOT RUN",
+  "checks": {
+    "configuration_guards": {
+      "status": "pass",
+      "qualified_count": 7,
+      "rejected_count_cases": [
+        0,
+        3,
+        4,
+        8
+      ],
+      "scope": "Out-of-range counts and overlapping/thin-web enlarged hinge layouts are rejected. Other nondefault configurations are not physically or geometrically qualified."
+    },
+    "baseline_and_current_artifact_integrity": {
+      "status": "pass",
+      "preserved_printed_p3": true,
+      "exports_checked": 20
+    },
+    "larger_common_scoop": {
+      "status": "pass",
+      "old_length_mm": 68.0,
+      "new_length_mm": 88.0,
+      "nominal_depth_increase_mm": 5,
+      "unchanged_width_mm": 29.600000381469727,
+      "actual_height_mm": 16.331850051879883,
+      "floor_thickness_sample_mm": 2.4,
+      "holding_region_volume_ml": 10.905113806667295,
+      "old_holding_region_ml": 3.5597571896400004,
+      "holding_region_ratio": 3.0634431579784613,
+      "integration_grid_step_mm": [
+        0.6777777777777771,
+        0.7657142857142851
+      ],
+      "last_10mm_nose_width_height_mm": [
+        27.223111223254207,
+        10.41842409664702
+      ],
+      "bag_opening_assumption_mm": [
+        32,
+        12
+      ],
+      "scope": "Holding region excludes grip and final 22 mm nose, filled to nominal rim minus 0.8 mm. An independent mesh-grid comparison, not real loadout capacity."
+    },
+    "recess_and_smooth_front_threshold": {
+      "status": "pass",
+      "measured_recess_mm": 1.5871540000000053,
+      "measured_floor_z_mm": 20.412845999999995,
+      "front_threshold_run_mm": 7,
+      "flat_work_region_sampled_mm": [
+        216.0,
+        50.0
+      ],
+      "surface_error_bound_mm": 0.03,
+      "single_connected_fixed_body": true
+    },
+    "side_and_rear_floor_wall_coves": {
+      "status": "pass",
+      "radius_mm": 6,
+      "section_samples": 80,
+      "max_circle_fit_residual_mm": 0.012837934696188213,
+      "scope": "Exported side/rear sections; 3D rounded rear corners from a shared cavity. Complete global curvature certification is not claimed."
+    },
+    "two_side_opening_grips": {
+      "status": "pass",
+      "remaining_wall_sections_mm": [
+        2.8117760000000005,
+        2.8117830000000197
+      ],
+      "rounded_scant_depth_mm": 3.3,
+      "scope": "Both external scallops open under the closed lid edge. Actual fingertip comfort untested."
+    },
+    "all_seven_complete_withdrawal_paths": {
+      "status": "pass",
+      "travel_mm": 98,
+      "method": "Actual scoop endpoint convex hull padded by 0.02 mm bounds every intermediate straight translation, tested against body, gate, every neighbor and open lid. Closed apron still blocks removal."
+    },
+    "full_continuous_lid_swing": {
+      "status": "pass",
+      "range_deg": [
+        0,
+        110
+      ],
+      "required_combined_tolerance_margin_mm": 0,
+      "minimum_measured_gap_mm": 0.5999908447265625,
+      "evaluations": 1023,
+      "certified_intervals": 512,
+      "elapsed_s": 23.12,
+      "method": "Adaptive minimum-distance intervals with a rigid-rotation Lipschitz motion bound and 0.01 mm numerical reserve. Full actual solids; no finite-pose-only pass."
+    },
+    "central_rear_backing_print_tolerance_swing": {
+      "status": "pass",
+      "range_deg": [
+        0,
+        110
+      ],
+      "required_combined_tolerance_margin_mm": 0.8,
+      "minimum_measured_gap_mm": 1.3999977111816406,
+      "evaluations": 225,
+      "certified_intervals": 113,
+      "elapsed_s": 0.1,
+      "method": "Adaptive minimum-distance intervals with a rigid-rotation Lipschitz motion bound and 0.01 mm numerical reserve. Full actual solids; no finite-pose-only pass.",
+      "backing_region_bounds_mm": [
+        [
+          6.1,
+          180,
+          32.05
+        ],
+        [
+          237.9,
+          183,
+          62.05
+        ]
+      ],
+      "scope": "Raised rear backing between the side walls only. Lapped side ends and hinge bearing lands retain nominal 0.6 mm running gaps and are covered by the full-assembly nominal swing check."
+    },
+    "negative_printed_p3_rear_gap_fails_new_allowance": {
+      "status": "pass",
+      "printed_p3_nominal_roof_gap_mm": 0.39999699999999905,
+      "new_combined_clearance_allowance_mm": 0.8
+    },
+    "continuous_axle_and_sturdier_hinge": {
+      "status": "pass",
+      "groups": 3,
+      "fixed_barrels": 6,
+      "moving_barrels": 3,
+      "barrel_outer_d_mm": 11.0,
+      "section_wall_min_mm": 3.8653631011496117,
+      "root_radius_mm": 2.5,
+      "finished_axle_between_heads_mm": 229.2,
+      "axle_count": 1,
+      "straight_through_gauge_d_mm": 2.0,
+      "gauge_length_mm": 744.0,
+      "axle_retention": "Form filament heads only after inserting; physical retention and strength untested."
+    },
+    "overflow_gate_and_catch_tray": {
+      "status": "pass",
+      "side": "left",
+      "opening_length_mm": 40,
+      "gate_vertical_removal_mm": 35,
+      "gate_min_base_t_mm": 2.4499999999999993,
+      "removal_sweep_body_clear": true,
+      "closed_lid_captures_gate": true,
+      "open_lid_allows_gate_removal": true,
+      "tray_horizontal_docking_sweep_clear": true,
+      "keys_projection_mm": 2.75,
+      "body_material_behind_key_pocket_mm": 2.9999999999999996,
+      "overflow_exit_floor_z_mm": [
+        17.700001,
+        17.700001,
+        17.700001
+      ],
+      "catch_tray_entry_z_mm": 17.3,
+      "joint_fit_and_spill_behavior": "UNTESTED"
+    },
+    "no_brim_print_layouts": {
+      "status": "pass",
+      "production_plates": 3,
+      "optional_trial_plates": 2,
+      "scoop_plate": "Seven scoops, overflow gate and overflow tray together",
+      "all_plate_bounds_mm": [
+        250,
+        210,
+        210
+      ],
+      "minimum_part_spacing_mm": 3,
+      "no_print_started": true
+    }
+  },
+  "limitations": [
+    "No claim of measured new loadout capacity, real pill flow, airtightness, printed forces, durability or optical clarity.",
+    "An open-lid stop/support remains outside this revision."
+  ],
+  "status": "pass",
+  "source_sha256": {
+    "config.json": "c71e68fe10882bfbf0ab50cb58dc91bbddb0c79551a20a2a9e8754dbf86b14ba",
+    "organizer.scad": "9ec273fc2ee1bfd455af0e4c27bbe24abfcfae9d0b900446c86b778d3352f6c5",
+    "parameters.scad": "0cfc203df9fa1bf1d8937569f54f7d7ef83b1d0bc75e82508dd64472648f67cb",
+    "surfaces.py": "5e65f6a42c909f55ee18286de6fbc5fe8cdf945f461277fbde04465dcca8f23d",
+    "design.py": "7e7a13eb0900799b74ddd83df40e93609c541ae15c401a1df87b43fbd69bea24",
+    "prepare.py": "2f241a89790939057525c6cf560d89fa6d973eb6280805872a9999a5973c2d5b",
+    "check_revision.py": "c5f47adf6571b427f8d19b1b3ad49de4a72f758c8ed872e89843d21e422e4b31",
+    "geometry.py": "e9172f0c8ac901801a027ec61a2e17ddb016bbebb19f819692602ff66bf63c48",
+    "axis_rays.py": "122ee5557390ba9cc15613a1d7aa5821fc2f592ab8951de9a57e2a79290d9f07",
+    "manifest.json": "da3e28cd3690dda6da265b6dec3f48850e2a02718b019ee4cad51840f2f45c9e"
+  }
+}

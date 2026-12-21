@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "physical_testing": "NOT RUN",
+  "checks": {
+    "only_divider_and_ramp_banks_changed": {
+      "removed_material_mm3": 0.7836738459417525,
+      "added_material_outside_divider_region_mm3": 7.68413163152385e-15,
+      "removed_material_outside_guide_region_mm3": 4.336924559645601e-07,
+      "buried_root_missing_volume_mm3": [
+        0.0
+      ],
+      "body_bounds_and_copied_moving_parts_unchanged": true
+    },
+    "flat_tops_without_a_longitudinal_valley": {
+      "samples": 162,
+      "top_z_mm": 25.0,
+      "maximum_height_error_mm": 1.2999999999152578e-05,
+      "top_height_range_mm": 1.2999999999152578e-05,
+      "previous_P18_height_range_mm": 16.186205,
+      "deck_joint_sampled_at_Y_mm": 114.0,
+      "flat_top_width_mm": 6.0
+    },
+    "no_side_gutters": {
+      "largest_sampled_outward_height_drop_mm": 0.0,
+      "previous_P18_gutter_depth_mm": 2.369777000000001
+    },
+    "flat_pill_handoff_preserved": {
+      "maximum_core_height_change_mm": 1.0000000010279564e-06
+    },
+    "fit_lid_and_complete_outward_sweep": {
+      "daily_closed_overlap_mm3": [
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17,
+        2.7755575615628914e-17
+      ],
+      "overflow_overlap_mm3": 1.8483794169856247e-08,
+      "body_lid_overlap_mm3": 0.0,
+      "minimum_Y_separation_from_complete_outward_sweep_mm": 0.28999999999999204,
+      "clear_lane_width_between_bases_mm": 27.5,
+      "P17_interface_and_withdrawal_checks_preserved": true
+    }
+  },
+  "scope": "CAD review only. Flatness, supported roots and clearances; no physical print or pill-flow test.",
+  "source_sha256": {
+    "build.py": "34010dac52185a161f98bae113d3c00e530b0db3cc7587090d6b179f52ec7f55",
+    "config.json": "da95ccd4a3e8301986312eca748b8e9639af3512f33eba91fe383a2c9b230546",
+    "check_geometry.py": "3125713b5eb98a8f06ef6d756de03c9c94aa6d61fb5a89b1b1707525838303a1"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "pass",
+  "material": "SUNLU transparent PLA",
+  "object_count": 1,
+  "objects": [
+    "P20_MATCHING_LID_CLEAR_PLA id:0 copy 0"
+  ],
+  "settings_verified": {
+    "filament_type": "PLA",
+    "filament_vendor": "SUNLU",
+    "first_layer_temperature": "210",
+    "temperature": "210",
+    "bed_temperature": "60",
+    "first_layer_bed_temperature": "60",
+    "layer_height": "0.3",
+    "first_layer_height": "0.3",
+    "fill_density": "100%",
+    "fill_pattern": "alignedrectilinear",
+    "top_fill_pattern": "alignedrectilinear",
+    "bottom_fill_pattern": "alignedrectilinear",
+    "extrusion_multiplier": "1",
+    "first_layer_speed": "15",
+    "disable_fan_first_layers": "4",
+    "full_fan_speed_layer": "6",
+    "min_fan_speed": "30",
+    "max_fan_speed": "50",
+    "nozzle_diameter": "0.4",
+    "perimeters": "3",
+    "max_print_speed": "20",
+    "first_layer_acceleration": "500"
+  },
+  "brim_mm": 0,
+  "supports": false,
+  "bed_soak_seconds": 300,
+  "standby_nozzle_c": 150,
+  "nozzle_c": 210,
+  "bed_c": 60,
+  "nominal_firmware_flow_percent": 100,
+  "viewing_panel_layers": [
+    {
+      "z_mm": 0.3,
+      "directions_degrees": [
+        0.0
+      ],
+      "speed_mm_s": [
+        15.0
+      ],
+      "fan_percent": [
+        0.0
+      ],
+      "long_infill_length_mm": 102089.6,
+      "long_infill_segments": 427
+    },
+    {
+      "z_mm": 0.6,
+      "directions_degrees": [
+        0.0
+      ],
+      "speed_mm_s": [
+        20.0
+      ],
+      "fan_percent": [
+        0.0
+      ],
+      "long_infill_length_mm": 102498.4,
+      "long_infill_segments": 428
+    },
+    {
+      "z_mm": 0.9,
+      "directions_degrees": [
+        0.0
+      ],
+      "speed_mm_s": [
+        20.0
+      ],
+      "fan_percent": [
+        0.0
+      ],
+      "long_infill_length_mm": 102498.2,
+      "long_infill_segments": 428
+    },
+    {
+      "z_mm": 1.2,
+      "directions_degrees": [
+        0.0
+      ],
+      "speed_mm_s": [
+        20.0
+      ],
+      "fan_percent": [
+        0.0
+      ],
+      "long_infill_length_mm": 101765.1,
+      "long_infill_segments": 433
+    }
+  ],
+  "extrusion_bounds_mm": [
+    [
+      2.25,
+      2.25,
+      0.3
+    ],
+    [
+      244.55,
+      208.25,
+      42.3
+    ]
+  ],
+  "extruded_bead_xy_bounds_mm": [
+    [
+      2.0,
+      2.0
+    ],
+    [
+      244.8,
+      208.5
+    ]
+  ],
+  "max_model_flow_mm3_s": 3.1365243576044546,
+  "estimated_time": "11h 45m 25s",
+  "filament_g": "123.28",
+  "preview_sha256": "fff237e98be4befead76901d0ad4d80453d0efd2f4e3dbea558831aa2092ea6a",
+  "startup_purge_segments": 2,
+  "slicer_version": "2.9.7",
+  "gcode": "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/print-lid/slice-review/P20_MATCHING_LID_CLEAR_PLA_NO_BRIM_MK3S.gcode",
+  "gcode_sha256": "b5dd6bd563ea588f3a1355bf9be4d96c571c192e05d5b3c7bd51d60a6ec5cd1b",
+  "project": "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/print-lid/slice-review/P20_MATCHING_LID_CLEAR_PLA_NO_BRIM_MK3S.3mf",
+  "project_sha256": "f1771603999e49cf1efa53387fcee06b2de620fa10b5c7e39972a125bfb41828",
+  "profile_sha256": "d35c84d7362b8e8d59ce02da93581228597d6f85cf49adb38391fa7b7be81782",
+  "source_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/lid.stl": "eaec13b555910412e0e17474995a044b839e0a7813cd36bc6459867ba76a2284",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/production-preview/03_lid_CLEAR_PLA.3mf": "32f828b3da5084f58c42e5ededd20df3ee8e3023b623e23b6a2d8adb04a62540",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/production-preview/03_lid_CLEAR_PLA.stl": "3bd911238e4f41e5639363f1f4654b198a454c7a0ed3f580914a7895f1b999ca",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/exports/body_PLA_REVIEW.stl": "a125be28e0f9a42710d28654dc59c1cc0bc701c4f669ab4e9a86e6d10b57897b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/manifest.json": "019ea3e382f98b974cbabc1af71d1e390e2a499161a85001583074debd991a13",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/layouts.json": "6bfc55a5658757dfb21f481270351510c2b90b0b528e622c0cfb776b2d2715a8",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/validation/geometry.json": "b1b75c4742c0221a7451818af163713edd421fd553a2677e2b1dc988cd1fa698",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/print-lid/prepare.py": "1306af215df5531e5a8230dccbf384f1ad4ebd5189e6c39de6e011d6c38bf099",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/print-settings/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd"
+  },
+  "geometry_unchanged": true,
+  "arranged_bounds_mm": [
+    [
+      2.0,
+      2.0,
+      0.0
+    ],
+    [
+      244.79998779296875,
+      208.5,
+      42.20000076293945
+    ]
+  ],
+  "nominal_p20_closed_lid_overlap_mm3": 0.0,
+  "filament_axle": {
+    "count": 1,
+    "d_mm": 1.75,
+    "finished_between_heads_mm": 229.2,
+    "rough_cut_mm": 235.2
+  },
+  "warnings": [],
+  "embedded_project_config_verified_by_slicing_without_external_profile": true,
+  "limitations": "Clarity, plate surface, spool dryness, first-layer quality and physical hinge fit cannot be established by slicing."
+}

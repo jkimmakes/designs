@@ -1,0 +1,715 @@
+{
+  "prototype": "scoop-organizer-p3-reinforced-hinge",
+  "status": "FIT PROTOTYPE; physical tests not performed",
+  "source_hashes": {
+    "config.json": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+    "design.py": "ebc703826a6eb3a4ad7cfb12e49ce10ce5191ed788412971981323df6e9da4c3",
+    "prepare.py": "510a290b9e1c66e65c226b11408a6527beb1f2dabdd9f8ae10d665f18025b063",
+    "organizer.scad": "66f1989558843c5d5845172671a5b7ecaaed7c0baf2571212be776cc85d2c22c",
+    "inspection.scad": "6598bbfa4c1d5863203646cfc9365be453d6a2bb8e065e17e539ca016563ce63",
+    "requirements.txt": "292fb2193f5825d066be3917c201c01584f2d17a66f27369421aa060e3e92bd8",
+    "raw/scoop.stl": "f0b9dcbef405ddda93373c2033e193fa3816b1da67ec032058329c10d886e4c2",
+    "raw/guides.stl": "2c602d6923d22917e64b3968e695e15d5b0b633b9f2802cab09178379406ac0b"
+  },
+  "exports": {
+    "axles.stl": {
+      "sha256": "55575ce8262fe4c94dd06e869b7805fdbd4d19086efd18c73cdafa037a35bd8f",
+      "bounds_mm": [
+        [
+          41.20000076293945,
+          167.60000610351562,
+          27.600000381469727
+        ],
+        [
+          202.8000030517578,
+          170.39999389648438,
+          30.399999618530273
+        ]
+      ],
+      "components": 2,
+      "watertight": true,
+      "volume_mm3": 201.92732292357883
+    },
+    "body.stl": {
+      "sha256": "ffcd33d3f7838015f9c7aa27f3194519ce368f9a8273de638509a3f38c7eb2db",
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          244.0,
+          173.5,
+          33.5
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 526605.9951775505
+    },
+    "day_01.stl": {
+      "sha256": "41e0763a0bf9e64f0e2d33022df6c669226ac8645e3a158908763c2d8029ea5e",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13170.009317746904
+    },
+    "day_02.stl": {
+      "sha256": "c054b9040fde26b47c9841f85438749c5ad5b371a7238a45b8efb30b1c5aae7f",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13168.719544579659
+    },
+    "day_03.stl": {
+      "sha256": "03b9d0a70fad040fa8aed6400fbc73e4c15301fcec726496ba396c93000dd30e",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13168.634107606116
+    },
+    "day_04.stl": {
+      "sha256": "944eb81148a01645a78108310b6848c0b621379d37be344757c0c5484050baca",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13168.891785960868
+    },
+    "day_05.stl": {
+      "sha256": "accd5e1a39c47f116ba22ae3d04aa77c807c86422638a418b264e0afd61ef5b1",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13168.183366449615
+    },
+    "day_06.stl": {
+      "sha256": "80c0ea21360b9e773f9ab49cbe95ba1f8c3b3849bd1dbc69e6b2237ccf58d697",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13167.852209827359
+    },
+    "day_07.stl": {
+      "sha256": "0e97d65db1327e92d929ef083dc65d195abdef547b1cd8fdddc8c33beebaeb47",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13170.56709662653
+    },
+    "hinge_body.stl": {
+      "sha256": "992dc1a7ce83c12ddc8dcdaf2ee7703dc7c727bdcdc79ed8408826f8447d8db5",
+      "bounds_mm": [
+        [
+          36.599998474121094,
+          0.15000000596046448,
+          -4.0
+        ],
+        [
+          85.4000015258789,
+          14.5,
+          9.5
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 5525.522606448201
+    },
+    "hinge_bores.stl": {
+      "sha256": "6788cdccf526b98c195a251b9c7e3cf3259d5c805a34351b4b9218667ada1de2",
+      "bounds_mm": [
+        [
+          0.0,
+          0.15000000596046448,
+          -4.0
+        ],
+        [
+          204.1999969482422,
+          14.5,
+          9.5
+        ]
+      ],
+      "components": 4,
+      "watertight": true,
+      "volume_mm3": 22117.389296818383
+    },
+    "hinge_lid.stl": {
+      "sha256": "242030380baa7bfcc7c8835bd1e795134dfdbc423219c7299886004b19007fef",
+      "bounds_mm": [
+        [
+          36.599998474121094,
+          0.0,
+          0.5
+        ],
+        [
+          85.4000015258789,
+          14.5,
+          10.0
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 1571.0894142604604
+    },
+    "hinge_lid_bores.stl": {
+      "sha256": "461323ea9e4977d31af36922016cf32dd158089d4fa9d5ba75e38b08b865c24b",
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          204.1999969482422,
+          14.5,
+          10.0
+        ]
+      ],
+      "components": 4,
+      "watertight": true,
+      "volume_mm3": 6294.093333718546
+    },
+    "lid.stl": {
+      "sha256": "cfa4b32782c80877024b07013d9c69c6519ad416a640016c32735b18ca83cf8b",
+      "bounds_mm": [
+        [
+          0.34999942779541016,
+          -5.75,
+          0.34999942779541016
+        ],
+        [
+          243.64999389648438,
+          173.5,
+          34.0
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 79684.55235969908
+    },
+    "scoop.stl": {
+      "sha256": "03b9d0a70fad040fa8aed6400fbc73e4c15301fcec726496ba396c93000dd30e",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13168.634107606116
+    },
+    "scoop_unlabelled.stl": {
+      "sha256": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+      "bounds_mm": [
+        [
+          -14.800000190734863,
+          0.0,
+          0.0
+        ],
+        [
+          14.800000190734863,
+          68.0,
+          11.193124771118164
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13175.585368509355
+    },
+    "trial_body.stl": {
+      "sha256": "477e55c667337db4e52f1a81a04d24a13a46e4db5b129be1fe8029605cdf81bb",
+      "bounds_mm": [
+        [
+          36.599998474121094,
+          0.0,
+          0.0
+        ],
+        [
+          140.39999389648438,
+          107.0,
+          17.0
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 94582.08659120277
+    },
+    "trial_seated.stl": {
+      "sha256": "991cb2bec2e5f7e64566f4ce441d2925e284b74c9d034073eaa3b2c93bcfdc3d",
+      "bounds_mm": [
+        [
+          73.69999694824219,
+          0.0,
+          3.299999952316284
+        ],
+        [
+          103.30000305175781,
+          68.0,
+          14.493124961853027
+        ]
+      ],
+      "components": 1,
+      "watertight": true,
+      "volume_mm3": 13168.637052117158
+    }
+  },
+  "layouts": [
+    {
+      "file": "fit-prints/01_dock_scoops_hinges_BLACK_PLA.stl",
+      "model_3mf": "fit-prints/01_dock_scoops_hinges_BLACK_PLA.3mf",
+      "model_3mf_sha256": "ca7d679f216ed37d4574a1e50b0994ad55e724d4af54e0e14ad48c9524454636",
+      "components": 8,
+      "part_bounds": [
+        [
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            105.79999542236328,
+            109.0,
+            17.0
+          ]
+        ],
+        [
+          [
+            115.0,
+            2.0,
+            0.0
+          ],
+          [
+            144.60000038146973,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            155.0,
+            2.0,
+            0.0
+          ],
+          [
+            184.60000038146973,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            195.0,
+            2.0,
+            0.0
+          ],
+          [
+            224.60000038146973,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            2.0,
+            118.0,
+            0.0
+          ],
+          [
+            50.79999923706055,
+            132.34999999403954,
+            13.5
+          ]
+        ],
+        [
+          [
+            57.8,
+            118.0,
+            0.0
+          ],
+          [
+            106.59999923706054,
+            132.34999999403954,
+            13.5
+          ]
+        ],
+        [
+          [
+            113.6,
+            118.0,
+            0.0
+          ],
+          [
+            162.39999542236328,
+            132.34999999403954,
+            13.5
+          ]
+        ],
+        [
+          [
+            169.39999999999998,
+            118.0,
+            0.0
+          ],
+          [
+            218.2000030517578,
+            132.34999999403954,
+            13.5
+          ]
+        ]
+      ],
+      "sha256": "fa246a49ddb6e2a3650a4cf07f24a0647fa9ba0406f256571f64c9fb06dec822",
+      "brim_mm": 2
+    },
+    {
+      "file": "fit-prints/02_hinge_samples_CLEAR_PLA.stl",
+      "model_3mf": "fit-prints/02_hinge_samples_CLEAR_PLA.3mf",
+      "model_3mf_sha256": "08a5faf3aedc56487c9a6bbf6f14ff9ffc6492d023a5cbd9739e3c3d66731322",
+      "components": 4,
+      "part_bounds": [
+        [
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            50.79999923706055,
+            16.5,
+            9.500000000000002
+          ]
+        ],
+        [
+          [
+            57.8,
+            2.0,
+            0.0
+          ],
+          [
+            106.59999923706054,
+            16.5,
+            9.500000000000002
+          ]
+        ],
+        [
+          [
+            113.6,
+            2.0,
+            0.0
+          ],
+          [
+            162.39999542236328,
+            16.5,
+            9.500000000000002
+          ]
+        ],
+        [
+          [
+            169.39999999999998,
+            2.0,
+            0.0
+          ],
+          [
+            218.2000030517578,
+            16.5,
+            9.500000000000002
+          ]
+        ]
+      ],
+      "sha256": "75d159cb370ab3e1de01fd2ed595833463a2a350d7fbca026e3af7034d62223e",
+      "brim_mm": 2
+    },
+    {
+      "file": "production-preview/01_body_BLACK_PLA.stl",
+      "model_3mf": "production-preview/01_body_BLACK_PLA.3mf",
+      "model_3mf_sha256": "895e22ee247b898cd381c543e7aaa31a4449e95cebd7d197b6fc3d4ffeba1281",
+      "components": 1,
+      "part_bounds": [
+        [
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            246.0,
+            175.5,
+            33.5
+          ]
+        ]
+      ],
+      "sha256": "e6c5722d25802a35e54c5eccb89c3fbd1d16d56a369f87c7fcc9794669052aff",
+      "brim_mm": 2
+    },
+    {
+      "file": "production-preview/02_seven_scoops_BLACK_PLA.stl",
+      "model_3mf": "production-preview/02_seven_scoops_BLACK_PLA.3mf",
+      "model_3mf_sha256": "ba6ad98394bb8a348c8cf788bea1380be83721d34bb389863b8aa50affa702e5",
+      "components": 7,
+      "part_bounds": [
+        [
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            31.600000381469727,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            42.0,
+            2.0,
+            0.0
+          ],
+          [
+            71.60000038146973,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            82.0,
+            2.0,
+            0.0
+          ],
+          [
+            111.60000038146973,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            122.0,
+            2.0,
+            0.0
+          ],
+          [
+            151.60000038146973,
+            70.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            2.0,
+            82.0,
+            0.0
+          ],
+          [
+            31.600000381469727,
+            150.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            42.0,
+            82.0,
+            0.0
+          ],
+          [
+            71.60000038146973,
+            150.0,
+            11.193124771118164
+          ]
+        ],
+        [
+          [
+            82.0,
+            82.0,
+            0.0
+          ],
+          [
+            111.60000038146973,
+            150.0,
+            11.193124771118164
+          ]
+        ]
+      ],
+      "sha256": "df9fe1c3b3a1429423df022839df2255e777fa6f58622e833da879683060edeb",
+      "brim_mm": 2
+    },
+    {
+      "file": "production-preview/03_lid_CLEAR_PLA.stl",
+      "model_3mf": "production-preview/03_lid_CLEAR_PLA.3mf",
+      "model_3mf_sha256": "72c9cf0db01292e687e5e19e6672a01f48a4939da040ba339ca6bdbe32446af8",
+      "components": 1,
+      "part_bounds": [
+        [
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            245.29999446868896,
+            181.25,
+            33.65000057220459
+          ]
+        ]
+      ],
+      "sha256": "4dcc7a2b77f4a66256e5156e1462fe8b3078c5352227d639e5f342518b40778f",
+      "brim_mm": 2
+    }
+  ],
+  "assembly_instances": [
+    {
+      "id": 1,
+      "file": "exports/day_01.stl",
+      "seated_translation": [
+        21.5,
+        0,
+        3.3
+      ]
+    },
+    {
+      "id": 2,
+      "file": "exports/day_02.stl",
+      "seated_translation": [
+        55.0,
+        0,
+        3.3
+      ]
+    },
+    {
+      "id": 3,
+      "file": "exports/day_03.stl",
+      "seated_translation": [
+        88.5,
+        0,
+        3.3
+      ]
+    },
+    {
+      "id": 4,
+      "file": "exports/day_04.stl",
+      "seated_translation": [
+        122.0,
+        0,
+        3.3
+      ]
+    },
+    {
+      "id": 5,
+      "file": "exports/day_05.stl",
+      "seated_translation": [
+        155.5,
+        0,
+        3.3
+      ]
+    },
+    {
+      "id": 6,
+      "file": "exports/day_06.stl",
+      "seated_translation": [
+        189.0,
+        0,
+        3.3
+      ]
+    },
+    {
+      "id": 7,
+      "file": "exports/day_07.stl",
+      "seated_translation": [
+        222.5,
+        0,
+        3.3
+      ]
+    }
+  ],
+  "axles": {
+    "nominal_d_mm": 1.75,
+    "count": 2,
+    "finished_between_head_faces_mm": 38.0,
+    "retention": "formed ends; untested; do not print a thin axle"
+  }
+}

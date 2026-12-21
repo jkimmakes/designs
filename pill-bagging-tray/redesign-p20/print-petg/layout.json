@@ -1,0 +1,137 @@
+{
+  "file": "P20_7_SCOOPS_AND_OVERFLOW_PETG_NO_BRIM.stl",
+  "model_3mf": "P20_7_SCOOPS_AND_OVERFLOW_PETG_NO_BRIM.3mf",
+  "model_3mf_sha256": "31204e9c8609e46943d5427130ab5140aaca86d2a2c3c8c605ec7d680e98ddf8",
+  "components": 8,
+  "part_bounds": [
+    [
+      [
+        10.0,
+        10.0,
+        0.0
+      ],
+      [
+        41.779998779296875,
+        98.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        50.0,
+        10.0,
+        0.0
+      ],
+      [
+        81.77999877929688,
+        98.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        90.0,
+        10.0,
+        0.0
+      ],
+      [
+        121.77999877929688,
+        98.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        130.0,
+        10.0,
+        0.0
+      ],
+      [
+        161.77999877929688,
+        98.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        10.0,
+        106.0,
+        0.0
+      ],
+      [
+        41.779998779296875,
+        194.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        50.0,
+        106.0,
+        0.0
+      ],
+      [
+        81.77999877929688,
+        194.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        90.0,
+        106.0,
+        0.0
+      ],
+      [
+        121.77999877929688,
+        194.0,
+        16.331850051879883
+      ]
+    ],
+    [
+      [
+        185.0,
+        40.0,
+        0.0
+      ],
+      [
+        227.0,
+        102.0,
+        31.600000381469727
+      ]
+    ]
+  ],
+  "sha256": "0eb311d3223f681d5b87e44ed356ef38b9237df3dd3de324d88134500b101ba1",
+  "brim_mm": 0,
+  "support_enforcers": 0,
+  "support_enforcer_objects": [],
+  "support_enforcer_bounds": [],
+  "object_settings": {},
+  "material": "PETG",
+  "labels": [
+    "day_01_FULL_PETG",
+    "day_02_FULL_PETG",
+    "day_03_FULL_PETG",
+    "day_04_FULL_PETG",
+    "day_05_FULL_PETG",
+    "day_06_FULL_PETG",
+    "day_07_FULL_PETG",
+    "overflow_FULL_PETG"
+  ],
+  "minimum_AABB_spacing_mm": 8.0,
+  "source_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_01.stl": "96efa7ca33610e395e7c39c70511ac539b09d437d600eee3877d2b15113725e2",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_02.stl": "9820eda73a9b029566646672591d017388fa7a5adbd5d04cdbdfe6f524de2f75",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_03.stl": "e1ad14ca64730e0d15527d8ea86cd5f7d70432ea6b42dc4122d2780e68bdedbc",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_04.stl": "3b81f75c8dde75146311f15e64bc33f76d7f3cd901b25a6ada0a5d442727254b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_05.stl": "ba5327b8759a1193ed47bc917b1db12818dfa97ae5b8607b55ae99c3292c86cf",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_06.stl": "a149aa14081471fd9744d2204e4146874fe55ad56d01d318ea188f570b68ddbe",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/exports/day_07.stl": "699fa71406216fab12c1e1f6eac1eb0f125e9a03c9bbfc21b878124288feac45",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/exports/daily_scoop_PETG_REVIEW.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p20/exports/overflow_drawer_PETG_REVIEW.stl": "9e8b50c3439a258d57851f32b6263d22a5dccd3c4f46e5011bcfc5c9589a9361",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/print-settings/MK3S_GENERIC_PETG_NO_BRIM.ini": "8a15d7ea53c52b3341a2064d5f10138edf9ce542eeb22ad9509344624ed9e6eb"
+  },
+  "maximum_change_outside_engraved_label_mm3": 0.0,
+  "source_script_sha256": "591b83be3025ef4fbd52641b0d8e2ffd288c6ceba35f32b650bbe377b3d99fbd",
+  "status": "pass"
+}

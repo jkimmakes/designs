@@ -1,0 +1,12 @@
+{
+  "prototype": "P14 take up seated front-to-back play in P12 receivers",
+  "baseline": "../redesign-p12",
+  "daily": {"bump_front_u": 24.0, "nominal_side_envelope_mm": 0.071},
+  "overflow": {"bump_front_u": 23.0, "nominal_side_envelope_mm": 0.171},
+  "contact_overlap_tolerance_mm3": 0.00001,
+  "motion_extra_deflection_mm": 0.08,
+  "material": "PETG",
+  "brim_mm": 0,
+  "supports": false,
+  "status": "Unprinted prototype; use the validation reports for check status"
+}

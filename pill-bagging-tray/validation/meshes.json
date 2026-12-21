@@ -1,0 +1,190 @@
+{
+  "version": "wide-tabs-v20",
+  "days": 7,
+  "production_prints": 3,
+  "production_parts": {
+    "tray_with_integral_funnels_and_recessed_clip_sockets": 1,
+    "arched_wall_stand_and_rim": 1,
+    "ledge_captured_flexible_divider_insert": 1,
+    "integral_raised_latch_spout_PETG": 1,
+    "vertical_PETG_clips": 7
+  },
+  "workflow": "Broad working surface; seven fore-aft bags along one edge; enclosed thick-walled clip sockets with open paddle recesses; overlapping retaining ledges and releasable divider frame; broad inset spout cheeks latch into enclosed holes in thickened corner walls, smooth bag necks, dry clip sockets, aligned pour spout; PLA structure and a separate insert/clip plate.",
+  "source_sha256": {
+    "scad/pill_bagging_tray.scad": "4a01ead713d18086d6c93b5b49ab7df3dab2372d3d1647aef7d0ee8b66068d2c"
+  },
+  "meshes": {
+    "stl/01_sorting_tray_7_days_PLA.stl": {
+      "triangles": 65378,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        232.0,
+        156.0,
+        42.0
+      ],
+      "solid_volume_cm3": 182.192,
+      "fits_mk3s": true,
+      "sha256": "fe069fe5b68a4ea2b8a2d8caad2770041c3972ce2969a816e5507b42a85f7bf1",
+      "export_backend": "Manifold"
+    },
+    "stl/02_retaining_stand_PLA.stl": {
+      "triangles": 3932,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "size_mm": [
+        244.0,
+        168.0,
+        133.2
+      ],
+      "solid_volume_cm3": 354.949,
+      "fits_mk3s": true,
+      "sha256": "05cd7190c34d3c003f3eb82509cef5b92cf2e0617cd629f75599c60d26884934",
+      "export_backend": "CGAL"
+    },
+    "stl/03_dividers_spout_and_7_clips_PETG.stl": {
+      "triangles": 30462,
+      "closed_oriented_manifold": true,
+      "connected_components": 9,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        238.0,
+        167.35,
+        55.046
+      ],
+      "solid_volume_cm3": 54.27,
+      "fits_mk3s": true,
+      "sha256": "638415206024bf4e8c10920a8c22a2d8445cd159336f1d4d22a40516d51d2252",
+      "export_backend": "CGAL"
+    },
+    "individual-parts/divider_insert_PETG.stl": {
+      "triangles": 8754,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        238.0,
+        68.3,
+        8.8
+      ],
+      "solid_volume_cm3": 21.702,
+      "fits_mk3s": true,
+      "sha256": "f3242907f0aad4441bbad0164cc92f80de6af2f088a5413e3b07f6d230cc69da",
+      "export_backend": "Manifold"
+    },
+    "individual-parts/seven_clips_PETG.stl": {
+      "triangles": 16800,
+      "closed_oriented_manifold": true,
+      "connected_components": 7,
+      "bounds_min_mm": [
+        -9.013,
+        1.0,
+        0.0
+      ],
+      "size_mm": [
+        150.662,
+        42.0,
+        12.0
+      ],
+      "solid_volume_cm3": 15.601,
+      "fits_mk3s": true,
+      "sha256": "540bdc63505395912925cbd4a03f3874ca45882e7c4d99df95d96d2693a1b362",
+      "export_backend": "Manifold"
+    },
+    "individual-parts/wide_latch_spout_PETG.stl": {
+      "triangles": 4946,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        10.0,
+        6.65,
+        0.0
+      ],
+      "size_mm": [
+        25.0,
+        80.701,
+        55.046
+      ],
+      "solid_volume_cm3": 16.968,
+      "fits_mk3s": true,
+      "sha256": "f6d31571777723e3b807c7a85a4b05783029b0fa8291969167b9563570b3fe5a",
+      "export_backend": "CGAL"
+    },
+    "optional-fit-test/narrow_funnel_fit_sample.stl": {
+      "triangles": 9686,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        -35.746,
+        -16.0,
+        0.0
+      ],
+      "size_mm": [
+        62.746,
+        32.0,
+        42.0
+      ],
+      "solid_volume_cm3": 16.207,
+      "fits_mk3s": true,
+      "sha256": "761cac8fa180b4632ab69e1c2769d3c27ade189503a21fbcab1b581547757b32",
+      "export_backend": "Manifold"
+    },
+    "optional-fit-test/single_petg_clip.stl": {
+      "triangles": 2400,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        -9.013,
+        1.0,
+        0.0
+      ],
+      "size_mm": [
+        18.663,
+        42.0,
+        12.0
+      ],
+      "solid_volume_cm3": 2.229,
+      "fits_mk3s": true,
+      "sha256": "89ed6ebd119ac75a0f0a544f0844cbc59bb37df66c3cfe0086f6f68f2f715f49",
+      "export_backend": "Manifold"
+    },
+    "optional-fit-test/spout_receiver_trial_PLA.stl": {
+      "triangles": 674,
+      "closed_oriented_manifold": true,
+      "connected_components": 1,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        63.0,
+        63.0,
+        39.0
+      ],
+      "solid_volume_cm3": 27.271,
+      "fits_mk3s": true,
+      "sha256": "e45441c6d81fada2825014d8ce628d39d51ff20e727515f04ac49a4715dea883",
+      "export_backend": "Manifold"
+    }
+  },
+  "physical_testing": "NOT PERFORMED"
+}

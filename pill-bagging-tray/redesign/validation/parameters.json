@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "days": 1,
+      "status": "pass",
+      "scope": "Independent positive-count CAD exports and topology/bounds; movement/packing and complete fit layouts are tested only at default seven days.",
+      "exports": {
+        "body": {
+          "sha256": "bcba3dff4169b475875fea2dda5aa80f99978b624b17c60a4b69a09ea8cb139b",
+          "extents_mm": [
+            43.0,
+            173.5,
+            33.5
+          ],
+          "components": 1
+        },
+        "lid": {
+          "sha256": "0c63d71946b4016b94e619390e973855f7eeabb3f528baea40e1fe72c4559d91",
+          "extents_mm": [
+            42.300002098083496,
+            179.25,
+            33.65000057220459
+          ],
+          "components": 1
+        },
+        "scoop_unlabelled": {
+          "sha256": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+          "extents_mm": [
+            29.600000381469727,
+            68.0,
+            11.193124771118164
+          ],
+          "components": 1
+        },
+        "axles": {
+          "sha256": "26e0a171ba9301aabf6ce5b7b0b44bf1a737a2ef2f71bf282f4b303fded1da23",
+          "extents_mm": [
+            39.59999918937683,
+            2.79998779296875,
+            2.799999237060547
+          ],
+          "components": 1
+        },
+        "trial_body": {
+          "sha256": "a47d9c44bd2416a40e9836dad0529fe3bd28af644172108278cb73300dd430fc",
+          "extents_mm": [
+            43.0,
+            173.5,
+            33.5
+          ],
+          "components": 1
+        }
+      }
+    },
+    {
+      "days": 2,
+      "status": "pass",
+      "scope": "Independent positive-count CAD exports and topology/bounds; movement/packing and complete fit layouts are tested only at default seven days.",
+      "exports": {
+        "body": {
+          "sha256": "bc6e9836c7b34ec468897cabbc9ef338c109b7e3866622d0d8315f38b9913695",
+          "extents_mm": [
+            76.5,
+            173.5,
+            33.5
+          ],
+          "components": 1
+        },
+        "lid": {
+          "sha256": "4f12796c527fb918903c7d3f6d78496a69d6acba464df7bfbf66274da05e33ae",
+          "extents_mm": [
+            75.8000020980835,
+            179.25,
+            33.65000057220459
+          ],
+          "components": 1
+        },
+        "scoop_unlabelled": {
+          "sha256": "00240975fe628213d6638fd8ee5fbf2ed3ab8b3fc9b0116308d52a062865d965",
+          "extents_mm": [
+            29.600000381469727,
+            68.0,
+            11.193124771118164
+          ],
+          "components": 1
+        },
+        "axles": {
+          "sha256": "9219b8ddbb4fec00bd87ee953eef9166da4895f81a38d367b7ae9464dd5f4117",
+          "extents_mm": [
+            39.599998474121094,
+            2.79998779296875,
+            2.799999237060547
+          ],
+          "components": 1
+        },
+        "trial_body": {
+          "sha256": "d92d44bf3e18ba3fe9cbcc1aca68c60f0599c10e852b7406a01770da1477680e",
+          "extents_mm": [
+            76.5,
+            173.5,
+            33.5
+          ],
+          "components": 1
+        }
+      }
+    },
+    {
+      "days": 7,
+      "status": "pass",
+      "scope": "Current exported default geometry; detailed motion/layout checks in geometry.json",
+      "manifest_sha256": "3a1c284c34e3a87c57c435b1073e0de29495e3c7fd782aeecece79131ab1b838"
+    }
+  ],
+  "config_sha256": "4f3252c23c44f7eeada38b0aea4a0297d99fd638511af714e4857cedf53af746",
+  "design_sha256": "ebc703826a6eb3a4ad7cfb12e49ce10ce5191ed788412971981323df6e9da4c3"
+}

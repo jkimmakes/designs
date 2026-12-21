@@ -1,0 +1,36 @@
+{
+  "status": "Shape study only; retention, fit, capsule flow and slicing not validated.",
+  "parameters_mm": {
+    "length": 62.0,
+    "width": 39.2,
+    "wall": 2.4,
+    "floor": 2.4,
+    "nominal_depth": 13.0,
+    "taper_start": 27.0,
+    "tip_outer_width": 34.8,
+    "tip_plan_radius": 1.2,
+    "tip_side_depth": 2.0
+  },
+  "bowl_watertight": true,
+  "bowl_connected_components": 1,
+  "bowl_bounds_mm": [
+    [
+      -8.939921633775679e-16,
+      134.4,
+      3.4
+    ],
+    [
+      62.0,
+      173.6,
+      19.647308568127706
+    ]
+  ],
+  "minimum_spout_outer_width_mm": 34.80000000000001,
+  "minimum_nominal_usable_width_mm": 30.00000000000001,
+  "capsule_length_mm": 25.4,
+  "capsule_diameter_mm": 10.0,
+  "total_nominal_transverse_margin_mm": 4.600000000000012,
+  "static_crosswise_capsule_intersection_mm3": 0.0,
+  "capsule_check_limit": "One stationary pose near the outlet. Not a pouring simulation or full case fit check.",
+  "source_p8_drawer_sha256": "c633ff0da3841245237fa1580ea16e69a14a857a9f9a93c49deebe9076159359"
+}

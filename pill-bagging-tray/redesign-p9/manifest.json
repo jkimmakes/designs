@@ -1,0 +1,21 @@
+{
+  "prototype": "P9 modular-fit-test",
+  "config_sha256": "1824f5fb58531659030f04268afc8912ed593ebc33a820e25137f3bc83f21ae6",
+  "inputs": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/../redesign-p8/exports/body.stl": "64403e94f6e9193d3c9209a4110f60457d0a69cc87457d3f9ae0771961e7854e",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/../redesign-p8/exports/day_04.stl": "3b81f75c8dde75146311f15e64bc33f76d7f3cd901b25a6ada0a5d442727254b",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p9/overflow_shape.py": "920330a8823e65c59801c1c3f1682f133474332e171729a65e77825d7b485d02"
+  },
+  "exports": {
+    "overflow_rigid.stl": "79d1cc49dddb18d54f780a728128b8261a5e19b16df3f9b4e3b9a2718f147b3b",
+    "overflow_receiver.stl": "015e61358989281e56d6e1121ae89b6c45f4ce7858268704792f5553e7782c8b",
+    "daily_rigid.stl": "8ab42012a1e64ee39066f1a80b32fe3e8da5312d7eaaebf730f662310a97e788",
+    "overflow_drawer.stl": "8292c2c223512eec629bf2bed10ff3e665b4b15152b22b93aa64162e32d51dc4",
+    "daily_spring_inspection.stl": "08b4a569c4b7179b5a746201a1fc83cbee1309209e570d4b3bb9d8cdc67708aa",
+    "body.stl": "d551b50735386f322ad54556b7d8e841789f789c2fff6e1065142203d85718b3",
+    "daily_receiver.stl": "9e991349058588a1bff5dcfc31e6da4ef7b2a4d94c4f78afab3b4aff7a25f4e5",
+    "daily_scoop.stl": "0f583d9a84ebbc25ce7f0095019dce8b1988dce20a782209dd00c90b3d3023f1"
+  },
+  "sample_day_center_x": 122.0,
+  "receiver_web_nominal_mm": 2.3999999999999986
+}

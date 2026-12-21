@@ -1,0 +1,22 @@
+[
+  {
+    "file": "assembly.png",
+    "sha256": "48917951dce86113634abfff0440908481eb1b3879f488f74f65f7ba746d3e59"
+  },
+  {
+    "file": "entry.png",
+    "sha256": "097df44c578558dcfc51d61e48edcfb099ec3b66b2311719759f8593eecd48ff"
+  },
+  {
+    "file": "scoop_original_shape.png",
+    "sha256": "c08cff27eb3f7e7209218fc6d2e8fb100993c0aefb2b6c41e49c69321807ea16"
+  },
+  {
+    "file": "overflow.png",
+    "sha256": "8567da792861cedff4b741d9efef0d3faa9fe1de58b89b4160f1a438550e8088"
+  },
+  {
+    "file": "removable.png",
+    "sha256": "8a3c105cf9c66efec186c92be2a2d249202332548f18ea146126549458e09803"
+  }
+]

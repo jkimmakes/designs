@@ -1,0 +1,151 @@
+{
+  "prototype": "scoop-organizer-p6-continuous-nesting-rim",
+  "status": "pass",
+  "scope": "Sampled exterior occupancy with named exterior bands; no airtight or fine-fragment seal claim. Narrow lap running seams are explicitly reported.",
+  "face_coverage": {
+    "front": {
+      "samples": 3160,
+      "covered": 3160,
+      "intentional_lap_or_underdeck_rim_port_samples": [],
+      "underdeck_rim_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -10,
+        -0.01
+      ]
+    },
+    "left": {
+      "samples": 2257,
+      "covered": 2249,
+      "intentional_lap_or_underdeck_rim_port_samples": [
+        [
+          174.025,
+          3.5
+        ],
+        [
+          174.025,
+          4.548611111111111
+        ],
+        [
+          174.025,
+          5.597222222222221
+        ],
+        [
+          174.025,
+          6.645833333333333
+        ],
+        [
+          174.025,
+          7.694444444444444
+        ],
+        [
+          174.025,
+          8.743055555555554
+        ],
+        [
+          174.025,
+          9.791666666666666
+        ],
+        [
+          174.025,
+          12.937499999999998
+        ]
+      ],
+      "underdeck_rim_ports": [
+        [
+          174.025,
+          3.5
+        ],
+        [
+          174.025,
+          4.548611111111111
+        ],
+        [
+          174.025,
+          5.597222222222221
+        ],
+        [
+          174.025,
+          6.645833333333333
+        ],
+        [
+          174.025,
+          7.694444444444444
+        ],
+        [
+          174.025,
+          8.743055555555554
+        ],
+        [
+          174.025,
+          9.791666666666666
+        ],
+        [
+          174.025,
+          12.937499999999998
+        ]
+      ],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        13.3
+      ]
+    },
+    "right": {
+      "samples": 2257,
+      "covered": 2257,
+      "intentional_lap_or_underdeck_rim_port_samples": [],
+      "underdeck_rim_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        230.7,
+        244.1
+      ]
+    },
+    "rear": {
+      "samples": 2923,
+      "covered": 2923,
+      "intentional_lap_or_underdeck_rim_port_samples": [],
+      "underdeck_rim_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        180,
+        188.1
+      ]
+    },
+    "roof": {
+      "samples": 2880,
+      "covered": 2880,
+      "intentional_lap_or_underdeck_rim_port_samples": [],
+      "underdeck_rim_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        41.24999999999999,
+        42.65
+      ]
+    },
+    "base": {
+      "samples": 2880,
+      "covered": 2880,
+      "intentional_lap_or_underdeck_rim_port_samples": [],
+      "underdeck_rim_ports": [],
+      "unexpected_uncovered": 0,
+      "exterior_band_mm": [
+        -0.1,
+        6.1
+      ]
+    }
+  },
+  "negative_without_lid_front_misses": 3160,
+  "rear_internal_roof_gap_mm": 1.399996999999999,
+  "drawer_wall_to_neighbor_max_residual_mm": 0.01284600000000058,
+  "drawer_wall_side_clearance_mm": 0.35,
+  "source_sha256": {
+    "config.json": "0e1fd698dd9667cab5a65a0f80982c2cc5ac016452238276fe5121f5720be79b",
+    "check_enclosure.py": "0275e02ccc0bbdef9788e9da96ccbd9ba5123297c5c224cc8138f46f3e093376",
+    "axis_rays.py": "122ee5557390ba9cc15613a1d7aa5821fc2f592ab8951de9a57e2a79290d9f07",
+    "exports/body.stl": "c3066ecff274ac45c71412c32f698ab539b04088803e05ee5101c52cb975c172",
+    "exports/lid.stl": "eaec13b555910412e0e17474995a044b839e0a7813cd36bc6459867ba76a2284",
+    "exports/overflow_drawer.stl": "7f99e4d203fe72436858bf252b87ad0461704432e5bb6658aa6f96a90acb58d9"
+  }
+}

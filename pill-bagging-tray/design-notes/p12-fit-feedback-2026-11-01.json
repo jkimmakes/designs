@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-01",
+  "user_feedback": "Both printed P12 samples stay retained. The user confirmed that the noticeable wiggle is front to back.",
+  "nominal_unflexed_motion_to_first_interference_mm": {
+    "daily": {
+      "inward": 0.0,
+      "outward": 1.6078,
+      "side_positive": 0.07,
+      "side_negative": 0.07,
+      "lift": 0.4714,
+      "down": 0.2
+    },
+    "overflow": {
+      "inward": 0.0,
+      "outward": 1.7525,
+      "side_positive": 0.17,
+      "side_negative": 0.17,
+      "lift": 0.5714,
+      "down": 0.2
+    }
+  },
+  "method": "Translate undeformed exported slider against exported receiver, scan each axis at 0.05 mm increments to 4 mm, then bisect first overlap above 1e-5 mm3. These are centered nominal CAD results, not physical clearances, independent-axis travel ranges, force or rocking measurements.",
+  "finding": "The broad pocket leaves substantial outward dead travel with the spring fully relaxed. Engagement depth alone did not check seated axial play.",
+  "candidate_geometry_only": {
+    "bump_advance_toward_opening_mm": 2.0,
+    "daily_centered_closed_load_station_deflection_mm": 0.3231,
+    "overflow_centered_closed_load_station_deflection_mm": 0.2146,
+    "status": "Historical in-memory option; not selected. P14 extends the leading flank while preserving the existing spring root and peak location."
+  },
+  "next_step": "P14 PETG test started November 1 after the user confirmed PETG loaded and the bed clear. Two short moving samples, no brim or supports, for the existing P12 PLA receivers. Await printed fit and front-to-back play feedback; release force and relaxation remain untested. See print-jobs/2026-11-01/p14-preflight.json.",
+  "source_sha256": {
+    "redesign-p12/config.json": "2b8b877608e2358cc74a5577e5ad892d5b8a89ab976b617add6f9ad5b3122eb3",
+    "redesign-p12/build.py": "3d1aba5f276ae415ea3321c0b692a5c2e33d737ecd2ccf757ea43b4a101e548b",
+    "redesign-p12/manifest.json": "d63686a22d674bb8727963f9fff1b9a3c34c59b01d1b746bafa66b534197c298",
+    "redesign-p12/exports/daily_slider_PETG.stl": "88761aa6c253d6ac61d545aed36c08e073fe81fdb838ac5eee9bde48a7add3a8",
+    "redesign-p12/exports/overflow_slider_PETG.stl": "590e5ed9686878424b28258f8a1911234ac210362492237ac9d6fe645be88f30",
+    "redesign-p12/exports/daily_receiver_PLA.stl": "61515f8913d1554f7efb1f18cf58a81fca847db14cc5d125e6273f1b8c1cf024",
+    "redesign-p12/exports/overflow_receiver_PLA.stl": "4efd6bd9ba1e21a9372e5d01d4180d8332c1dd1cfd0aa30cefefe758265896d8"
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "fit-prints/02_P12_MATCHING_SLIDERS_ONLY_PETG_NO_BRIM.stl",
+    "model_3mf": "fit-prints/02_P12_MATCHING_SLIDERS_ONLY_PETG_NO_BRIM.3mf",
+    "model_3mf_sha256": "957f633694d5ff8fec63d1c05c8fb36fcda202ee9eed2c9240c40e59f58c69ab",
+    "components": 2,
+    "part_bounds": [
+      [
+        [
+          25.0,
+          25.0,
+          0.0
+        ],
+        [
+          64.0,
+          56.779998779296875,
+          12.0
+        ]
+      ],
+      [
+        [
+          75.0,
+          25.0,
+          0.0
+        ],
+        [
+          114.0,
+          66.48000144958496,
+          12.0
+        ]
+      ]
+    ],
+    "sha256": "ae2b2f35735fbad6d4b955330650a20f3c76bdef2d736566bf435a91980e0993",
+    "brim_mm": 0,
+    "support_enforcers": 0,
+    "support_enforcer_objects": [],
+    "support_enforcer_bounds": [],
+    "object_settings": {},
+    "material": "PETG",
+    "labels": [
+      "daily_slider_PETG",
+      "overflow_slider_PETG"
+    ],
+    "source_sha256": {
+      "exports/daily_slider_PETG.stl": "88761aa6c253d6ac61d545aed36c08e073fe81fdb838ac5eee9bde48a7add3a8",
+      "exports/overflow_slider_PETG.stl": "590e5ed9686878424b28258f8a1911234ac210362492237ac9d6fe645be88f30"
+    },
+    "scope": "Two short moving retention samples matched to the P12 PLA receivers. No PLA parts."
+  }
+]

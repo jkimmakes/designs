@@ -1,0 +1,29 @@
+{
+  "prototype": "P16 matched fixed surrounds and full-height overflow closure",
+  "status": "CAD review only; no slicing or printing requested",
+  "printed": false,
+  "gcode_created": false,
+  "daily_and_overflow_moving_geometry_unchanged": true,
+  "inputs_sha256": {
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p16/build.py": "f8697cff286021661eacb710f1268dda8bc73694b4a9ef73e286ea743873bdfb",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p16/config.json": "ff86728bc500a682d252ced6a209d072d80704752151bfc08b1ad9e5dd734224",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/raw/scoop.stl": "7b209f573b52f29a4f2bf222674758880a4b18dff713c5acf314d3a79df311ac",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/surfaces.py": "5e65f6a42c909f55ee18286de6fbc5fe8cdf945f461277fbde04465dcca8f23d",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p8/config.json": "37c9e03e35db38eff438f73b9fe878cb2c56a5c0859f8a625c90e6c657bf6344",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/exports/body_REFERENCE_NOT_FOR_CURRENT_PRINT.stl": "c5dbe1d00f8b9254218b1d5c98d18584dafcd11d738d545ca413717c7c7333c9",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p14/exports/daily_full_PETG_INSPECTION.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p14/exports/daily_closed_FULL_INSPECTION.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/exports/overflow_full_PETG_INSPECTION.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "/Users/hyjkim/git/pkb/projects/pill-bagging-tray/scoop-organizer/redesign-p15/exports/overflow_closed_FULL_INSPECTION.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b"
+  },
+  "exports_sha256": {
+    "overflow_surround_FULL_HEIGHT_REVIEW.stl": "065ca7376b59b58d753b17598f2f7da39d5f9cb170b87d231cd0c249af8f59a9",
+    "daily_entry_scoop_REVIEW.stl": "9d9fbf20cf2dc1d434d9f37b95f2b822135f3a25c302effe6386213bd66647bc",
+    "daily_seated_REVIEW.stl": "0e7a399785bdd32aed3e6517287b4c8f9ff005efbaad6cea7cf20707d5ca815c",
+    "daily_entry_surround_REVIEW.stl": "12010ba44c6ab185353ff3b762497a1fc87f0ad6df85738a8448a2024fffc308",
+    "overflow_seated_REVIEW.stl": "501eb72baf49a3abff211d71fbe555192dd87894216b78f24db94b08ea42364b",
+    "daily_scoop_PETG_REVIEW.stl": "08c52d0e45599a45b3261a0c2a64724713153ac088de5c0e33cc69f6e1ae3e8d",
+    "overflow_drawer_PETG_REVIEW.stl": "4dd5da368c477bfb37e7188241f8ad1a092cf615227bfad1dea9894ae9d04bc1",
+    "body_PLA_REVIEW.stl": "5a605f0a0871628962f0a7d6d2ffbda20f33071407c58b24058111d4cc14554e"
+  }
+}

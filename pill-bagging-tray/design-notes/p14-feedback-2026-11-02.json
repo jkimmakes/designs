@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-02",
+  "user_feedback": "P14 normal daily tray feels better. Overflow remains wobbly; user requested springs on both sides and tighter tolerances. User subsequently confirmed the remaining wobble is mostly front to back.",
+  "action": "P15 changes only overflow. One PETG moving sample with opposed integral springs started with user-confirmed clear bed. Preserve P14 daily parts.",
+  "PLA_status": "Matched P15 receiver prepared and sliced separately, not uploaded or started. User deferred PLA until after work.",
+  "nominal_clearances": {
+    "bowl_running_gap_per_side_mm": 0.2,
+    "total_front_lateral_rigid_travel_mm": 0.2000014603,
+    "total_vertical_rigid_travel_mm": 0.2000138164
+  },
+  "physical_P15_fit_results": "Pending both prints and the user trial",
+  "print_preflight": "print-jobs/2026-11-02/p15-preflight.json",
+  "primary_physical_trial": "Assess front-to-back free play and deliberate release with both opposed catches engaged in the matched P15 PLA receiver. Sideways/vertical clearance improvements are secondary."
+}

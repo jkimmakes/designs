@@ -1,0 +1,137 @@
+{
+  "scope": "Slicing audit only. No job is uploaded or started; generated G-code is discarded.",
+  "jobs": [
+    {
+      "file": "fit-prints/01_drawer_and_hinge_BLACK_PLA.3mf",
+      "model_sha256": "4599452b49f60adf98f587ac6715cace15a6e07b988046b510e4529f2227297e",
+      "profile_sha256": "9e95dcb26e1b80a14a24308c1dc073eeaaba4e51a98aff35452925b8a5d06d07",
+      "profile": "print-settings/MK3S_BLACK_PLA_DRAWER_BAY_SUPPORTS_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "9h 45m 4s",
+      "material_g": "108.77",
+      "brim_mm": "0",
+      "supports": "1",
+      "layer_height": "0.2",
+      "gcode_discarded": true,
+      "targeted_supports": {
+        "extrusion_bounds_mm": [
+          [
+            2.031,
+            4.553,
+            0.2
+          ],
+          [
+            82.346,
+            46.174,
+            20.4
+          ]
+        ],
+        "only_in_targeted_regions": [
+          "drawer_bay",
+          "drawer_rebate"
+        ],
+        "xy_anchor_allowance_mm": 3,
+        "type": "Removable snug supports with two interface layers, 0.2 mm top/bottom separation and 0.5 mm XY clearance.",
+        "scope": "Actual extruding XY toolpaths; retractions are excluded. Physical removal and surface finish remain untested."
+      }
+    },
+    {
+      "file": "fit-prints/02_hinge_CLEAR_PLA.3mf",
+      "model_sha256": "d94e5c9a1cf1133e4c3c403ace3e617e41d7f9d699acb04cf47fe742c746701e",
+      "profile_sha256": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd",
+      "profile": "print-settings/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "2h 8m 37s",
+      "material_g": "19.85",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.3",
+      "gcode_discarded": true
+    },
+    {
+      "file": "production-preview/01_body_BLACK_PLA.3mf",
+      "model_sha256": "59df6b4108ca5ec1248d641633501d851a3f60aa6555c6f0c9ffa726e5e2f63f",
+      "profile_sha256": "9e95dcb26e1b80a14a24308c1dc073eeaaba4e51a98aff35452925b8a5d06d07",
+      "profile": "print-settings/MK3S_BLACK_PLA_DRAWER_BAY_SUPPORTS_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "1d 7h 25m 12s",
+      "material_g": "392.35",
+      "brim_mm": "0",
+      "supports": "1",
+      "layer_height": "0.2",
+      "gcode_discarded": true,
+      "targeted_supports": {
+        "extrusion_bounds_mm": [
+          [
+            2.031,
+            138.826,
+            3.4
+          ],
+          [
+            64.546,
+            173.174,
+            20.4
+          ]
+        ],
+        "only_in_targeted_regions": [
+          "drawer_bay"
+        ],
+        "xy_anchor_allowance_mm": 3,
+        "type": "Removable snug supports with two interface layers, 0.2 mm top/bottom separation and 0.5 mm XY clearance.",
+        "scope": "Actual extruding XY toolpaths; retractions are excluded. Physical removal and surface finish remain untested."
+      }
+    },
+    {
+      "file": "production-preview/02_seven_scoops_and_drawer_BLACK_PLA.3mf",
+      "model_sha256": "7654f63f2f27a4397d2efd6b6a343336503d9584262649187fd4fbf3e254b3e4",
+      "profile_sha256": "9e95dcb26e1b80a14a24308c1dc073eeaaba4e51a98aff35452925b8a5d06d07",
+      "profile": "print-settings/MK3S_BLACK_PLA_DRAWER_BAY_SUPPORTS_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "11h 1m 15s",
+      "material_g": "128.29",
+      "brim_mm": "0",
+      "supports": "1",
+      "layer_height": "0.2",
+      "gcode_discarded": true,
+      "targeted_supports": {
+        "extrusion_bounds_mm": [
+          [
+            176.153,
+            4.553,
+            0.2
+          ],
+          [
+            178.346,
+            43.447,
+            3.4
+          ]
+        ],
+        "only_in_targeted_regions": [
+          "drawer_rebate"
+        ],
+        "xy_anchor_allowance_mm": 3,
+        "type": "Removable snug supports with two interface layers, 0.2 mm top/bottom separation and 0.5 mm XY clearance.",
+        "scope": "Actual extruding XY toolpaths; retractions are excluded. Physical removal and surface finish remain untested."
+      }
+    },
+    {
+      "file": "production-preview/03_lid_CLEAR_PLA.3mf",
+      "model_sha256": "32f828b3da5084f58c42e5ededd20df3ee8e3023b623e23b6a2d8adb04a62540",
+      "profile_sha256": "7064815a4ea59dda538f47fc0edeb813f1bc9d04c190417d1431e45059498ffd",
+      "profile": "print-settings/MK3S_SUNLU_CLEAR_PLA_NO_BRIM.ini",
+      "status": "pass",
+      "warnings": [],
+      "estimated_time": "11h 45m 22s",
+      "material_g": "123.28",
+      "brim_mm": "0",
+      "supports": "0",
+      "layer_height": "0.3",
+      "gcode_discarded": true
+    }
+  ],
+  "all_pass": true
+}
