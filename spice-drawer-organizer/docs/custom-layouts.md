@@ -16,8 +16,8 @@ the jar pockets and connector fit.
 Planning needs Python 3.10 or newer. Clone this repository and open its folder:
 
 ```sh
-git clone https://github.com/jkimmakes/spice-drawer-organizer.git
-cd spice-drawer-organizer
+git clone https://github.com/jkimmakes/designs.git
+cd designs/spice-drawer-organizer
 ```
 
 Run the planner with your drawer and printer dimensions, in millimetres:

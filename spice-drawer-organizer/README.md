@@ -55,9 +55,9 @@ has the universal panel STLs, keys, plugs, and a one-jar fit trial.
 To copy the tested drawer or plan another arrangement:
 
 1. **Print the drawer in the photos.** Download the
-   [tested 5×8 set](https://github.com/jkimmakes/spice-drawer-organizer/releases/download/v0.1.0/spice-drawer-tested-5x8-v0.1.0.zip)
+   [tested 5×8 set](https://github.com/jkimmakes/designs/releases/download/v0.1.0/spice-drawer-tested-5x8-v0.1.0.zip)
    and follow the print plan inside. It includes the six panels and all
-   eighteen joining keys. The [other print kits](https://github.com/jkimmakes/spice-drawer-organizer/releases)
+   eighteen joining keys. The [other print kits](https://github.com/jkimmakes/designs/releases/tag/v0.1.0)
    include universal panels and a single-panel fit trial.
 2. **Plan a different arrangement.** Measure the inside of your drawer and
    follow the [layout guide](docs/custom-layouts.md). Give the planner your
